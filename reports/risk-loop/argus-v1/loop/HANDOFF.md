@@ -1,5 +1,11 @@
 # HANDOFF — Argus-V1 성능 향상 루프
 
+## 인수인계 기록 추가 — 2026-12-11 05:15 KST (Claude) — 새 작업: 성능 향상 작업은 새 폴더에서 (지금 상태는 그쪽 HANDOFF)
+
+- **사용자 지시**: 원본(Argus-V-emp 등)은 건드리지 않고, 선형 모델부터 대규모 언어 모델 + RAG까지 방법을 에이전트 회의로 정해 사용자가 그만하라고 할 때까지 시도. 방법마다 최소 10번 시도 뒤 회의로 계속·중단 결정. 별도 에이전트가 모든 과정을 기록.
+- **이 작업의 지금 상태와 다음 할 일은 `reports/risk-loop/improve-1211/HANDOFF.md`의 맨 위 블록에 있다.** 전체 기록은 같은 폴더의 `RECORD.md`.
+- 새 작업은 새 폴더 세 곳에만 쓴다: `experiments/risk_loop/improve_1211/`, `reports/risk-loop/improve-1211/`, `artifacts/risk-loop/improve-1211/`.
+
 ## 인수인계 기록 추가 — 2026-12-11 04:48 KST (Claude) — GitHub main을 이 브랜치에 병합 (학습 없음)
 
 - **사용자 지시**: "깃허브 메인 pull".
