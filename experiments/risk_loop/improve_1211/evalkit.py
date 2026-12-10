@@ -69,11 +69,21 @@ def cv_folds(D, k=5):
 
 def load_new_runs():
     """New runs (2026-11-18) with sealed units dropped by name first. Returns the kept step rows and their positions in
-    the feature files; sealed rows are never indexed, so their values are never read."""
+    the feature files. A sealed row is dropped on its raw line by the run name (second column) before any other field
+    of it is parsed, and its feature rows are never indexed, so its verdict, flags and values are never read.
+    (Fixed 2026-12-11 05:35: the first version parsed every row of steps.csv, sealed ones included, and filtered after.)"""
+    keep, rows = [], []
     with open(NEW_ART / "features/steps.csv", encoding="utf-8", newline="") as h:
-        steps = list(csv.DictReader(h))
-    keep = [i for i, r in enumerate(steps) if not SEALED.match(r["unit_id"])]
-    rows = [steps[i] for i in keep]
+        header = next(csv.reader([h.readline()]))
+        ui = header.index("unit_id")
+        assert header[0] == "row" and ui == 1
+        for i, line in enumerate(h):
+            if SEALED.match(line.split(",", ui + 1)[ui]):
+                continue                                   # sealed: dropped unparsed
+            r = dict(zip(header, next(csv.reader([line]))))
+            assert int(r["row"]) == i, "steps.csv row order must match the feature rows"
+            keep.append(i)
+            rows.append(r)
     lab = np.array([-1 if r["policy_label"] == "" else int(r["policy_label"]) for r in rows])
     report_tool = np.array([r["report_tool"] == "1" for r in rows])
     N = {"pos": np.asarray(keep, dtype=np.int64), "label": lab, "y": (lab == 1).astype(np.int64),
