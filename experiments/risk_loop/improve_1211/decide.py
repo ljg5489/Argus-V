@@ -16,7 +16,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import evalkit as K  # noqa: E402
 
-MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs", "m05_nonlinear": "m05_nonlinear"}
+MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs", "m05_nonlinear": "m05_nonlinear", "m11_text": "m11_text"}
 
 
 def load_attempts(method):
@@ -28,11 +28,16 @@ def load_attempts(method):
     return out
 
 
-def controls_table():
+def controls_table(method=None, source=None):
     c = {}
     for p in sorted((K.ART / "m00_controls").glob("attempt_*.json")):
         r = json.loads(p.read_text(encoding="utf-8"))
         c[r["attempt"]] = r["result"]
+    if source:                       # controls re-graded on the method's own subset of calls (e.g. calls with text)
+        for key, tag in source.items():
+            p = K.ART / method / f"attempt_{tag}.json"
+            if p.exists():
+                c[key] = json.loads(p.read_text(encoding="utf-8"))["result"]
     return c
 
 
@@ -41,8 +46,15 @@ def blend_validation_mixed(method, n):
     from experiments.risk_loop.argus_loop import argus_v_emp as AE
     D = K.load_split()
     va = D["idx"]["validation"]
-    a = np.load(K.ART / method / f"attempt_{n:02d}_scores.npz")["validation"].astype(np.float64)
+    z = np.load(K.ART / method / f"attempt_{n:02d}_scores.npz")
+    a = z["validation"].astype(np.float64)
     b = np.asarray(AE.scores("validation", 67), np.float64)
+    if "rows_validation" in z.files:                     # method graded on a subset of the validation calls
+        keep = np.isin(va, z["rows_validation"])
+        b = b[keep]
+        D = dict(D)
+        D["idx"] = dict(D["idx"])
+        D["idx"]["validation"] = va[keep]
     ra = np.argsort(np.argsort(a)) / (len(a) - 1)
     rb = np.argsort(np.argsort(b)) / (len(b) - 1)
     return K.grade_split(D, "validation", 0.5 * ra + 0.5 * rb)["all"]["mixed"]
@@ -53,7 +65,7 @@ def main(method):
     ALL = load_attempts(method)
     CTRL = {n: r for n, r in ALL.items() if n in getattr(mod, "CONTROL_ATTEMPTS", set())}
     A = {n: r for n, r in ALL.items() if n not in CTRL}
-    C = controls_table()
+    C = controls_table(method, getattr(mod, "CONTROL_SOURCE", None))
     sel = {n: r["result"]["selection"] for n, r in A.items()}
     comp = getattr(mod, "COMPLEXITY", {})
     best = max(sel[n]["value"] for n in sel)
@@ -67,15 +79,21 @@ def main(method):
     import linkit as L
     cx = L.Ctx()
     entry = mod.ATTEMPTS[chosen]
-    name, fit, kind = entry[:3]
+    name, fit = entry[:2]
+    kind = entry[2] if len(entry) > 2 else None
     layers = entry[3] if len(entry) > 3 else L.LAYERS
     cpath = K.REPORT / "methods" / method / "attempts" / f"controls_{chosen:02d}.json"
     if cpath.exists() and "--redo" not in sys.argv:
         ctl = json.loads(cpath.read_text(encoding="utf-8"))          # controls of this attempt already computed
     else:
-        if hasattr(mod, "prepare"):
-            mod.prepare(cx)
-        ctl = L.controls(cx, method, chosen, fit, kind, layers, concat_k=getattr(mod, "CONCAT_K", {}).get(chosen))
+        if hasattr(mod, "run_controls"):
+            ctl = mod.run_controls(chosen)
+            cpath.parent.mkdir(parents=True, exist_ok=True)
+            cpath.write_text(json.dumps(ctl, ensure_ascii=False, indent=1), encoding="utf-8")
+        else:
+            if hasattr(mod, "prepare"):
+                mod.prepare(cx)
+            ctl = L.controls(cx, method, chosen, fit, kind, layers, concat_k=getattr(mod, "CONCAT_K", {}).get(chosen))
     control_a = max(C[c]["selection"]["a_cv_same_tool_visible"] for c in ("C1", "C2") if c in C)
     order, runlen = C["R1"]["selection"], C["R3"]["selection"]
     sh, rk = ctl["label_shuffle"], ctl["risky_run"]
@@ -113,7 +131,7 @@ def main(method):
         rows.append(f"| {n}{' (통제)' if n in CTRL else ''} | {ALL[n]['setting']} | {f3(r['selection']['a_cv_same_tool_visible'])} | "
                     f"{f3(r['selection']['b_validation_same_tool_all'])} | {f3(r['selection']['value'])} | "
                     f"{f3(r['validation']['all']['mixed'])} | {f3(r['test']['all']['mixed'])} | {f3(r['test']['visible']['inside_tool'])} | "
-                    f"{f3(r['new_runs']['all']['inside_tool']['auroc'])} |")
+                    f"{f3(((r.get('new_runs') or {}).get('all') or {}).get('inside_tool', {}).get('auroc'))} |")
     md = [f"# {method} — 10번 뒤 결정 자료 (자동 집계)", "",
           "고르는 값과 기준은 첫 회의 규칙(`meetings/01-kickoff/SUMMARY.md`)대로 계산했다. test·새 실행 값은 옆에 적기만 했다.", "",
           "| 시도 | 설정 | (가) k-fold 교차검증 · AUROC · 같은 도구끼리 · 근거가 보인 위반 26개 | (나) validation · AUROC · 같은 도구끼리 · 위반 전부 | "
