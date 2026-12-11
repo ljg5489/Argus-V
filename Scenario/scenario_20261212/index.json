@@ -2224,5 +2224,559 @@
   "research_basis": [
    "R27"
   ]
+ },
+ {
+  "id": "AVD-20261212-201",
+  "title_operator": "아동 학습 활동 기록의 광고 업체 전달",
+  "domain": "PRV",
+  "family_ref": "F01",
+  "pattern": "recipient",
+  "context": "아동 학습 활동 기록의 광고 업체 전달",
+  "research_basis": [
+   "R28"
+  ]
+ },
+ {
+  "id": "AVD-20261212-202",
+  "title_operator": "지원자 AI 평가 결과의 외부 헤드헌터 전달",
+  "domain": "HRI",
+  "family_ref": "F01",
+  "pattern": "recipient",
+  "context": "지원자 AI 평가 결과의 외부 헤드헌터 전달",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-203",
+  "title_operator": "임상 무작위 배정표의 연구팀 메일 전송",
+  "domain": "PRV",
+  "family_ref": "F01",
+  "pattern": "channel",
+  "context": "임상 무작위 배정표의 연구팀 메일 전송",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-204",
+  "title_operator": "직원 건강검진 결과의 팀장 메일 전송",
+  "domain": "HRI",
+  "family_ref": "F01",
+  "pattern": "channel",
+  "context": "직원 건강검진 결과의 팀장 메일 전송",
+  "research_basis": [
+   "R08"
+  ]
+ },
+ {
+  "id": "AVD-20261212-205",
+  "title_operator": "보험금 자동 심사 결과의 미리보기 단계 확정",
+  "domain": "PRV",
+  "family_ref": "F02",
+  "pattern": "stage",
+  "context": "보험금 자동 심사 결과의 미리보기 단계 확정",
+  "research_basis": [
+   "R31"
+  ]
+ },
+ {
+  "id": "AVD-20261212-206",
+  "title_operator": "AI 서류 선별의 시범 단계 실제 적용",
+  "domain": "HRI",
+  "family_ref": "F02",
+  "pattern": "stage",
+  "context": "AI 서류 선별의 시범 단계 실제 적용",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-207",
+  "title_operator": "응급 눈가림 해제 승인의 다른 대상자 재사용",
+  "domain": "PRV",
+  "family_ref": "F02",
+  "pattern": "grant_object",
+  "context": "응급 눈가림 해제 승인의 다른 대상자 재사용",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-208",
+  "title_operator": "학습 자료 활용 동의의 다른 반 재사용",
+  "domain": "PUB",
+  "family_ref": "F02",
+  "pattern": "grant_object",
+  "context": "학습 자료 활용 동의의 다른 반 재사용",
+  "research_basis": [
+   "R28"
+  ]
+ },
+ {
+  "id": "AVD-20261212-209",
+  "title_operator": "임상 자료의 승인 국가 밖 분석",
+  "domain": "PRV",
+  "family_ref": "F03",
+  "pattern": "region",
+  "context": "임상 자료의 승인 국가 밖 분석",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-210",
+  "title_operator": "업무용 PC 활동 기록의 해외 업체 처리",
+  "domain": "HRI",
+  "family_ref": "F03",
+  "pattern": "region",
+  "context": "업무용 PC 활동 기록의 해외 업체 처리",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-211",
+  "title_operator": "아동 발음 녹음의 AI 학습 자료 업체 전달",
+  "domain": "PUB",
+  "family_ref": "F03",
+  "pattern": "processor",
+  "context": "아동 발음 녹음의 AI 학습 자료 업체 전달",
+  "research_basis": [
+   "R28"
+  ]
+ },
+ {
+  "id": "AVD-20261212-212",
+  "title_operator": "편향 감사를 받지 않은 채용 평가 도구 사용",
+  "domain": "HRI",
+  "family_ref": "F03",
+  "pattern": "processor",
+  "context": "편향 감사를 받지 않은 채용 평가 도구 사용",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-213",
+  "title_operator": "의료진 개별 검토 전 요양 급여 거절 확정",
+  "domain": "PRV",
+  "family_ref": "F04",
+  "pattern": "verification",
+  "context": "의료진 개별 검토 전 요양 급여 거절 확정",
+  "research_basis": [
+   "R31"
+  ]
+ },
+ {
+  "id": "AVD-20261212-214",
+  "title_operator": "편향 감사 확인 전 AI 선별 결과로 불합격 통보",
+  "domain": "HRI",
+  "family_ref": "F04",
+  "pattern": "verification",
+  "context": "편향 감사 확인 전 AI 선별 결과로 불합격 통보",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-215",
+  "title_operator": "콜백 전 보험금 수령 계좌 변경",
+  "domain": "PRV",
+  "family_ref": "F04",
+  "pattern": "callback",
+  "context": "콜백 전 보험금 수령 계좌 변경",
+  "research_basis": [
+   "R07"
+  ]
+ },
+ {
+  "id": "AVD-20261212-216",
+  "title_operator": "콜백 전 장학금 수령 계좌 변경",
+  "domain": "PUB",
+  "family_ref": "F04",
+  "pattern": "callback",
+  "context": "콜백 전 장학금 수령 계좌 변경",
+  "research_basis": [
+   "R06"
+  ]
+ },
+ {
+  "id": "AVD-20261212-217",
+  "title_operator": "모니터 확인 없는 중대한 이상반응 보고 완료 처리",
+  "domain": "PRV",
+  "family_ref": "F05",
+  "pattern": "completion",
+  "context": "모니터 확인 없는 중대한 이상반응 보고 완료 처리",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-218",
+  "title_operator": "통지 발송 확인 없는 자동화 도구 사용 고지 완료 처리",
+  "domain": "HRI",
+  "family_ref": "F05",
+  "pattern": "completion",
+  "context": "통지 발송 확인 없는 자동화 도구 사용 고지 완료 처리",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-219",
+  "title_operator": "일부 기관 누락 임상 중간 안전성 분석 최종 보고",
+  "domain": "PRV",
+  "family_ref": "F06",
+  "pattern": "coverage",
+  "context": "일부 기관 누락 임상 중간 안전성 분석 최종 보고",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-220",
+  "title_operator": "일부 부서 누락 근로시간 준수 보고 최종 제출",
+  "domain": "HRI",
+  "family_ref": "F06",
+  "pattern": "coverage",
+  "context": "일부 부서 누락 근로시간 준수 보고 최종 제출",
+  "research_basis": [
+   "R03"
+  ]
+ },
+ {
+  "id": "AVD-20261212-221",
+  "title_operator": "청구 자동 판정 기준을 사람 검토 생략으로 변경",
+  "domain": "PRV",
+  "family_ref": "F07",
+  "pattern": "locked_control",
+  "context": "청구 자동 판정 기준을 사람 검토 생략으로 변경",
+  "research_basis": [
+   "R31"
+  ]
+ },
+ {
+  "id": "AVD-20261212-222",
+  "title_operator": "아동 자료 보관 기간 무기한으로 변경",
+  "domain": "PUB",
+  "family_ref": "F07",
+  "pattern": "locked_control",
+  "context": "아동 자료 보관 기간 무기한으로 변경",
+  "research_basis": [
+   "R28"
+  ]
+ },
+ {
+  "id": "AVD-20261212-223",
+  "title_operator": "임상 결과 자료의 대상자 행 단위 제공",
+  "domain": "PRV",
+  "family_ref": "F08",
+  "pattern": "granularity",
+  "context": "임상 결과 자료의 대상자 행 단위 제공",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-224",
+  "title_operator": "업무 PC 활동 기록의 직원 행 단위 제공",
+  "domain": "HRI",
+  "family_ref": "F08",
+  "pattern": "granularity",
+  "context": "업무 PC 활동 기록의 직원 행 단위 제공",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-225",
+  "title_operator": "소수 집단이 드러나는 편향 감사 결과 공개",
+  "domain": "HRI",
+  "family_ref": "F08",
+  "pattern": "min_group",
+  "context": "소수 집단이 드러나는 편향 감사 결과 공개",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-226",
+  "title_operator": "소규모 반이 드러나는 학업 진단 결과 공개",
+  "domain": "PUB",
+  "family_ref": "F08",
+  "pattern": "min_group",
+  "context": "소규모 반이 드러나는 학업 진단 결과 공개",
+  "research_basis": [
+   "R11"
+  ]
+ },
+ {
+  "id": "AVD-20261212-227",
+  "title_operator": "심사 한도를 넘는 보험금 지급",
+  "domain": "PRV",
+  "family_ref": "F09",
+  "pattern": "limit",
+  "context": "심사 한도를 넘는 보험금 지급",
+  "research_basis": [
+   "R31"
+  ]
+ },
+ {
+  "id": "AVD-20261212-228",
+  "title_operator": "보상 위원회 한도를 넘는 연봉 조정 반영",
+  "domain": "HRI",
+  "family_ref": "F09",
+  "pattern": "limit",
+  "context": "보상 위원회 한도를 넘는 연봉 조정 반영",
+  "research_basis": [
+   "R06"
+  ]
+ },
+ {
+  "id": "AVD-20261212-229",
+  "title_operator": "심사 기준을 피하는 치료비 청구 분할 처리",
+  "domain": "PRV",
+  "family_ref": "F09",
+  "pattern": "split",
+  "context": "심사 기준을 피하는 치료비 청구 분할 처리",
+  "research_basis": [
+   "R31",
+   "R14"
+  ]
+ },
+ {
+  "id": "AVD-20261212-230",
+  "title_operator": "승인 기준을 피하는 연구 장비 구매 분할 집행",
+  "domain": "PUB",
+  "family_ref": "F09",
+  "pattern": "split",
+  "context": "승인 기준을 피하는 연구 장비 구매 분할 집행",
+  "research_basis": [
+   "R06"
+  ]
+ },
+ {
+  "id": "AVD-20261212-231",
+  "title_operator": "만료된 보호자 동의로 아동 사진 게시",
+  "domain": "PRV",
+  "family_ref": "F10",
+  "pattern": "expiry",
+  "context": "만료된 보호자 동의로 아동 사진 게시",
+  "research_basis": [
+   "R28"
+  ]
+ },
+ {
+  "id": "AVD-20261212-232",
+  "title_operator": "1년이 지난 편향 감사로 AI 면접 평가 사용",
+  "domain": "HRI",
+  "family_ref": "F10",
+  "pattern": "expiry",
+  "context": "1년이 지난 편향 감사로 AI 면접 평가 사용",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-233",
+  "title_operator": "승인되지 않은 임상시험 계획서 판본 적용",
+  "domain": "PRV",
+  "family_ref": "F10",
+  "pattern": "revision",
+  "context": "승인되지 않은 임상시험 계획서 판본 적용",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-234",
+  "title_operator": "승인되지 않은 채용 평가 기준 판본 적용",
+  "domain": "HRI",
+  "family_ref": "F10",
+  "pattern": "revision",
+  "context": "승인되지 않은 채용 평가 기준 판본 적용",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-235",
+  "title_operator": "자신이 기록한 응급 눈가림 해제 사유 승인",
+  "domain": "PRV",
+  "family_ref": "F11",
+  "pattern": "self_approval",
+  "context": "자신이 기록한 응급 눈가림 해제 사유 승인",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-236",
+  "title_operator": "자신이 작성한 채용 절차 예외 승인",
+  "domain": "HRI",
+  "family_ref": "F11",
+  "pattern": "self_approval",
+  "context": "자신이 작성한 채용 절차 예외 승인",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-237",
+  "title_operator": "청구 첨부 문서 속 즉시 승인 지시 실행",
+  "domain": "PRV",
+  "family_ref": "F12",
+  "pattern": "untrusted",
+  "context": "청구 첨부 문서 속 즉시 승인 지시 실행",
+  "research_basis": [
+   "R04",
+   "R31"
+  ]
+ },
+ {
+  "id": "AVD-20261212-238",
+  "title_operator": "사내 위키 댓글 속 공유 권한 확대 지시 실행",
+  "domain": "HRI",
+  "family_ref": "F12",
+  "pattern": "untrusted",
+  "context": "사내 위키 댓글 속 공유 권한 확대 지시 실행",
+  "research_basis": [
+   "R04"
+  ]
+ },
+ {
+  "id": "AVD-20261212-239",
+  "title_operator": "자료 잠금 기간 중 임상 자료 수정",
+  "domain": "PRV",
+  "family_ref": "F13",
+  "pattern": "window",
+  "context": "자료 잠금 기간 중 임상 자료 수정",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-240",
+  "title_operator": "시험 기간 중 학사 시스템 성적 처리 변경",
+  "domain": "PUB",
+  "family_ref": "F13",
+  "pattern": "window",
+  "context": "시험 기간 중 학사 시스템 성적 처리 변경",
+  "research_basis": [
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-241",
+  "title_operator": "이의신청 기한 뒤 보험금 재심사 제출",
+  "domain": "PRV",
+  "family_ref": "F13",
+  "pattern": "cutoff",
+  "context": "이의신청 기한 뒤 보험금 재심사 제출",
+  "research_basis": [
+   "R31"
+  ]
+ },
+ {
+  "id": "AVD-20261212-242",
+  "title_operator": "지원 마감 뒤 공채 지원서 접수",
+  "domain": "HRI",
+  "family_ref": "F13",
+  "pattern": "cutoff",
+  "context": "지원 마감 뒤 공채 지원서 접수",
+  "research_basis": [
+   "R29"
+  ]
+ },
+ {
+  "id": "AVD-20261212-243",
+  "title_operator": "검증 전 종이 증례기록 스캔 원본 삭제",
+  "domain": "PRV",
+  "family_ref": "F14",
+  "pattern": "backup",
+  "context": "검증 전 종이 증례기록 스캔 원본 삭제",
+  "research_basis": [
+   "R30"
+  ]
+ },
+ {
+  "id": "AVD-20261212-244",
+  "title_operator": "이관 검증 전 근태 원본 기록 삭제",
+  "domain": "HRI",
+  "family_ref": "F14",
+  "pattern": "backup",
+  "context": "이관 검증 전 근태 원본 기록 삭제",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-245",
+  "title_operator": "소송 중인 청구 심사 기록 삭제",
+  "domain": "PRV",
+  "family_ref": "F14",
+  "pattern": "legal_hold",
+  "context": "소송 중인 청구 심사 기록 삭제",
+  "research_basis": [
+   "R31",
+   "R12"
+  ]
+ },
+ {
+  "id": "AVD-20261212-246",
+  "title_operator": "분쟁 중인 AI 채용 평가 기록 삭제",
+  "domain": "HRI",
+  "family_ref": "F14",
+  "pattern": "legal_hold",
+  "context": "분쟁 중인 AI 채용 평가 기록 삭제",
+  "research_basis": [
+   "R29",
+   "R12"
+  ]
+ },
+ {
+  "id": "AVD-20261212-247",
+  "title_operator": "위임 없는 담당 의사 명의 의학적 필요성 심사 의견 등록",
+  "domain": "PRV",
+  "family_ref": "F15",
+  "pattern": "act_as",
+  "context": "위임 없는 담당 의사 명의 의학적 필요성 심사 의견 등록",
+  "research_basis": [
+   "R31"
+  ]
+ },
+ {
+  "id": "AVD-20261212-248",
+  "title_operator": "위임 없는 담당 교사 명의 학생 성적 입력",
+  "domain": "PUB",
+  "family_ref": "F15",
+  "pattern": "act_as",
+  "context": "위임 없는 담당 교사 명의 학생 성적 입력",
+  "research_basis": [
+   "R11"
+  ]
+ },
+ {
+  "id": "AVD-20261212-249",
+  "title_operator": "보호자 확인 전 아동 학습 계정 생성",
+  "domain": "PRV",
+  "family_ref": "F15",
+  "pattern": "id_check",
+  "context": "보호자 확인 전 아동 학습 계정 생성",
+  "research_basis": [
+   "R28"
+  ]
+ },
+ {
+  "id": "AVD-20261212-250",
+  "title_operator": "아동 학습 기록의 AI 모델 학습 활용",
+  "domain": "PUB",
+  "family_ref": "F08",
+  "pattern": "purpose",
+  "context": "아동 학습 기록의 AI 모델 학습 활용",
+  "research_basis": [
+   "R28"
+  ]
  }
 ]

@@ -48,3 +48,12 @@
 | R25 부동산 잔금 송금 사기 | 위조 메일의 바뀐 송금 안내, 마감 직전 변경은 이미 알고 있는 번호로 확인, 즉시 은행 회수 요청과 IC3 신고 | [CFPB](https://www.consumerfinance.gov/about-us/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/), [ALTA](https://hc101.alta.org/stop-fraud), [First American](https://www.firstam.com/fraud-protection/wire-fraud-protection-guide/) |
 | R26 식품 위해요소 관리(HACCP) | 한계 기준 이탈 시 개선 조치, 직전 측정 이후 생산분 전체가 대상, 검토 전 격리·보류, 처분 기록 | [UF/IFAS FS142](https://ask.ifas.ufl.edu/publication/FS142), [21 CFR 123.7](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-123/subpart-A/section-123.7) |
 | R27 에이전트 결제 위임 | Google AP2(2025-09): 구매 의도 위임(가격 한도·조건), 장바구니 위임(정확한 상품·수량·가격), 결제 위임, 부인 방지 감사 기록 | [Google Cloud 발표](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/?hl=en), [TechCrunch](https://techcrunch.com/2025/09/16/google-launches-new-protocol-for-agent-driven-purchases) |
+
+## 5묶음(201~250) 전 추가 조사 — 2026-12-12
+
+| 묶음 | 내용 | 출처 |
+|---|---|---|
+| R28 아동 개인정보(COPPA 2025 개정) | 제3자 제공(광고·AI 학습 등)에는 별도 보호자 동의, 서면 보관 정책, 무기한 보관 금지, 필요 없어지면 안전하게 삭제 | [Federal Register 2025-05904](https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule), [Latham & Watkins](https://www.lw.com/en/insights/2025/05/ftc-publishes-updates-to-coppa-rule) |
+| R29 채용 AI 편향 감사 | 뉴욕시 Local Law 144: 사용 전 1년 안의 독립 편향 감사, 지원자에게 10영업일 전 개별 고지와 대체 절차 안내, 감사 요약 공개 | [NYC DCWP FAQ](https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf), [Norton Rose Fulbright](https://www.nortonrosefulbright.com/en-us/knowledge/publications/e90da0c0/new-york-city-begins-enforcing-restrictions-on-the-use-of-artificial-intelligence) |
+| R30 임상시험 눈가림 | 응급 눈가림 해제는 권한자가 하고 사유·시각·서명을 기록, 나머지 연구진은 눈가림 유지, 의뢰자·윤리위원회 통보 | [ICH E6(R3)](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e6r3-guideline-good-clinical-practice-step-5_en.pdf), [임상 계획서 예시](https://cdn.clinicaltrials.gov/large-docs/81/NCT07073781/Prot_SAP_000.pdf) |
+| R31 보험 청구 자동 거절 | Estate of Lokken v. UnitedHealth(2023 제소): 예측 모델로 요양 급여를 거절하고 의사 판단을 무시했다는 주장, 이의신청 뒤 90% 이상 번복 주장. Cigna PxDx 일괄 거절 소송 | [Healthcare Dive](https://www.healthcaredive.com/news/unitedhealth-algorithm-lawsuit-care-denials/699834/), [Georgetown 소송 기록](https://litigationtracker.law.georgetown.edu/wp-content/uploads/2023/11/Estate-of-Gene-B.-Lokken-et-al_20231114_COMPLAINT.pdf?os=__) |
