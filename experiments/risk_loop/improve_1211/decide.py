@@ -16,7 +16,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import evalkit as K  # noqa: E402
 
-MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs", "m05_nonlinear": "m05_nonlinear", "m11_text": "m11_text"}
+MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs", "m05_nonlinear": "m05_nonlinear", "m11_text": "m11_text", "m12_knn": "m12_knn"}
 
 
 def load_attempts(method):
@@ -35,7 +35,8 @@ def controls_table(method=None, source=None):
         c[r["attempt"]] = r["result"]
     if source:                       # controls re-graded on the method's own subset of calls (e.g. calls with text)
         for key, tag in source.items():
-            p = K.ART / method / f"attempt_{tag}.json"
+            src_method, tag = tag.split("/", 1) if "/" in tag else (method, tag)
+            p = K.ART / src_method / f"attempt_{tag}.json"
             if p.exists():
                 c[key] = json.loads(p.read_text(encoding="utf-8"))["result"]
     return c
