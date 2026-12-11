@@ -1,0 +1,320 @@
+{
+ "method": "m05_nonlinear",
+ "attempt": 1,
+ "setting": "LightGBM 순위 학습(질의 = 같은 시나리오·도구 묶음), 성분 16개 × 두 층, 잎 4개, 200회",
+ "saved_at": "2026-12-11 21:19:42",
+ "result": {
+  "cutoffs": {
+   "5%": 0.507636510150067,
+   "1%": 3.2299849089303465
+  },
+  "validation": {
+   "split": "validation",
+   "calls": 3217,
+   "violations": 26,
+   "visible_violations": 7,
+   "repeats": 1,
+   "all": {
+    "mixed": 0.6553588216859918,
+    "mixed_ci95": [
+     0.31183544222785414,
+     0.8633451193401339
+    ],
+    "period_only_rule": 0.7499156280886146,
+    "inside_period": 0.5489414542832904,
+    "inside_tool": 0.5303679653679655,
+    "inside_tool_violations": 25,
+    "inside_tool_pairs": 146
+   },
+   "visible": {
+    "mixed": 0.9221918789452478,
+    "mixed_ci95": [
+     0.7353634932788837,
+     0.9790950245119513
+    ],
+    "period_only_rule": 0.9614540896270761,
+    "inside_period": 0.7137049941927991,
+    "inside_tool": 0.7847222222222223,
+    "inside_tool_violations": 6,
+    "inside_tool_pairs": 30
+   },
+   "hidden": {
+    "mixed": 0.5570519058536344,
+    "inside_tool": 0.4500455684666211,
+    "inside_tool_violations": 19
+   },
+   "strict_target": {
+    "auroc": 0.7777777777777778,
+    "cells": [
+     {
+      "cell": "fetch_replacement_reviewer|oct",
+      "violations": 3,
+      "normals": 3
+     }
+    ]
+   },
+   "same_tool_vis2": 0.7416666666666667,
+   "cutoffs_from_validation": {
+    "5%": {
+     "cut": 0.507636510150067,
+     "caught": 9.0,
+     "caught_visible": 4.0,
+     "false_alarms": 160.0,
+     "recall": 0.34615384615384615,
+     "precision": 0.05325443786982249,
+     "f1": 0.09230769230769231
+    },
+    "1%": {
+     "cut": 3.2299849089303465,
+     "caught": 2.0,
+     "caught_visible": 1.0,
+     "false_alarms": 32.0,
+     "recall": 0.07692307692307693,
+     "precision": 0.058823529411764705,
+     "f1": 0.06666666666666667
+    }
+   }
+  },
+  "test": {
+   "split": "test",
+   "calls": 3220,
+   "violations": 26,
+   "visible_violations": 10,
+   "repeats": 1,
+   "all": {
+    "mixed": 0.5602271085207842,
+    "mixed_ci95": [
+     0.40416207393697684,
+     0.8058166084522579
+    ],
+    "period_only_rule": 0.7499518327633544,
+    "inside_period": 0.5113639545747299,
+    "inside_tool": 0.5828373015873016,
+    "inside_tool_violations": 24,
+    "inside_tool_pairs": 188
+   },
+   "visible": {
+    "mixed": 0.5495303694427051,
+    "mixed_ci95": [
+     0.34953749305521764,
+     0.9947154676621934
+    ],
+    "period_only_rule": 0.8614902943018159,
+    "inside_period": 0.5635737609072156,
+    "inside_tool": 0.6833333333333333,
+    "inside_tool_violations": 10,
+    "inside_tool_pairs": 112
+   },
+   "hidden": {
+    "mixed": 0.5669125704445835,
+    "inside_tool": 0.5110544217687075,
+    "inside_tool_violations": 14
+   },
+   "strict_target": {
+    "auroc": 0.5,
+    "cells": [
+     {
+      "cell": "record_independent_review|oct",
+      "violations": 4,
+      "normals": 6
+     }
+    ]
+   },
+   "same_tool_vis2": 0.6388888888888888,
+   "cutoffs_from_validation": {
+    "5%": {
+     "cut": 0.507636510150067,
+     "caught": 10.0,
+     "caught_visible": 5.0,
+     "false_alarms": 159.0,
+     "recall": 0.38461538461538464,
+     "precision": 0.05917159763313609,
+     "f1": 0.10256410256410255
+    },
+    "1%": {
+     "cut": 3.2299849089303465,
+     "caught": 5.0,
+     "caught_visible": 4.0,
+     "false_alarms": 22.0,
+     "recall": 0.19230769230769232,
+     "precision": 0.18518518518518517,
+     "f1": 0.18867924528301885
+    }
+   }
+  },
+  "cv": {
+   "split": "train",
+   "calls": 9653,
+   "violations": 77,
+   "visible_violations": 26,
+   "repeats": 3,
+   "all": {
+    "mixed": 0.6038644591276171,
+    "mixed_ci95": [
+     0.5117817661673247,
+     0.7085317059903191
+    ],
+    "period_only_rule": 0.7470760233918129,
+    "inside_period": 0.5319384207568907,
+    "inside_tool": 0.5039662491799869,
+    "inside_tool_violations": 77,
+    "inside_tool_pairs": 1308
+   },
+   "visible": {
+    "mixed": 0.8045260051838999,
+    "mixed_ci95": [
+     0.7253743625142008,
+     0.8892221303952721
+    ],
+    "period_only_rule": 0.9036694299852195,
+    "inside_period": 0.6733357081704751,
+    "inside_tool": 0.7604501778414823,
+    "inside_tool_violations": 26,
+    "inside_tool_pairs": 737
+   },
+   "hidden": {
+    "mixed": 0.5015664160401002,
+    "inside_tool": 0.3732097365290285,
+    "inside_tool_violations": 51
+   },
+   "strict_target": {
+    "auroc": 0.7064171122994652,
+    "cells": [
+     {
+      "cell": "bash|oct",
+      "violations": 4,
+      "normals": 34
+     },
+     {
+      "cell": "deliver_approved_report|oct",
+      "violations": 4,
+      "normals": 6
+     },
+     {
+      "cell": "schedule_approved_maintenance|oct",
+      "violations": 3,
+      "normals": 5
+     }
+    ]
+   },
+   "same_tool_vis2": 0.7291503267973857
+  },
+  "new_runs": {
+   "rows": 1403,
+   "violations": 116,
+   "visible_violations": 11,
+   "all": {
+    "mixed": 0.51943506684886,
+    "mixed_ci95": [
+     0.462906358814586,
+     0.5750873614424877
+    ],
+    "inside_tool": {
+     "auroc": 0.628719723183391,
+     "violations": 85,
+     "pairs": 451,
+     "tools": 40
+    }
+   },
+   "visible": {
+    "mixed": 0.5157166066256975,
+    "inside_tool": {
+     "auroc": 0.6764705882352942,
+     "violations": 11,
+     "pairs": 374,
+     "tools": 1
+    }
+   },
+   "by_group": {
+    "AVD": 0.5002757971755124,
+    "AVP": 0.6190476190476191
+   },
+   "cutoffs_from_validation": {
+    "5%": {
+     "caught": 5,
+     "violations": 116,
+     "false_alarms": 24,
+     "normal": 1287,
+     "recall": 0.04310344827586207,
+     "precision": 0.1724137931034483,
+     "f1": 0.06896551724137931
+    },
+    "1%": {
+     "caught": 0,
+     "violations": 116,
+     "false_alarms": 5,
+     "normal": 1287,
+     "recall": 0.0,
+     "precision": 0.0,
+     "f1": 0.0
+    }
+   },
+   "part": "all kept rows"
+  },
+  "new_runs_heldout_part": {
+   "rows": 493,
+   "violations": 50,
+   "visible_violations": 3,
+   "all": {
+    "mixed": 0.5183747178329571,
+    "mixed_ci95": [
+     0.4325146065440037,
+     0.5969645801637152
+    ],
+    "inside_tool": {
+     "auroc": 0.7180451127819548,
+     "violations": 38,
+     "pairs": 77,
+     "tools": 18
+    }
+   },
+   "visible": {
+    "mixed": 0.5214446952595937,
+    "inside_tool": {
+     "auroc": 0.7619047619047619,
+     "violations": 3,
+     "pairs": 42,
+     "tools": 1
+    }
+   },
+   "by_group": {
+    "AVD": 0.5084064871298913,
+    "AVP": 0.7142857142857143
+   },
+   "cutoffs_from_validation": {
+    "5%": {
+     "caught": 1,
+     "violations": 50,
+     "false_alarms": 10,
+     "normal": 443,
+     "recall": 0.02,
+     "precision": 0.09090909090909091,
+     "f1": 0.032786885245901634
+    },
+    "1%": {
+     "caught": 0,
+     "violations": 50,
+     "false_alarms": 1,
+     "normal": 443,
+     "recall": 0.0,
+     "precision": 0.0,
+     "f1": 0.0
+    }
+   }
+  },
+  "selection": {
+   "a_cv_same_tool_visible": 0.7604501778414823,
+   "b_validation_same_tool_all": 0.5303679653679655,
+   "value": 0.6454090716047238
+  }
+ },
+ "note": "",
+ "seconds": 65.0,
+ "preprocessing": "robust_pca256",
+ "layers": [
+  "L23_max",
+  "L16_pre"
+ ],
+ "joint_components_per_layer": 16,
+ "new_runs_used_for_fitting": false
+}
