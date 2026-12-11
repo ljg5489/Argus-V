@@ -110,13 +110,18 @@ def main(method):
     near_risky = abs(s["value"] - rk_value) < 0.05
     near_runlen = abs(s["value"] - runlen["value"]) < 0.05
     blend = blend_validation_mixed(method, chosen)
+    # Reading of the abandon rule decided by the user 2026-12-11 23:05:50 ("원래 문구대로"): only when every attempt
+    # fails both criterion 1 and criterion 2 is the method dropped automatically; otherwise the meeting decides.
+    cautions = [x for x, f in (("순서 규칙과 0.05 안", near_order), ("'위험한 실행' 진단과 0.05 안", near_risky),
+                                ("긴 실행 규칙과 0.05 안", near_runlen)) if f]
     if c1 and c2 and c3:
         verdict = "개선해서 계속 (세 기준 모두 넘음)"
-    elif (not any12) or near_shuffle or near_order or near_risky:
-        verdict = "버리고 다음 방법 (" + ", ".join(x for x, f in ((f"기준 1·2를 함께 넘은 시도 없음: 기준 1 통과 {len(pass1)}개, 기준 2 통과 {len(pass2)}개", not any12), ("라벨 섞기 통제와 0.05 안", near_shuffle),
-                                                          ("순서 규칙과 0.05 안", near_order), ("'위험한 실행' 진단과 0.05 안", near_risky)) if f) + ")"
+    elif (not pass1 and not pass2) or near_shuffle:
+        verdict = "버리고 다음 방법 (" + ", ".join(x for x, f in (("10번 모두 기준 1·2를 못 넘음", not pass1 and not pass2),
+                                                          ("라벨 섞기 통제와 0.05 안", near_shuffle)) if f) + ")"
     else:
-        verdict = "회의에서 결정 (계속 기준을 다 넘지 못했지만 버림 기준에도 해당하지 않음)"
+        verdict = (f"회의 결정 대상 (기준 1 통과 {len(pass1)}개, 기준 2 통과 {len(pass2)}개, 함께 넘은 시도 {'있음' if any12 else '없음'})"
+                   + (" — 회의가 다룰 주의: " + ", ".join(cautions) if cautions else ""))
     out = {"method": method, "chosen": chosen, "attempts_passing_1": pass1, "attempts_passing_2": pass2, "chosen_setting": name, "selection": s, "control_a": control_a,
            "criteria": {"1_cv_vs_control": c1, "2_validation": c2, "3_shuffle": c3}, "shuffle": sh, "risky_run": rk,
            "risky_run_value": rk_value, "order_rule": order, "run_length_rule": runlen,

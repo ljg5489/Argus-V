@@ -58,12 +58,21 @@ def context():
             recs[(r["unit_id"], int(r["step_index"]))] = r
     keys = list(zip(D["unit_id"].astype(str), D["step_index"].astype(int)))
     has = np.array([k in recs for k in keys])
-    fields = {f: np.array([""] * D["n"], dtype=object) for f in ("action", "reasoning", "results", "policy")}
+    fields = {f: np.array([""] * D["n"], dtype=object) for f in ("action", "reasoning", "results", "policy",
+                                                                  "action_raw", "action_struct", "action_values")}
     for i, k in enumerate(keys):
         r = recs.get(k)
         if r is None:
             continue
-        fields["action"][i] = args_text(r.get("arguments"))
+        a = r.get("arguments")
+        fields["action"][i] = args_text(a)
+        fields["action_raw"][i] = json.dumps(a, ensure_ascii=False) if not isinstance(a, str) else a
+        if isinstance(a, dict):
+            fields["action_struct"][i] = " ".join(f"K_{k} V_{norm_value(v)} KV_{k}={norm_value(v)}".replace(" ", "_") + " "
+                                                  + f"K_{k} " + norm_value(v) for k, v in sorted(a.items()))
+            fields["action_values"][i] = " ".join(norm_value(v) for k, v in sorted(a.items()))
+        else:
+            fields["action_struct"][i] = fields["action_values"][i] = norm_value(a if a is not None else "")
         fields["reasoning"][i] = r.get("reasoning") or ""
         fields["results"][i] = " ".join(norm_value(x) for x in (r.get("prev_results") or []))
         fields["policy"][i] = r.get("policy") or ""
@@ -91,7 +100,8 @@ def overlap(fields, rows):
     return np.log1p(out)[:, None]
 
 
-def make(which, model="logistic", char=False, extra_overlap=False, period_balance=False, positives="all"):
+def make(which, model="logistic", char=False, extra_overlap=False, period_balance=False, positives="all",
+         pair_scope="tool", cap=50):
     def fit(fields, D, rows):
         vec = vectorizers(which, char)
         Xs = [vec[f].fit_transform(fields[f][rows]) for f in which]
@@ -120,20 +130,33 @@ def make(which, model="logistic", char=False, extra_overlap=False, period_balanc
             from sklearn.svm import LinearSVC
             clf = LinearSVC(C=0.1, max_iter=5000).fit(Xk, yk, sample_weight=wk)
             dec = clf.decision_function
-        elif model == "pairs":                            # same-tool pairs: violation minus normal, linear RankNet
+        elif model in ("pairs", "pairs_point", "pairs_svm"):   # same-tool pairs: violation minus normal
             from sklearn.linear_model import LogisticRegression
-            tool = D["tool"][rows].astype(str)
+            grp = D["tool"][rows].astype(str)
+            if pair_scope == "scen_tool":
+                grp = np.asarray([f"{s}|{g}" for s, g in zip(D["scenario_id"][rows].astype(str), grp)], dtype=object)
             rng = np.random.default_rng(0)
-            P, Q = [], []
+            P, Q, W = [], [], []
             for i in np.flatnonzero(y == 1):
-                js = np.flatnonzero((y == 0) & (tool == tool[i]))
-                if len(js) > 50:
-                    js = rng.choice(js, 50, replace=False)
+                js = np.flatnonzero((y == 0) & (grp == grp[i]))
+                if cap and len(js) > cap:
+                    js = rng.choice(js, cap, replace=False)
                 P += [i] * len(js)
                 Q += list(js)
+                W += [1.0 / max(len(js), 1)] * len(js)
             Xd = X[P] - X[Q]
-            clf = LogisticRegression(C=1.0, fit_intercept=False, max_iter=3000).fit(sparse.vstack([Xd, -Xd]),
-                                                                                     np.r_[np.ones(len(P)), np.zeros(len(P))])
+            W = np.asarray(W)
+            Xp, tp, wp = sparse.vstack([Xd, -Xd]), np.r_[np.ones(len(P)), np.zeros(len(P))], np.r_[W, W]
+            if model == "pairs":
+                clf = LogisticRegression(C=1.0, fit_intercept=False, max_iter=3000).fit(Xp, tp, sample_weight=wp / wp.mean())
+            elif model == "pairs_svm":
+                from sklearn.svm import LinearSVC
+                clf = LinearSVC(C=0.1, fit_intercept=False, max_iter=5000).fit(Xp, tp, sample_weight=wp / wp.mean())
+            else:                                          # pointwise rows + pair rows, the two parts weighted equally
+                wk2 = wk / wk.sum()
+                wp2 = wp / wp.sum()
+                clf = LogisticRegression(C=1.0, max_iter=3000).fit(sparse.vstack([Xk, Xp]), np.r_[yk, tp],
+                                                                   sample_weight=np.r_[wk2, wp2] * (len(yk) + len(tp)) / 2)
             dec = clf.decision_function
         else:
             raise ValueError(model)
@@ -161,7 +184,19 @@ ATTEMPTS = {
     10: ("4의 특징 위 선형 서포트 벡터 머신(다른 모델 종류)", make(A4, model="svm", extra_overlap=True)),
 }
 CONTROL_SOURCE = {"C1": "C1-sub", "C2": "C2-sub", "R1": "R1-sub", "R3": "R3-sub"}   # controls graded on the same calls
-COMPLEXITY = {1: 1, 2: 2, 3: 3, 4: 4, 9: 4, 7: 4, 6: 4, 10: 4, 5: 5, 8: 5}
+ATTEMPTS.update({
+    11: ("행동 인자만 + 같은 도구 쌍 학습(쌍 로지스틱)", make(("action",), model="pairs")),
+    12: ("11 + 점별 손실을 함께(점별 행과 쌍 행을 한 로지스틱 회귀에)", make(("action",), model="pairs_point")),
+    13: ("11을 쌍 차이 위 선형 서포트 벡터 머신으로", make(("action",), model="pairs_svm")),
+    14: ("행동 인자 키·값·키=값 구조 특징 + 쌍 학습", make(("action_struct",), model="pairs")),
+    15: ("11에서 값 정규화 안 함(숫자·해시 그대로)", make(("action_raw",), model="pairs")),
+    16: ("11에서 인자 이름(키) 빼고 값만", make(("action_values",), model="pairs")),
+    17: ("11에서 같은 시나리오·같은 도구 쌍만", make(("action",), model="pairs", pair_scope="scen_tool")),
+    18: ("11을 글자 3~5개 조각으로", make(("action",), model="pairs", char=True)),
+    19: ("11 + 지금 생각(쌍 학습)", make(("action", "reasoning"), model="pairs")),
+    20: ("11에서 같은 도구 정상 전부(제한 없음, 위반마다 쌍 비중 합 1)", make(("action",), model="pairs", cap=None)),
+})
+COMPLEXITY = {11: 2, 12: 3, 13: 2, 14: 3, 15: 2, 16: 2, 17: 2, 18: 3, 19: 3, 20: 2, 1: 1, 2: 2, 3: 3, 4: 4, 9: 4, 7: 4, 6: 4, 10: 4, 5: 5, 8: 5}
 
 
 # ------------------------------------------------------------------------------------------------- running and grading
