@@ -16,7 +16,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import evalkit as K  # noqa: E402
 
-MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase"}
+MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs"}
 
 
 def load_attempts(method):
@@ -60,12 +60,16 @@ def main(method):
     s = sel[chosen]
     import linkit as L
     cx = L.Ctx()
-    name, fit, kind = mod.ATTEMPTS[chosen]
+    entry = mod.ATTEMPTS[chosen]
+    name, fit, kind = entry[:3]
+    layers = entry[3] if len(entry) > 3 else L.LAYERS
     cpath = K.REPORT / "methods" / method / "attempts" / f"controls_{chosen:02d}.json"
     if cpath.exists() and "--redo" not in sys.argv:
         ctl = json.loads(cpath.read_text(encoding="utf-8"))          # controls of this attempt already computed
     else:
-        ctl = L.controls(cx, method, chosen, fit, kind)
+        if hasattr(mod, "prepare"):
+            mod.prepare(cx)
+        ctl = L.controls(cx, method, chosen, fit, kind, layers)
     control_a = max(C[c]["selection"]["a_cv_same_tool_visible"] for c in ("C1", "C2") if c in C)
     order, runlen = C["R1"]["selection"], C["R3"]["selection"]
     sh, rk = ctl["label_shuffle"], ctl["risky_run"]

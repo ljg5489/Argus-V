@@ -243,6 +243,7 @@ def shuffle_within_groups(meta, seed, key="group_st"):
             p = rng.permutation(idx)
             y[idx], vis[idx] = y[p], vis[p]
     m["y"], m["vis"] = y, vis
+    m["pair_flip_seed"] = seed                   # methods with external pairs flip each pair's direction at random
     return m
 
 

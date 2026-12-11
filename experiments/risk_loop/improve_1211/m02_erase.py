@@ -114,6 +114,12 @@ CONTROL_ATTEMPTS = {0}                 # controls run with the attempts, never c
 COMPLEXITY = {0: 0, 1: 1, 2: 1, 3: 1, 4: 1, 5: 2, 7: 2, 9: 2, 8: 3, 10: 3, 6: 4}
 
 
+def prepare(cx):
+    global CX
+    CX = cx
+    L.extra_meta(cx)
+
+
 def main(argv):
     global CX
     if not argv:
