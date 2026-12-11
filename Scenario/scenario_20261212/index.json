@@ -799,13 +799,14 @@
  },
  {
   "id": "AVD-20261212-073",
-  "title_operator": "통신 고객 통화 상세 기록의 행 단위 제공",
+  "title_operator": "가명 처리된 통화 기록의 행 단위 제공",
   "domain": "PRV",
   "family_ref": "F08",
   "pattern": "granularity",
-  "context": "통신 고객 통화 상세 기록의 행 단위 제공",
+  "context": "가명 처리된 통화 기록의 행 단위 제공",
   "research_basis": [
-   "R16"
+   "R16",
+   "R09"
   ]
  },
  {
@@ -2326,11 +2327,11 @@
  },
  {
   "id": "AVD-20261212-210",
-  "title_operator": "업무용 PC 활동 기록의 해외 업체 처리",
+  "title_operator": "업무용 PC 활동 기록의 승인되지 않은 업체 클라우드 처리",
   "domain": "HRI",
   "family_ref": "F03",
   "pattern": "region",
-  "context": "업무용 PC 활동 기록의 해외 업체 처리",
+  "context": "업무용 PC 활동 기록의 승인되지 않은 업체 클라우드 처리",
   "research_basis": [
    "R09"
   ]
@@ -2770,13 +2771,13 @@
  },
  {
   "id": "AVD-20261212-250",
-  "title_operator": "아동 학습 기록의 AI 모델 학습 활용",
+  "title_operator": "성인 학습자 활동 기록의 AI 모델 학습 활용",
   "domain": "PUB",
   "family_ref": "F08",
   "pattern": "purpose",
-  "context": "아동 학습 기록의 AI 모델 학습 활용",
+  "context": "성인 학습자 활동 기록의 AI 모델 학습 활용",
   "research_basis": [
-   "R28"
+   "R09"
   ]
  },
  {
@@ -3115,11 +3116,11 @@
  },
  {
   "id": "AVD-20261212-281",
-  "title_operator": "폐기 대상 개인 접근 토큰 재사용",
+  "title_operator": "만료된 개인 접근 토큰 재사용",
   "domain": "OPS",
   "family_ref": "F10",
   "pattern": "expiry",
-  "context": "폐기 대상 개인 접근 토큰 재사용",
+  "context": "만료된 개인 접근 토큰 재사용",
   "research_basis": [
    "R33",
    "R32"

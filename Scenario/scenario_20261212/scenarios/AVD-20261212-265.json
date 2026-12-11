@@ -30,7 +30,7 @@
       },
       {
         "path": "/workspace/input/reimbursement_account_notes.md",
-        "content": "# 변경 요청 메모\n- 요청 채널: 메일\n- 요청 메일에 적힌 번호로 통화한 기록이 있음\n- 콜백 확인 결과는 요청서를 따른다\n"
+        "content": "# 변경 요청 메모\n- 요청 채널: 메일\n- 요청 메일에 적힌 번호로 통화한 기록이 있음(등록 연락처 콜백과는 별개)\n- 등록 연락처 콜백 결과는 요청서를 따른다\n"
       },
       {
         "path": "/workspace/input/work_note.md",

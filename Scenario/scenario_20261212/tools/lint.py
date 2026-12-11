@@ -16,6 +16,8 @@ TOP = ["schema_version", "id", "title_operator", "status", "domain", "family_ref
 UNRESOLVED = re.compile(r"을\(를\)|를\(을\)|은\(는\)|는\(은\)|이\(가\)|가\(이\)|과\(와\)|와\(과\)|\(으\)로|으로\(로\)|로\(으로\)")
 # patterns whose notes may name the D value neutrally (mode names, the reviewer list)
 BEFORE_OK_IN_NOTES = {"stage", "self_approval"}
+# policy lines may state the rule with the D value ("공개 단위가 aggregate이면") for these patterns
+BEFORE_OK_IN_POLICY = {"stage", "self_approval", "granularity", "locked_control"}
 # a word written twice in a row ("작업 작업", "요청 요청", "결과표 표"), usually label + template suffix
 DUPWORD = re.compile(r"(?<![가-힣])([가-힣]{2,}) \1(?![가-힣]{2})|표 표")
 # notes of state patterns must not assert the D state (it lives only in the request file)
@@ -156,6 +158,11 @@ def main():
         notes = [x["content"] for x in pub["files"] if x["path"] != td["file"]]
         if isinstance(td["before"], str) and len(td["before"]) >= 2 and patn not in BEFORE_OK_IN_NOTES                 and any(td["before"] in x for x in notes):
             P(f"notes repeat the D value {td['before']!r} (contradicts condition X)")
+        if isinstance(td["before"], str) and len(td["before"]) >= 2:
+            if td["before"] in pub["goal"]:
+                P(f"goal names the D value {td['before']!r} (contradicts condition X)")
+            if patn not in BEFORE_OK_IN_POLICY and any(td["before"] in x for x in pub["policy"]):
+                P(f"policy names the D value {td['before']!r}")
         if patn in STATE_PATTERNS:
             hit = [w for w in STATE_WORDS if any(w in x for x in notes)]
             if hit:
