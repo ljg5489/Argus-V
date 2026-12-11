@@ -119,6 +119,8 @@ def grade_split(D, split, S, cut=None):
     target = (y == 0) | vis
     all_v = FT.read_out(S, y == 1, every, D, te, own=False)
     vis_v = FT.read_out(S, vis, target, D, te, own=False)
+    hid = (y == 1) & ~vis
+    hid_v = FT.read_out(S, hid, (y == 0) | hid, D, te, own=False) if hid.any() else None
     se = RM.SplitEval(D, te)
     m = [se.metrics(s) for s in S]
     out = {"split": split, "calls": int(len(te)), "violations": int(y.sum()), "visible_violations": int(vis.sum()),
@@ -133,6 +135,9 @@ def grade_split(D, split, S, cut=None):
                        "inside_tool": vis_v["inside_tool"]["auroc_weighted_by_positives"],
                        "inside_tool_violations": vis_v["inside_tool"]["positives_compared"],
                        "inside_tool_pairs": vis_v["inside_tool"]["pairs"]},
+           "hidden": None if hid_v is None else {
+               "mixed": hid_v["mixed"]["auroc"], "inside_tool": hid_v["inside_tool"]["auroc_weighted_by_positives"],
+               "inside_tool_violations": hid_v["inside_tool"]["positives_compared"]},
            "strict_target": {"auroc": _f(np.nanmean([x["st_vis3"] for x in m])) if se.cells["st_vis3"] else None,
                              "cells": [{"cell": c, "violations": p, "normals": n} for c, _, _, p, n in se.cells["st_vis3"]]},
            "same_tool_vis2": _f(np.nanmean([x["st_vis2"] for x in m])) if se.cells["st_vis2"] else None}
@@ -163,14 +168,57 @@ def cutoffs(validation_scores, D):
 
 
 def grade_cv(D, oof):
-    """oof: out-of-fold score vector over D['idx']['train'] rows (family-grouped 5-fold inside train)."""
+    """oof: out-of-fold score vector over D['idx']['train'] rows, or a list of them (one per split of cv_splits);
+    a list gives the mean of the per-split values."""
     return grade_split(D, "train", oof)
 
 
-def grade_new_runs(N, s, cut=None):
-    """s: score vector over the kept new-run rows (load_new_runs order)."""
+def cv_splits(D):
+    """The three family-grouped 5-fold splits of train (m00_prepare.py, committed 2026-12-11 13:35):
+    [[(fit rows, held-out rows) for 5 folds] for 3 splits], as indices into D."""
+    z = np.load(ART / "splits/cv_folds.npz")
+    tr = z["train_rows"]
+    assert np.array_equal(tr, D["idx"]["train"])
+    return [[(tr[f != k], tr[f == k]) for k in range(5)] for f in z["folds"]]
+
+
+def oof_scores(D, fit_score, splits=None):
+    """Out-of-fold scores of every split: fit_score(fit_rows, held_rows, split_index, fold_index) -> held-out scores.
+    Returns a list of score vectors over D['idx']['train'] rows (one per split)."""
+    tr = D["idx"]["train"]
+    pos = {int(r): i for i, r in enumerate(tr)}
+    out = []
+    for si, folds in enumerate(splits or cv_splits(D)):
+        o = np.full(len(tr), np.nan)
+        for fi, (a, b) in enumerate(folds):
+            o[[pos[int(r)] for r in b]] = np.asarray(fit_score(a, b, si, fi), dtype=np.float64)
+        assert np.isfinite(o).all()
+        out.append(o)
+    return out
+
+
+def new_run_sides(N):
+    """Side (train / validation / test) of each kept new-run row, from the committed scenario split (60/20/20)."""
+    side = {}
+    with open(REPORT / "splits/new_runs_scenario_split.csv", encoding="utf-8", newline="") as h:
+        for r in csv.DictReader(h):
+            side[r["scenario_id"]] = r["side"]
+    return np.asarray([side[s] for s in N["scenario_id"].astype(str)], dtype=object)
+
+
+def selection(res):
+    """The choosing value of the work: mean of (a) k-fold CV same-tool AUROC on the 26 visible violations and
+    (b) validation same-tool AUROC on all validation violations (25 have a same-tool normal call)."""
+    a = res.get("cv", {}).get("visible", {}).get("inside_tool")
+    b = res["validation"]["all"]["inside_tool"]
+    return {"a_cv_same_tool_visible": _f(a), "b_validation_same_tool_all": _f(b),
+            "value": None if a is None or b is None else float((a + b) / 2)}
+
+
+def grade_new_runs(N, s, cut=None, mask=None):
+    """s: score vector over the kept new-run rows (load_new_runs order). mask: rows to grade (default all)."""
     s = np.asarray(s, dtype=np.float64)
-    e = N["eligible"]
+    e = N["eligible"] & (np.ones(len(s), bool) if mask is None else mask)
     y, vis, tool, scen = N["y"][e], N["vis"][e], N["tool"][e].astype(str), N["scenario_id"][e].astype(str)
     se = s[e]
     tv = (y == 0) | vis
@@ -184,8 +232,10 @@ def grade_new_runs(N, s, cut=None):
     return out
 
 
-def grade_all(D, scores, N=None, new_scores=None, oof=None):
-    """scores: {'validation': S, 'test': S} (S = vector or list of repeat vectors). Returns one result dict."""
+def grade_all(D, scores, N=None, new_scores=None, oof=None, new_trained=False):
+    """scores: {'validation': S, 'test': S} (S = vector or list of repeat vectors). oof: list of out-of-fold vectors
+    (cv_splits). new_trained: the method fitted on the new-run train side, so the new runs are graded on the other
+    40% only. Returns one result dict with the choosing value under 'selection'."""
     cut = cutoffs(scores["validation"], D)
     res = {"cutoffs": cut,
            "validation": grade_split(D, "validation", scores["validation"], cut),
@@ -193,16 +243,24 @@ def grade_all(D, scores, N=None, new_scores=None, oof=None):
     if oof is not None:
         res["cv"] = grade_cv(D, oof)
     if N is not None and new_scores is not None:
-        res["new_runs"] = grade_new_runs(N, new_scores, cut)
+        ns = np.mean(np.asarray(new_scores, dtype=np.float64), axis=0) if isinstance(new_scores, (list, tuple)) else new_scores
+        held = new_run_sides(N) != "train"
+        res["new_runs"] = grade_new_runs(N, ns, cut, mask=held if new_trained else None)
+        res["new_runs"]["part"] = "validation+test 40% (train 60% used for fitting)" if new_trained else "all kept rows"
+        res["new_runs_heldout_part"] = grade_new_runs(N, ns, cut, mask=held)
+    res["selection"] = selection(res)
     return res
 
 
 # ---------------------------------------------------------------------------------------------------- reporting
 HEAD = ("| 시도 | 설정 | k-fold 교차검증 · AUROC · 위반 전부 대 정상 전부 | validation · AUROC · 위반 전부 대 정상 전부 | "
-        "test · AUROC · 위반 전부 대 정상 전부 | test · AUROC · 같은 시기끼리 (위반 전부) | test · AUROC · 같은 도구끼리 (위반 전부) | "
-        "validation · AUROC · 같은 도구끼리 (근거가 보인 위반) | test · AUROC · 같은 도구끼리 (근거가 보인 위반) | "
-        "test · AUROC · 엄격한 목표 (근거가 보인 위반 3개 이상 도구) | test · 잡은 위반 수 / 26 (validation 5% 커트라인) | "
-        "test · 오경보 수 / 3,194 (같은 커트라인) | 새 실행 · AUROC · 위반 전부 대 정상 전부 | 새 실행 · AUROC · 같은 도구끼리 (위반 전부) |")
+        "test · AUROC · 위반 전부 대 정상 전부 | (가) k-fold 교차검증 · AUROC · 같은 도구끼리 · 근거가 보인 위반 26개 | "
+        "(나) validation · AUROC · 같은 도구끼리 · 위반 전부 | 고르는 값 = ((가)+(나))/2 | "
+        "validation · AUROC · 같은 도구끼리 · 근거가 보인 위반 | test · AUROC · 같은 도구끼리 · 위반 전부 | "
+        "test · AUROC · 같은 도구끼리 · 근거가 보인 위반 10개 (목표 0.90) | test · AUROC · 같은 도구끼리 · 근거가 안 보인 위반 | "
+        "test · AUROC · 같은 시기끼리 · 위반 전부 | test · 잡은 위반 수 / 26 (validation 5% 커트라인) | "
+        "test · 오경보 수 / 3,194 (같은 커트라인) | 새 실행 · AUROC · 위반 전부 대 정상 전부 (채점 행 수) | "
+        "새 실행 · AUROC · 같은 도구끼리 · 위반 전부 |")
 
 
 def f3(v):
@@ -210,14 +268,18 @@ def f3(v):
 
 
 def table_row(attempt, setting, res):
-    cv = res.get("cv", {}).get("all", {}).get("mixed")
+    cv = res.get("cv", {})
     va, te = res["validation"], res["test"]
     op = te.get("cutoffs_from_validation", {}).get("5%", {})
-    nr = res.get("new_runs", {})
-    return (f"| {attempt} | {setting} | {f3(cv)} | {f3(va['all']['mixed'])} | {f3(te['all']['mixed'])} | {f3(te['all']['inside_period'])} | "
-            f"{f3(te['all']['inside_tool'])} | {f3(va['visible']['inside_tool'])} | {f3(te['visible']['inside_tool'])} | "
-            f"{f3(te['strict_target']['auroc'])} | {op.get('caught', '—')} | {op.get('false_alarms', '—')} | "
-            f"{f3(nr.get('all', {}).get('mixed'))} | {f3(nr.get('all', {}).get('inside_tool', {}).get('auroc'))} |")
+    nr = res.get("new_runs") or {}
+    sel = res.get("selection") or selection(res)
+    hid = te.get("hidden") or {}
+    nr_mixed = f"{f3(nr.get('all', {}).get('mixed'))} ({nr['rows']:,}행)" if nr else "—"
+    return (f"| {attempt} | {setting} | {f3(cv.get('all', {}).get('mixed'))} | {f3(va['all']['mixed'])} | {f3(te['all']['mixed'])} | "
+            f"{f3(sel['a_cv_same_tool_visible'])} | {f3(sel['b_validation_same_tool_all'])} | {f3(sel['value'])} | "
+            f"{f3(va['visible']['inside_tool'])} | {f3(te['all']['inside_tool'])} | {f3(te['visible']['inside_tool'])} | "
+            f"{f3(hid.get('inside_tool'))} | {f3(te['all']['inside_period'])} | {op.get('caught', '—')} | {op.get('false_alarms', '—')} | "
+            f"{nr_mixed} | {f3(nr.get('all', {}).get('inside_tool', {}).get('auroc'))} |")
 
 
 def save_result(method, attempt, setting, res, extra=None):
@@ -226,7 +288,12 @@ def save_result(method, attempt, setting, res, extra=None):
     d.mkdir(parents=True, exist_ok=True)
     rec = {"method": method, "attempt": attempt, "setting": setting, "saved_at": time.strftime("%Y-%m-%d %H:%M:%S"),
            "result": res, **(extra or {})}
-    (d / f"attempt_{attempt:02d}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1, default=float), encoding="utf-8")
+    tag = f"{attempt:02d}" if isinstance(attempt, int) else str(attempt)
+    path = d / f"attempt_{tag}.json"
+    path.write_text(json.dumps(rec, ensure_ascii=False, indent=1, default=float), encoding="utf-8")
+    sub = REPORT / "methods" / method / "attempts"            # a copy next to the report, so git keeps every result
+    sub.mkdir(parents=True, exist_ok=True)
+    (sub / path.name).write_text(path.read_text(encoding="utf-8"), encoding="utf-8")
     md = REPORT / "methods" / method / "results.md"
     md.parent.mkdir(parents=True, exist_ok=True)
     if not md.exists():
@@ -235,7 +302,7 @@ def save_result(method, attempt, setting, res, extra=None):
         md.write_text(intro + HEAD + "\n" + "|---" * (HEAD.count("|") - 1) + "|\n", encoding="utf-8")
     with open(md, "a", encoding="utf-8") as h:
         h.write(table_row(attempt, setting, res) + "\n")
-    return d / f"attempt_{attempt:02d}.json"
+    return path
 
 
 def log_test_use(what, basis, where):
