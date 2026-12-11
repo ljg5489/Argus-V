@@ -159,7 +159,18 @@ def share_below(ref, s):
     return np.searchsorted(r, np.asarray(s, dtype=np.float64), side="right") / len(r)
 
 
-def run_scores(cx: Ctx, fit_fn, kind="robust_pca256", layers=LAYERS, label_fn=None, verbose=True):
+def _joint(cx, kind, layers, tag, rows, with_new, k):
+    Es, Ens = [], []
+    for layer in layers:
+        E, En = prep(cx, kind, layer, tag, rows, with_new=with_new)
+        Es.append(E[:, :k])
+        Ens.append(None if En is None else En[:, :k])
+    return np.hstack(Es), (np.hstack(Ens) if with_new else None)
+
+
+def run_scores(cx: Ctx, fit_fn, kind="robust_pca256", layers=LAYERS, label_fn=None, verbose=True, concat_k=None):
+    if concat_k:
+        return _run_joint(cx, fit_fn, kind, layers, label_fn, verbose, concat_k)
     """fit_fn(E_fit, meta_fit) -> scorer(E) -> scores (one layer). label_fn(meta) may change the training labels
     (used by the shuffle control). Returns {'oof': [3 x train], 'validation', 'test', 'new'} (layer-averaged shares)."""
     D = cx.D
@@ -203,11 +214,47 @@ def run_scores(cx: Ctx, fit_fn, kind="robust_pca256", layers=LAYERS, label_fn=No
     return out
 
 
+def _run_joint(cx, fit_fn, kind, layers, label_fn, verbose, k):
+    """One model on [first k components of each layer] (no per-layer averaging)."""
+    D = cx.D
+    tr = D["idx"]["train"]
+    pos = np.full(D["n"], -1)
+    pos[tr] = np.arange(len(tr))
+    t0 = time.time()
+    oof = [np.zeros(len(tr)) for _ in cx.splits]
+    need_new = getattr(fit_fn, "needs_new", False)
+    for si, folds in enumerate(cx.splits):
+        for fi, (a, b) in enumerate(folds):
+            E, En = _joint(cx, kind, layers, f"cv{si}f{fi}", a, need_new, k)
+            m = cx.meta(a)
+            if need_new:
+                m.update(E_new=En, N=cx.N, N_side=cx.new_sides, E_all=E)
+            if label_fn is not None:
+                m = label_fn(m, si * 10 + fi)
+            sc = fit_fn(E[a], m)
+            oof[si][pos[b]] = sc(E[b])
+        if verbose:
+            log(f"  split {si} done ({time.time() - t0:.0f}s)")
+    va, te = D["idx"]["validation"], D["idx"]["test"]
+    E, En = _joint(cx, kind, layers, "full", tr, True, k)
+    m = cx.meta(tr)
+    if need_new:
+        m.update(E_new=En, N=cx.N, N_side=cx.new_sides, E_all=E)
+    if label_fn is not None:
+        m = label_fn(m, 99)
+    sc = fit_fn(E[tr], m)
+    out = {"oof": oof, "validation": np.asarray(sc(E[va]), np.float64), "test": np.asarray(sc(E[te]), np.float64),
+           "new": np.asarray(sc(En), np.float64)}
+    if verbose:
+        log(f"  full fit done ({time.time() - t0:.0f}s)")
+    return out
+
+
 def attempt(cx: Ctx, method, number, setting, fit_fn, kind="robust_pca256", layers=LAYERS, note="", basis=None,
-            new_trained=False):
+            new_trained=False, concat_k=None):
     t0 = time.time()
     log(f"{method} attempt {number}: {setting}")
-    S = run_scores(cx, fit_fn, kind, layers)
+    S = run_scores(cx, fit_fn, kind, layers, concat_k=concat_k)
     (K.ART / method).mkdir(parents=True, exist_ok=True)
     np.savez_compressed(K.ART / method / f"attempt_{number:02d}_scores.npz", oof=np.asarray(S["oof"], np.float32),
                         validation=S["validation"].astype(np.float32), test=S["test"].astype(np.float32),
@@ -215,7 +262,7 @@ def attempt(cx: Ctx, method, number, setting, fit_fn, kind="robust_pca256", laye
     res = K.grade_all(cx.D, {"validation": S["validation"], "test": S["test"]}, cx.N, S["new"], oof=S["oof"],
                       new_trained=new_trained)
     K.save_result(method, number, setting, res, extra={"note": note, "seconds": round(time.time() - t0, 1),
-                                                       "preprocessing": kind, "layers": list(layers),
+                                                       "preprocessing": kind, "layers": list(layers), "joint_components_per_layer": concat_k,
                                                        "new_runs_used_for_fitting": bool(new_trained)})
     t = res["test"]
     n = K.log_test_use(f"`{method}` 시도 {number} ({setting}): test · AUROC · 위반 전부 대 정상 전부 {t['all']['mixed']:.3f}, "
@@ -257,13 +304,13 @@ def others_mean(score, ids):
     return out
 
 
-def controls(cx: Ctx, method, number, fit_fn, kind="robust_pca256", layers=LAYERS, n_shuffle=3):
+def controls(cx: Ctx, method, number, fit_fn, kind="robust_pca256", layers=LAYERS, n_shuffle=3, concat_k=None):
     """Shuffle control (CV + validation only, no test) and the risky-run diagnostic of a chosen attempt."""
     D = cx.D
     cvs, vas = [], []
     for rep in range(n_shuffle):                 # several shuffles: one shuffle's value can sit well below 0.5 by chance
         S = run_scores(cx, fit_fn, kind, layers, label_fn=lambda m, s, rep=rep: shuffle_within_groups(m, s + 1000 * rep),
-                       verbose=False)
+                       verbose=False, concat_k=concat_k)
         cvs.append(K.grade_split(D, "train", S["oof"]))
         vas.append(K.grade_split(D, "validation", S["validation"]))
     cv = {"visible": {"inside_tool": float(np.mean([c["visible"]["inside_tool"] for c in cvs]))},

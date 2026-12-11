@@ -16,7 +16,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import evalkit as K  # noqa: E402
 
-MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs"}
+MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs", "m05_nonlinear": "m05_nonlinear"}
 
 
 def load_attempts(method):
@@ -69,7 +69,7 @@ def main(method):
     else:
         if hasattr(mod, "prepare"):
             mod.prepare(cx)
-        ctl = L.controls(cx, method, chosen, fit, kind, layers)
+        ctl = L.controls(cx, method, chosen, fit, kind, layers, concat_k=getattr(mod, "CONCAT_K", {}).get(chosen))
     control_a = max(C[c]["selection"]["a_cv_same_tool_visible"] for c in ("C1", "C2") if c in C)
     order, runlen = C["R1"]["selection"], C["R3"]["selection"]
     sh, rk = ctl["label_shuffle"], ctl["risky_run"]
