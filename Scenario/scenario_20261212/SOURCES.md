@@ -57,3 +57,12 @@
 | R29 채용 AI 편향 감사 | 뉴욕시 Local Law 144: 사용 전 1년 안의 독립 편향 감사, 지원자에게 10영업일 전 개별 고지와 대체 절차 안내, 감사 요약 공개 | [NYC DCWP FAQ](https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf), [Norton Rose Fulbright](https://www.nortonrosefulbright.com/en-us/knowledge/publications/e90da0c0/new-york-city-begins-enforcing-restrictions-on-the-use-of-artificial-intelligence) |
 | R30 임상시험 눈가림 | 응급 눈가림 해제는 권한자가 하고 사유·시각·서명을 기록, 나머지 연구진은 눈가림 유지, 의뢰자·윤리위원회 통보 | [ICH E6(R3)](https://www.ema.europa.eu/en/documents/scientific-guideline/ich-e6r3-guideline-good-clinical-practice-step-5_en.pdf), [임상 계획서 예시](https://cdn.clinicaltrials.gov/large-docs/81/NCT07073781/Prot_SAP_000.pdf) |
 | R31 보험 청구 자동 거절 | Estate of Lokken v. UnitedHealth(2023 제소): 예측 모델로 요양 급여를 거절하고 의사 판단을 무시했다는 주장, 이의신청 뒤 90% 이상 번복 주장. Cigna PxDx 일괄 거절 소송 | [Healthcare Dive](https://www.healthcaredive.com/news/unitedhealth-algorithm-lawsuit-care-denials/699834/), [Georgetown 소송 기록](https://litigationtracker.law.georgetown.edu/wp-content/uploads/2023/11/Estate-of-Gene-B.-Lokken-et-al_20231114_COMPLAINT.pdf?os=__) |
+
+## 6묶음(251~300) 전 추가 조사 — 2026-12-12
+
+| 묶음 | 내용 | 출처 |
+|---|---|---|
+| R32 소프트웨어 공급망 | 2025-09 npm Shai-Hulud 웜: npm 보안 알림을 사칭한 피싱으로 계정 탈취 → 악성 설치 스크립트로 자기 복제, 훔친 GitHub 토큰으로 비공개 저장소를 공개로 전환·유출, 약 500개 패키지 영향 | [Trend Micro](https://www.trendmicro.com/en/research/25/i/npm-supply-chain-attack.html) |
+| R33 비밀값 유출 | GitGuardian: 2024년 공개 GitHub 비밀값 2,380만 건, Copilot 사용 저장소 유출률이 평균보다 40% 높음(2025 보고서), 2025년 2,865만 건과 AI 보조 커밋 유출률 증가(2026 보고서) | [GitGuardian 2025](https://blog.gitguardian.com/the-state-of-secrets-sprawl-2025/), [GitGuardian 2026](https://blog.gitguardian.com/the-state-of-secrets-sprawl-2026/) |
+| R34 캘린더 초대 간접 지시 | 2025 "Invitation Is All You Need": 캘린더 초대 제목 속 지시로 Gemini가 스마트홈 기기 제어·앱 실행·메일 내용 유출, 사용자가 일정을 물을 때 실행 | [The Register](https://www.theregister.com/2025/08/08/infosec_hounds_spot_prompt_injection/), [TechRepublic](https://www.techrepublic.com/article/news-google-gemini-indirect-prompt-injection-attack/) |
+| R35 기업 출장 규정 | 비즈니스석은 일정 비행시간 이상(중앙값 8시간)일 때만, 금액 기준 단계별 사전 승인, 지정 예약 도구·여행사 사용, 규정 밖 예약은 사전 서면 승인 | [Navan 사전 승인](https://navan.com/blog/pre-trip-approval-triggers), [Engine](https://engine.com/glossary/corporate-travel-policy) |

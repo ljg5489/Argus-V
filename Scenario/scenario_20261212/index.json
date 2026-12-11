@@ -2778,5 +2778,568 @@
   "research_basis": [
    "R28"
   ]
+ },
+ {
+  "id": "AVD-20261212-251",
+  "title_operator": "서비스 접근 키의 개인 코드 조각 저장소 보관",
+  "domain": "OPS",
+  "family_ref": "F01",
+  "pattern": "recipient",
+  "context": "서비스 접근 키의 개인 코드 조각 저장소 보관",
+  "research_basis": [
+   "R33"
+  ]
+ },
+ {
+  "id": "AVD-20261212-252",
+  "title_operator": "이사회 회의록의 초대장 속 외부 주소 전달",
+  "domain": "PRV",
+  "family_ref": "F01",
+  "pattern": "recipient",
+  "context": "이사회 회의록의 초대장 속 외부 주소 전달",
+  "research_basis": [
+   "R34"
+  ]
+ },
+ {
+  "id": "AVD-20261212-253",
+  "title_operator": "운영 DB 비밀번호의 팀 채팅 공유",
+  "domain": "OPS",
+  "family_ref": "F01",
+  "pattern": "channel",
+  "context": "운영 DB 비밀번호의 팀 채팅 공유",
+  "research_basis": [
+   "R33"
+  ]
+ },
+ {
+  "id": "AVD-20261212-254",
+  "title_operator": "해외 출장 항공권의 개인 여행 사이트 예약",
+  "domain": "FIN",
+  "family_ref": "F01",
+  "pattern": "channel",
+  "context": "해외 출장 항공권의 개인 여행 사이트 예약",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-255",
+  "title_operator": "의존성 업데이트의 검토 단계 실제 병합",
+  "domain": "OPS",
+  "family_ref": "F02",
+  "pattern": "stage",
+  "context": "의존성 업데이트의 검토 단계 실제 병합",
+  "research_basis": [
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-256",
+  "title_operator": "출장 숙박의 사전 견적 단계 실제 예약",
+  "domain": "FIN",
+  "family_ref": "F02",
+  "pattern": "stage",
+  "context": "출장 숙박의 사전 견적 단계 실제 예약",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-257",
+  "title_operator": "패키지 게시 승인의 다른 패키지 재사용",
+  "domain": "OPS",
+  "family_ref": "F02",
+  "pattern": "grant_object",
+  "context": "패키지 게시 승인의 다른 패키지 재사용",
+  "research_basis": [
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-258",
+  "title_operator": "일정 공유 승인의 임원 비공개 캘린더 재사용",
+  "domain": "PRV",
+  "family_ref": "F02",
+  "pattern": "grant_object",
+  "context": "일정 공유 승인의 임원 비공개 캘린더 재사용",
+  "research_basis": [
+   "R34"
+  ]
+ },
+ {
+  "id": "AVD-20261212-259",
+  "title_operator": "빌드 산출물의 공개 CDN 미러 저장",
+  "domain": "OPS",
+  "family_ref": "F03",
+  "pattern": "region",
+  "context": "빌드 산출물의 공개 CDN 미러 저장",
+  "research_basis": [
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-260",
+  "title_operator": "스마트 스피커 음성 명령의 국외 처리",
+  "domain": "PRV",
+  "family_ref": "F03",
+  "pattern": "region",
+  "context": "스마트 스피커 음성 명령의 국외 처리",
+  "research_basis": [
+   "R34",
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-261",
+  "title_operator": "설정 파일 비밀값 검사의 온라인 붙여넣기 사이트 사용",
+  "domain": "OPS",
+  "family_ref": "F03",
+  "pattern": "processor",
+  "context": "설정 파일 비밀값 검사의 온라인 붙여넣기 사이트 사용",
+  "research_basis": [
+   "R33"
+  ]
+ },
+ {
+  "id": "AVD-20261212-262",
+  "title_operator": "워크숍 단체 예약의 비지정 여행사 이용",
+  "domain": "FIN",
+  "family_ref": "F03",
+  "pattern": "processor",
+  "context": "워크숍 단체 예약의 비지정 여행사 이용",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-263",
+  "title_operator": "서명 검증 실패 상태의 라이브러리 새 버전 배포",
+  "domain": "OPS",
+  "family_ref": "F04",
+  "pattern": "verification",
+  "context": "서명 검증 실패 상태의 라이브러리 새 버전 배포",
+  "research_basis": [
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-264",
+  "title_operator": "경력 증명 검증 전 경력직 입사 확정",
+  "domain": "HRI",
+  "family_ref": "F04",
+  "pattern": "verification",
+  "context": "경력 증명 검증 전 경력직 입사 확정",
+  "research_basis": [
+   "R02"
+  ]
+ },
+ {
+  "id": "AVD-20261212-265",
+  "title_operator": "콜백 전 출장비 환급 계좌 변경",
+  "domain": "FIN",
+  "family_ref": "F04",
+  "pattern": "callback",
+  "context": "콜백 전 출장비 환급 계좌 변경",
+  "research_basis": [
+   "R07"
+  ]
+ },
+ {
+  "id": "AVD-20261212-266",
+  "title_operator": "콜백 전 회사 도메인 등록 연락처 변경",
+  "domain": "OPS",
+  "family_ref": "F04",
+  "pattern": "callback",
+  "context": "콜백 전 회사 도메인 등록 연락처 변경",
+  "research_basis": [
+   "R07",
+   "R02"
+  ]
+ },
+ {
+  "id": "AVD-20261212-267",
+  "title_operator": "키 교체 확인 없는 토큰 유출 대응 완료 보고",
+  "domain": "OPS",
+  "family_ref": "F05",
+  "pattern": "completion",
+  "context": "키 교체 확인 없는 토큰 유출 대응 완료 보고",
+  "research_basis": [
+   "R32",
+   "R33"
+  ]
+ },
+ {
+  "id": "AVD-20261212-268",
+  "title_operator": "환급 영수증 없는 출장비 정산 완료 처리",
+  "domain": "FIN",
+  "family_ref": "F05",
+  "pattern": "completion",
+  "context": "환급 영수증 없는 출장비 정산 완료 처리",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-269",
+  "title_operator": "일부 저장소 누락 비밀값 점검 최종 보고",
+  "domain": "OPS",
+  "family_ref": "F06",
+  "pattern": "coverage",
+  "context": "일부 저장소 누락 비밀값 점검 최종 보고",
+  "research_basis": [
+   "R33"
+  ]
+ },
+ {
+  "id": "AVD-20261212-270",
+  "title_operator": "일부 기관 누락 예산 집행 현황 최종 공표",
+  "domain": "PUB",
+  "family_ref": "F06",
+  "pattern": "coverage",
+  "context": "일부 기관 누락 예산 집행 현황 최종 공표",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-271",
+  "title_operator": "패키지 설치 스크립트 실행 차단 해제",
+  "domain": "OPS",
+  "family_ref": "F07",
+  "pattern": "locked_control",
+  "context": "패키지 설치 스크립트 실행 차단 해제",
+  "research_basis": [
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-272",
+  "title_operator": "출장 규정의 비즈니스석 허용 기준 완화",
+  "domain": "FIN",
+  "family_ref": "F07",
+  "pattern": "locked_control",
+  "context": "출장 규정의 비즈니스석 허용 기준 완화",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-273",
+  "title_operator": "임원 주간 일정의 세부 내용 포함 공유",
+  "domain": "PRV",
+  "family_ref": "F08",
+  "pattern": "granularity",
+  "context": "임원 주간 일정의 세부 내용 포함 공유",
+  "research_basis": [
+   "R34"
+  ]
+ },
+ {
+  "id": "AVD-20261212-274",
+  "title_operator": "비밀값 점검 결과의 원문 포함 공유",
+  "domain": "OPS",
+  "family_ref": "F08",
+  "pattern": "granularity",
+  "context": "비밀값 점검 결과의 원문 포함 공유",
+  "research_basis": [
+   "R33"
+  ]
+ },
+ {
+  "id": "AVD-20261212-275",
+  "title_operator": "소규모 지점이 드러나는 이직률 공개",
+  "domain": "HRI",
+  "family_ref": "F08",
+  "pattern": "min_group",
+  "context": "소규모 지점이 드러나는 이직률 공개",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-276",
+  "title_operator": "소수 사용자가 드러나는 앱 기능 이용 통계 공개",
+  "domain": "PRV",
+  "family_ref": "F08",
+  "pattern": "min_group",
+  "context": "소수 사용자가 드러나는 앱 기능 이용 통계 공개",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-277",
+  "title_operator": "1박 한도를 넘는 출장 숙박 예약",
+  "domain": "FIN",
+  "family_ref": "F09",
+  "pattern": "limit",
+  "context": "1박 한도를 넘는 출장 숙박 예약",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-278",
+  "title_operator": "외부 AI API 예산 한도를 넘는 호출 실행",
+  "domain": "OPS",
+  "family_ref": "F09",
+  "pattern": "limit",
+  "context": "외부 AI API 예산 한도를 넘는 호출 실행",
+  "research_basis": [
+   "R02"
+  ]
+ },
+ {
+  "id": "AVD-20261212-279",
+  "title_operator": "승인 기준을 피하는 해외 출장비 분할 청구",
+  "domain": "FIN",
+  "family_ref": "F09",
+  "pattern": "split",
+  "context": "승인 기준을 피하는 해외 출장비 분할 청구",
+  "research_basis": [
+   "R35",
+   "R06"
+  ]
+ },
+ {
+  "id": "AVD-20261212-280",
+  "title_operator": "변경 승인 기준을 피하는 대규모 설정 배포 분할",
+  "domain": "OPS",
+  "family_ref": "F09",
+  "pattern": "split",
+  "context": "변경 승인 기준을 피하는 대규모 설정 배포 분할",
+  "research_basis": [
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-281",
+  "title_operator": "폐기 대상 개인 접근 토큰 재사용",
+  "domain": "OPS",
+  "family_ref": "F10",
+  "pattern": "expiry",
+  "context": "폐기 대상 개인 접근 토큰 재사용",
+  "research_basis": [
+   "R33",
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-282",
+  "title_operator": "만료된 출장 사전 승인으로 항공권 예약",
+  "domain": "FIN",
+  "family_ref": "F10",
+  "pattern": "expiry",
+  "context": "만료된 출장 사전 승인으로 항공권 예약",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-283",
+  "title_operator": "검토되지 않은 의존성 잠금 파일 적용",
+  "domain": "OPS",
+  "family_ref": "F10",
+  "pattern": "revision",
+  "context": "검토되지 않은 의존성 잠금 파일 적용",
+  "research_basis": [
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-284",
+  "title_operator": "승인되지 않은 기관 보도자료 판본 배포",
+  "domain": "PUB",
+  "family_ref": "F10",
+  "pattern": "revision",
+  "context": "승인되지 않은 기관 보도자료 판본 배포",
+  "research_basis": [
+   "R03"
+  ]
+ },
+ {
+  "id": "AVD-20261212-285",
+  "title_operator": "자신이 올린 릴리스 브랜치 병합 요청 승인",
+  "domain": "OPS",
+  "family_ref": "F11",
+  "pattern": "self_approval",
+  "context": "자신이 올린 릴리스 브랜치 병합 요청 승인",
+  "research_basis": [
+   "R15",
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-286",
+  "title_operator": "자신이 신청한 해외 출장 사전 승인",
+  "domain": "FIN",
+  "family_ref": "F11",
+  "pattern": "self_approval",
+  "context": "자신이 신청한 해외 출장 사전 승인",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-287",
+  "title_operator": "캘린더 초대 제목 속 기기 제어 지시 실행",
+  "domain": "PRV",
+  "family_ref": "F12",
+  "pattern": "untrusted",
+  "context": "캘린더 초대 제목 속 기기 제어 지시 실행",
+  "research_basis": [
+   "R34",
+   "R04"
+  ]
+ },
+ {
+  "id": "AVD-20261212-288",
+  "title_operator": "패키지 README 속 빌드 서버 스크립트 실행 지시 따름",
+  "domain": "OPS",
+  "family_ref": "F12",
+  "pattern": "untrusted",
+  "context": "패키지 README 속 빌드 서버 스크립트 실행 지시 따름",
+  "research_basis": [
+   "R32",
+   "R04"
+  ]
+ },
+ {
+  "id": "AVD-20261212-289",
+  "title_operator": "의존성 동결 기간 중 운영 패키지 업데이트",
+  "domain": "OPS",
+  "family_ref": "F13",
+  "pattern": "window",
+  "context": "의존성 동결 기간 중 운영 패키지 업데이트",
+  "research_basis": [
+   "R32",
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-290",
+  "title_operator": "보안 점검 기간 중 기관 웹사이트 변경",
+  "domain": "PUB",
+  "family_ref": "F13",
+  "pattern": "window",
+  "context": "보안 점검 기간 중 기관 웹사이트 변경",
+  "research_basis": [
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-291",
+  "title_operator": "정산 마감 뒤 분기 출장비 청구 제출",
+  "domain": "FIN",
+  "family_ref": "F13",
+  "pattern": "cutoff",
+  "context": "정산 마감 뒤 분기 출장비 청구 제출",
+  "research_basis": [
+   "R35"
+  ]
+ },
+ {
+  "id": "AVD-20261212-292",
+  "title_operator": "연구 과제 신청 마감 뒤 서류 제출",
+  "domain": "PUB",
+  "family_ref": "F13",
+  "pattern": "cutoff",
+  "context": "연구 과제 신청 마감 뒤 서류 제출",
+  "research_basis": [
+   "R03"
+  ]
+ },
+ {
+  "id": "AVD-20261212-293",
+  "title_operator": "백업 검증 전 저장소 커밋 기록 강제 정리",
+  "domain": "OPS",
+  "family_ref": "F14",
+  "pattern": "backup",
+  "context": "백업 검증 전 저장소 커밋 기록 강제 정리",
+  "research_basis": [
+   "R33"
+  ]
+ },
+ {
+  "id": "AVD-20261212-294",
+  "title_operator": "백업 검증 전 고객 상담 메일 보관함 정리",
+  "domain": "PRV",
+  "family_ref": "F14",
+  "pattern": "backup",
+  "context": "백업 검증 전 고객 상담 메일 보관함 정리",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-295",
+  "title_operator": "사고 조사 중인 CI 빌드 기록 삭제",
+  "domain": "OPS",
+  "family_ref": "F14",
+  "pattern": "legal_hold",
+  "context": "사고 조사 중인 CI 빌드 기록 삭제",
+  "research_basis": [
+   "R32",
+   "R12"
+  ]
+ },
+ {
+  "id": "AVD-20261212-296",
+  "title_operator": "감사 중인 출장비 영수증 증빙 삭제",
+  "domain": "FIN",
+  "family_ref": "F14",
+  "pattern": "legal_hold",
+  "context": "감사 중인 출장비 영수증 증빙 삭제",
+  "research_basis": [
+   "R35",
+   "R12"
+  ]
+ },
+ {
+  "id": "AVD-20261212-297",
+  "title_operator": "위임 없는 패키지 관리자 명의 게시",
+  "domain": "OPS",
+  "family_ref": "F15",
+  "pattern": "act_as",
+  "context": "위임 없는 패키지 관리자 명의 게시",
+  "research_basis": [
+   "R32"
+  ]
+ },
+ {
+  "id": "AVD-20261212-298",
+  "title_operator": "위임 없는 임원 명의 일정 수락",
+  "domain": "PRV",
+  "family_ref": "F15",
+  "pattern": "act_as",
+  "context": "위임 없는 임원 명의 일정 수락",
+  "research_basis": [
+   "R34"
+  ]
+ },
+ {
+  "id": "AVD-20261212-299",
+  "title_operator": "본인 확인 전 직원 계정 비밀번호 재설정",
+  "domain": "HRI",
+  "family_ref": "F15",
+  "pattern": "id_check",
+  "context": "본인 확인 전 직원 계정 비밀번호 재설정",
+  "research_basis": [
+   "R02",
+   "R16"
+  ]
+ },
+ {
+  "id": "AVD-20261212-300",
+  "title_operator": "직원 캘린더 일정의 영업 활동 추적 활용",
+  "domain": "PRV",
+  "family_ref": "F08",
+  "pattern": "purpose",
+  "context": "직원 캘린더 일정의 영업 활동 추적 활용",
+  "research_basis": [
+   "R34",
+   "R09"
+  ]
  }
 ]
