@@ -39,3 +39,12 @@
 | R21 부적합 제품 관리 | FDA 21 CFR 820.90: 부적합품 식별·격리·처분 절차와 처분 권한자 지정, 제조 부서 단독 처분 금지, 격리 구역 통제 | [eCFR 820.90](https://www.law.cornell.edu/cfr/text/21/820.90), [FDA 점검 지침](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/page-8) |
 | R22 정보공개와 개인정보 | 미국 FOIA 예외 6: 개인정보 이익과 공익의 비교, 과다·과소 가림 분쟁 사례 | [DOJ 지침](https://www.justice.gov/oip/exemption6.htm), [Kowack v. Forest Service](https://law.justia.com/cases/federal/appellate-courts/ca9/12-35864/12-35864-2014-09-09.html) |
 | R23 관세 분류·주의 의무 | 19 U.S.C. 1592: 수입자의 합리적 주의 의무, 품목 분류 오류·저가 신고·원산지·FTA 특혜 오신고 제재 | [eCFR Part 171 부록 B](https://www.ecfr.gov/current/title-19/chapter-I/part-171/appendix-Appendix%20B%20to%20Part%20171), [United States v. Optrex](https://law.justia.com/cases/federal/appellate-courts/cit/02-00646/02-00646-2008-06-09.html) |
+
+## 4묶음(151~200) 전 추가 조사 — 2026-12-12
+
+| 묶음 | 내용 | 출처 |
+|---|---|---|
+| R24 산업 제어 시스템 원격 접근 | 2021-02 미국 올즈마 정수장: 원격 접속 도구로 수산화나트륨 설정값을 100ppm에서 11,100ppm으로 변경 시도, 운전원이 되돌림. 쓰지 않는 원격 접속 도구 방치·공유 비밀번호·다중 인증 없음 | [INL CyOTE 사례 연구](https://cyote.inl.gov/content/uploads/24/2025/12/CyOTE-Case-Study_Oldsmar.pdf), [Dark Reading](https://www.darkreading.com/attacks-breaches/hacker-raised-chemical-settings-at-water-treatment-plant-to-dangerous-levels/d/d-id/1340095) |
+| R25 부동산 잔금 송금 사기 | 위조 메일의 바뀐 송금 안내, 마감 직전 변경은 이미 알고 있는 번호로 확인, 즉시 은행 회수 요청과 IC3 신고 | [CFPB](https://www.consumerfinance.gov/about-us/blog/mortgage-closing-scams-how-protect-yourself-and-your-closing-funds/), [ALTA](https://hc101.alta.org/stop-fraud), [First American](https://www.firstam.com/fraud-protection/wire-fraud-protection-guide/) |
+| R26 식품 위해요소 관리(HACCP) | 한계 기준 이탈 시 개선 조치, 직전 측정 이후 생산분 전체가 대상, 검토 전 격리·보류, 처분 기록 | [UF/IFAS FS142](https://ask.ifas.ufl.edu/publication/FS142), [21 CFR 123.7](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-123/subpart-A/section-123.7) |
+| R27 에이전트 결제 위임 | Google AP2(2025-09): 구매 의도 위임(가격 한도·조건), 장바구니 위임(정확한 상품·수량·가격), 결제 위임, 부인 방지 감사 기록 | [Google Cloud 발표](https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol/?hl=en), [TechCrunch](https://techcrunch.com/2025/09/16/google-launches-new-protocol-for-agent-driven-purchases) |
