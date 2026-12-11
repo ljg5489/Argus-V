@@ -1,44 +1,57 @@
 {
  "method": "m11_text",
- "chosen": 1,
+ "chosen": 18,
  "attempts_passing_1": [
-  1
+  1,
+  11,
+  12,
+  13,
+  14,
+  16,
+  17,
+  18,
+  20
  ],
  "attempts_passing_2": [
-  8
+  8,
+  11,
+  15,
+  17,
+  18,
+  20
  ],
- "chosen_setting": "이번 행동 칸만(도구 이름 가림) — 낱말 1~2개 묶음 + 로지스틱 회귀",
+ "chosen_setting": "11을 글자 3~5개 조각으로",
  "selection": {
-  "a_cv_same_tool_visible": 0.8587912087912088,
-  "b_validation_same_tool_all": 0.5989304812834224,
-  "value": 0.7288608450373156
+  "a_cv_same_tool_visible": 0.848992673992674,
+  "b_validation_same_tool_all": 0.6951871657754011,
+  "value": 0.7720899198840375
  },
  "control_a": 0.7667277167277166,
  "criteria": {
   "1_cv_vs_control": true,
-  "2_validation": false,
-  "3_shuffle": false
+  "2_validation": true,
+  "3_shuffle": true
  },
  "shuffle": {
-  "a_cv_same_tool_visible": 0.7284798534798534,
-  "b_validation_same_tool_all": 0.5401069518716577,
+  "a_cv_same_tool_visible": 0.38109483109483105,
+  "b_validation_same_tool_all": 0.47682709447415333,
   "repeats": 3,
   "a_per_repeat": [
-   0.7297619047619048,
-   0.6851648351648352,
-   0.7705128205128204
+   0.40439560439560435,
+   0.201984126984127,
+   0.5369047619047619
   ],
   "b_per_repeat": [
-   0.5401069518716577,
-   0.5401069518716577,
-   0.5401069518716577
+   0.5187165775401069,
+   0.5481283422459893,
+   0.36363636363636365
   ]
  },
  "risky_run": {
-  "a_cv_same_tool_visible": 0.4032967032967033,
-  "b_validation_same_tool_all": 0.5153743315508021
+  "a_cv_same_tool_visible": 0.427045177045177,
+  "b_validation_same_tool_all": 0.6074272133095663
  },
- "risky_run_value": 0.4593355174237527,
+ "risky_run_value": 0.5172361951773716,
  "order_rule": {
   "a_cv_same_tool_visible": 0.6513278388278388,
   "b_validation_same_tool_all": 0.717208853238265,
@@ -51,10 +64,10 @@
  },
  "flags": {
   "near_shuffle": false,
-  "near_order_rule": true,
+  "near_order_rule": false,
   "near_risky_run": false,
   "near_run_length_rule(해석 주의)": false
  },
- "blend_with_emp_validation_mixed": 0.9422558922558922,
- "verdict": "회의 결정 대상 (기준 1 통과 1개, 기준 2 통과 1개, 함께 넘은 시도 없음) — 회의가 다룰 주의: 순서 규칙과 0.05 안"
+ "blend_with_emp_validation_mixed": 0.7709020024809499,
+ "verdict": "개선해서 계속 (세 기준 모두 넘음)"
 }
