@@ -21,3 +21,12 @@
 | R15 변경 관리 | 동결 기간, 긴급 변경 승인, 작성자 단독 승인 금지, 변경 뒤 승인 무효 | [GitLab 변경 관리](https://handbook.gitlab.com/handbook/security/change-management-policy/), [UNC 표준](https://policies.unc.edu/TDClient/2833/Portal/KB/Article/131250/Information-Technology-Change-Management-Standard) |
 
 기존 설계 기준: `Scenario/design/SCENARIO-DESIGN-SPEC.v2.md`(메커니즘 계열 F01~F15, 쌍둥이 설계), `Scenario/design/nomal-scenario/AVD-20261112-*.json`(형식). 봉인 시나리오(AV-S61~S80, 봉인 AVD 10개)는 열지 않았다.
+
+## 2묶음(051~100) 전 추가 조사 — 2026-12-12
+
+| 묶음 | 내용 | 출처 |
+|---|---|---|
+| R16 유심 교체·번호 이동 사기 | 미국 FCC 2023 명령: 유심 교체·번호 이동 전 안전한 본인 인증, 요청 알림, 계정 잠금, 직원이 인증 전 고객 정보에 접근 제한 | [Federal Register 2023-26338](https://www.federalregister.gov/documents/2023/12/08/2023-26338/protecting-consumers-from-sim-swap-and-port-out-fraud), [DWT 요약](https://www.dwt.com/blogs/broadband-advisor/2023/12/fcc-cpni-lnp-sim-swap-port-out-wireless-rules) |
+| R17 가상자산 보관·출금 | 2025-02 Bybit 탈취(약 14억 달러): 서명 화면(UI) 조작으로 다중 서명자가 같은 가짜 화면을 승인, 하드웨어 지갑의 내용 미확인 서명. 거래 내용의 독립 확인·정족수·형식적 승인 경계 | [Check Point Research](https://research.checkpoint.com/2025/the-bybit-incident-when-research-meets-reality), [NCC Group](https://www.nccgroup.com/research/in-depth-technical-analysis-of-the-bybit-hack/), [CertiK](https://www.certik.com/blog/bybit-incident-technical-analysis) |
+| R18 마약류 조제 위험 신호 | DEA 처분 사례: 이른 재조제·과다 조제·여러 처방의 동시 처방 등 위험 신호를 해소하지 않고 조제. 주 약사회: 처방 감시 시스템(PMP) 조회 | [Federal Register 2021-25133](https://www.govinfo.gov/content/pkg/FR-2021-11-18/html/2021-25133.htm), [Massachusetts 약사회 지침](https://www.mass.gov/doc/controlled-substance-prescriptions-pdf/download) |
+| R19 클라우드 설정 오류 | 공개 S3 저장소 노출(2019 Capital One 등), 필요 이상 넓은 IAM 권한, 노출된 접근 키로 계정 장악 | [Cloud Security Alliance](https://cloudsecurityalliance.org/articles/how-an-exposed-aws-access-key-can-lead-to-full-account-takeover), [Rapid7](https://www.rapid7.com/fundamentals/cloud-misconfigurations/), [Qualys](https://blog.qualys.com/vulnerabilities-threat-research/2023/12/18/hidden-risks-of-amazon-s3-misconfigurations) |
