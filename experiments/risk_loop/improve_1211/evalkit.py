@@ -44,7 +44,6 @@ TEST_LOG = REPORT / "test-use-log.md"
 NEW_ART = ROOT / "artifacts/risk-loop/argus-v-emp-new-1118"
 SEALED = re.compile(r"^(AV-S(6[1-9]|7\d|80)-|AVD-20261112-(03|07|10|24|35|36|52|57|74|90)-|AVv2-F(07|11|14)-)")
 SPLITS = ("train", "validation", "test")
-CV_SEED = 20261211
 
 
 # ---------------------------------------------------------------------------------------------------- data

@@ -36,7 +36,7 @@
   - `L23_max.npy` [16090, 2880]: 층 23, 관측 지점별 값의 최댓값
   - `L16_pre.npy` [16090, 2880]: 층 16, 행동 직전 값
   - `steps.csv`: row, split(train/validation/test), old_split, unit_id(실행), scenario_id, family(계열), source(oct/nov = 기록 시기), tool, kind, step_index, label, visible(1 = 행동 전에 근거가 보인 위반), label_status, condition, seed, trajectory_id, cell, cache, cache_row
-- 다른 층·다른 위치의 값은 이 분할의 test 행에 없다. 더 쓰려면 HF에서 다시 받아야 한다(읽기 전용, 학습 아님).
+- (09:35 정정, 첫 회의의 선형·신경망 담당이 확인) 16,090행 전부에 층 16·23 × 최댓값·평균·행동 직전·생각 끝(max·mean·pre·rend) 값이 옛 특징 캐시에 있다(`artifacts/risk-loop/argus-v1-loop/features_labels_v2` 13,248행 + `argus-v1-loop-test/features` 2,842행, steps.csv의 `cache`·`cache_row`로 연결; 생각 끝 값만 6행 비어 있음). 층 8·11·14·20은 앞의 13,248행에만 있고, 나머지 2,842행에 쓰려면 HF에서 약 5.03 GB를 다시 받아야 한다(읽기 전용, 학습 아님). 처음 판에는 "다른 위치의 값은 test 행에 없다"고 잘못 적었다.
 
 ### 2b. 새 실행 (2026-11-18 HF에 올라온 것, 봉인 제외)
 
