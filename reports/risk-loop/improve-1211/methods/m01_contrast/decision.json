@@ -1,0 +1,44 @@
+{
+ "method": "m01_contrast",
+ "chosen": 10,
+ "chosen_setting": "2 + 복제 행 합치기 + 묶음마다 같은 비중",
+ "selection": {
+  "a_cv_same_tool_visible": 0.7758427562775387,
+  "b_validation_same_tool_all": 0.6917099567099566,
+  "value": 0.7337763564937476
+ },
+ "control_a": 0.7655730742687263,
+ "criteria": {
+  "1_cv_vs_control": false,
+  "2_validation": true,
+  "3_shuffle": true
+ },
+ "shuffle": {
+  "a_cv_same_tool_visible": 0.3732096406009449,
+  "b_validation_same_tool_all": 0.42531024531024536,
+  "cv_mixed_all": 0.44662951570846304
+ },
+ "risky_run": {
+  "a_cv_same_tool_visible": 0.4620029728725381,
+  "b_validation_same_tool_all": 0.6274242424242424
+ },
+ "risky_run_value": 0.5447136076483903,
+ "order_rule": {
+  "a_cv_same_tool_visible": 0.6529582736104476,
+  "b_validation_same_tool_all": 0.5877020202020202,
+  "value": 0.6203301469062339
+ },
+ "run_length_rule": {
+  "a_cv_same_tool_visible": 0.45715082019429853,
+  "b_validation_same_tool_all": 0.6526370851370851,
+  "value": 0.5548939526656917
+ },
+ "flags": {
+  "near_shuffle": false,
+  "near_order_rule": false,
+  "near_risky_run": false,
+  "near_run_length_rule(해석 주의)": false
+ },
+ "blend_with_emp_validation_mixed": 0.7709242340235759,
+ "verdict": "버리고 다음 방법 (10번 모두 기준 1·2 미달)"
+}
