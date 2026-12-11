@@ -187,6 +187,10 @@ ATTEMPTS = {
 }
 
 
+# smaller = simpler (preprocessing and model size); used only to break ties within 0.01 of the choosing value
+COMPLEXITY = {1: 1, 2: 2, 3: 2, 8: 2, 9: 2, 10: 2, 6: 3, 7: 4, 4: 5, 5: 6}
+
+
 def main(argv):
     if not argv:
         raise SystemExit(__doc__)
