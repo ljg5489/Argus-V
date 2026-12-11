@@ -104,7 +104,9 @@ def svm_rbf(Ef, meta):
 def qda(Ef, meta):
     from sklearn.discriminant_analysis import QuadraticDiscriminantAnalysis
     X, t, _ = _target(Ef, meta)
-    m = QuadraticDiscriminantAnalysis(reg_param=0.5, priors=[0.5, 0.5]).fit(X, t)
+    # solver "eigen" + Ledoit-Wolf shrinkage: a fold can hold fewer visible violations (21) than features (32), which
+    # the default solver rejects (first run 2026-12-11 21:27 stopped on it)
+    m = QuadraticDiscriminantAnalysis(solver="eigen", shrinkage="auto", priors=[0.5, 0.5]).fit(X, t)
     return lambda E: np.diff(m.predict_log_proba(np.asarray(E, np.float64)), axis=1).ravel()
 
 
@@ -142,7 +144,7 @@ ATTEMPTS = {
     6: ("최근접 이웃 대비: 가까운 위반 5개 유사도 − 가까운 정상 5개 유사도(코사인)", knn_contrast, "robust_pca256"),
     7: ("정상 분포 거리(마할라노비스, 수축 공분산) — 정상 호출만으로 맞춤", mahalanobis, "robust_pca256"),
     8: ("RBF 서포트 벡터 머신(클래스 균형)", svm_rbf, "robust_pca256"),
-    9: ("이차 판별 분석(QDA, 공분산 규제 0.5)", qda, "robust_pca256"),
+    9: ("이차 판별 분석(QDA, 공분산 Ledoit–Wolf 수축)", qda, "robust_pca256"),
     10: ("히스토그램 그래디언트 부스팅(잎 8개, 클래스 균형)", hgb, "robust_pca256"),
 }
 CONCAT_K = {n: (32 if n == 2 else 16) for n in ATTEMPTS}

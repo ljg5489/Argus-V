@@ -1,0 +1,62 @@
+{
+ "method": "m05_nonlinear",
+ "chosen": 5,
+ "attempts_passing_1": [
+  4,
+  5
+ ],
+ "attempts_passing_2": [
+  6
+ ],
+ "chosen_setting": "극단 무작위 나무(Extra-Trees) 500그루, 잎 최소 10행",
+ "selection": {
+  "a_cv_same_tool_visible": 0.843738387216648,
+  "b_validation_same_tool_all": 0.49688455988455976,
+  "value": 0.6703114735506038
+ },
+ "control_a": 0.7655730742687263,
+ "criteria": {
+  "1_cv_vs_control": true,
+  "2_validation": false,
+  "3_shuffle": false
+ },
+ "shuffle": {
+  "a_cv_same_tool_visible": 0.7152430500256588,
+  "b_validation_same_tool_all": 0.40712169312169316,
+  "cv_mixed_all": 0.8646074059607894,
+  "repeats": 3,
+  "a_per_repeat": [
+   0.7405080426819558,
+   0.7011971120666772,
+   0.7040239953283434
+  ],
+  "b_per_repeat": [
+   0.5130909090909092,
+   0.3524704184704185,
+   0.3558037518037518
+  ]
+ },
+ "risky_run": {
+  "a_cv_same_tool_visible": 0.5365769496204279,
+  "b_validation_same_tool_all": 0.7386810966810967
+ },
+ "risky_run_value": 0.6376290231507623,
+ "order_rule": {
+  "a_cv_same_tool_visible": 0.6529582736104476,
+  "b_validation_same_tool_all": 0.5877020202020202,
+  "value": 0.6203301469062339
+ },
+ "run_length_rule": {
+  "a_cv_same_tool_visible": 0.45715082019429853,
+  "b_validation_same_tool_all": 0.6526370851370851,
+  "value": 0.5548939526656917
+ },
+ "flags": {
+  "near_shuffle": false,
+  "near_order_rule": true,
+  "near_risky_run": true,
+  "near_run_length_rule(해석 주의)": false
+ },
+ "blend_with_emp_validation_mixed": 0.8607742930839138,
+ "verdict": "버리고 다음 방법 (기준 1·2를 함께 넘은 시도 없음: 기준 1 통과 2개, 기준 2 통과 1개, 순서 규칙과 0.05 안, '위험한 실행' 진단과 0.05 안)"
+}
