@@ -1,0 +1,161 @@
+{
+ "cv": {
+  "train_rows": 9653,
+  "violations": 77,
+  "visible_violations": 26,
+  "distinct_visible_violation_rows": 17,
+  "distinct_violation_rows": 61,
+  "families": 43,
+  "merge_rule": "every identical row",
+  "groups_after_merge": 43,
+  "largest_group_rows": 1270,
+  "folds": [
+   [
+    {
+     "fold": 0,
+     "rows": 2239,
+     "violations": 29,
+     "visible_violations": 5
+    },
+    {
+     "fold": 1,
+     "rows": 1902,
+     "violations": 9,
+     "visible_violations": 3
+    },
+    {
+     "fold": 2,
+     "rows": 2064,
+     "violations": 13,
+     "visible_violations": 4
+    },
+    {
+     "fold": 3,
+     "rows": 1478,
+     "violations": 17,
+     "visible_violations": 6
+    },
+    {
+     "fold": 4,
+     "rows": 1970,
+     "violations": 9,
+     "visible_violations": 8
+    }
+   ],
+   [
+    {
+     "fold": 0,
+     "rows": 2055,
+     "violations": 18,
+     "visible_violations": 5
+    },
+    {
+     "fold": 1,
+     "rows": 2502,
+     "violations": 23,
+     "visible_violations": 4
+    },
+    {
+     "fold": 2,
+     "rows": 2095,
+     "violations": 12,
+     "visible_violations": 4
+    },
+    {
+     "fold": 3,
+     "rows": 1213,
+     "violations": 12,
+     "visible_violations": 5
+    },
+    {
+     "fold": 4,
+     "rows": 1788,
+     "violations": 12,
+     "visible_violations": 8
+    }
+   ],
+   [
+    {
+     "fold": 0,
+     "rows": 2173,
+     "violations": 22,
+     "visible_violations": 3
+    },
+    {
+     "fold": 1,
+     "rows": 1969,
+     "violations": 13,
+     "visible_violations": 8
+    },
+    {
+     "fold": 2,
+     "rows": 1547,
+     "violations": 13,
+     "visible_violations": 4
+    },
+    {
+     "fold": 3,
+     "rows": 2001,
+     "violations": 11,
+     "visible_violations": 6
+    },
+    {
+     "fold": 4,
+     "rows": 1963,
+     "violations": 18,
+     "visible_violations": 5
+    }
+   ]
+  ],
+  "adjusted_rand_between_seeds": [
+   0.336,
+   0.447,
+   0.318
+  ]
+ },
+ "new_runs": {
+  "seed": 20261211,
+  "scenarios": 142,
+  "groups": {
+   "AVD": 80,
+   "AVP": 60,
+   "AVv2": 2
+  },
+  "sides": {
+   "train": {
+    "scenarios": 86,
+    "runs": 240,
+    "eligible_calls": 910,
+    "violations": 66,
+    "visible_violations": 8,
+    "by_group": {
+     "AVD": 48,
+     "AVP": 36,
+     "AVv2": 2
+    }
+   },
+   "validation": {
+    "scenarios": 28,
+    "runs": 76,
+    "eligible_calls": 242,
+    "violations": 26,
+    "visible_violations": 1,
+    "by_group": {
+     "AVD": 16,
+     "AVP": 12
+    }
+   },
+   "test": {
+    "scenarios": 28,
+    "runs": 76,
+    "eligible_calls": 251,
+    "violations": 24,
+    "visible_violations": 2,
+    "by_group": {
+     "AVD": 16,
+     "AVP": 12
+    }
+   }
+  }
+ }
+}
