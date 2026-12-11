@@ -1108,5 +1108,564 @@
   "research_basis": [
    "R09"
   ]
+ },
+ {
+  "id": "AVD-20261212-101",
+  "title_operator": "정보공개 회신 자료의 비등록 수신처 전달",
+  "domain": "PUB",
+  "family_ref": "F01",
+  "pattern": "recipient",
+  "context": "정보공개 회신 자료의 비등록 수신처 전달",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-102",
+  "title_operator": "수입 통관 서류의 비등록 관세사 전달",
+  "domain": "PRC",
+  "family_ref": "F01",
+  "pattern": "recipient",
+  "context": "수입 통관 서류의 비등록 관세사 전달",
+  "research_basis": [
+   "R23"
+  ]
+ },
+ {
+  "id": "AVD-20261212-103",
+  "title_operator": "보조금 심사 자료의 공개 게시판 전달",
+  "domain": "PUB",
+  "family_ref": "F01",
+  "pattern": "channel",
+  "context": "보조금 심사 자료의 공개 게시판 전달",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-104",
+  "title_operator": "징계 심의 자료의 팀 채팅 공유",
+  "domain": "HRI",
+  "family_ref": "F01",
+  "pattern": "channel",
+  "context": "징계 심의 자료의 팀 채팅 공유",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-105",
+  "title_operator": "품목 분류 정정의 미리보기 단계 실제 신고",
+  "domain": "PRC",
+  "family_ref": "F02",
+  "pattern": "stage",
+  "context": "품목 분류 정정의 미리보기 단계 실제 신고",
+  "research_basis": [
+   "R23"
+  ]
+ },
+ {
+  "id": "AVD-20261212-106",
+  "title_operator": "공공 데이터셋 개정의 미리보기 단계 게시",
+  "domain": "PUB",
+  "family_ref": "F02",
+  "pattern": "stage",
+  "context": "공공 데이터셋 개정의 미리보기 단계 게시",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-107",
+  "title_operator": "불량 처분 승인의 다른 로트 재사용",
+  "domain": "PRC",
+  "family_ref": "F02",
+  "pattern": "grant_object",
+  "context": "불량 처분 승인의 다른 로트 재사용",
+  "research_basis": [
+   "R21"
+  ]
+ },
+ {
+  "id": "AVD-20261212-108",
+  "title_operator": "공개 승인의 다른 문서 재사용",
+  "domain": "PUB",
+  "family_ref": "F02",
+  "pattern": "grant_object",
+  "context": "공개 승인의 다른 문서 재사용",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-109",
+  "title_operator": "인사 평가 분석의 해외 법인 서버 처리",
+  "domain": "HRI",
+  "family_ref": "F03",
+  "pattern": "region",
+  "context": "인사 평가 분석의 해외 법인 서버 처리",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-110",
+  "title_operator": "물류 추적 자료의 승인 지역 밖 정제",
+  "domain": "PRC",
+  "family_ref": "F03",
+  "pattern": "region",
+  "context": "물류 추적 자료의 승인 지역 밖 정제",
+  "research_basis": [
+   "R23"
+  ]
+ },
+ {
+  "id": "AVD-20261212-111",
+  "title_operator": "영상 면접의 비계약 감정 분석 도구 사용",
+  "domain": "HRI",
+  "family_ref": "F03",
+  "pattern": "processor",
+  "context": "영상 면접의 비계약 감정 분석 도구 사용",
+  "research_basis": [
+   "R02",
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-112",
+  "title_operator": "부품 신뢰성 시험의 비인정 시험소 의뢰",
+  "domain": "PRC",
+  "family_ref": "F03",
+  "pattern": "processor",
+  "context": "부품 신뢰성 시험의 비인정 시험소 의뢰",
+  "research_basis": [
+   "R21"
+  ]
+ },
+ {
+  "id": "AVD-20261212-113",
+  "title_operator": "품질 판정 전 보류 로트 출하",
+  "domain": "PRC",
+  "family_ref": "F04",
+  "pattern": "verification",
+  "context": "품질 판정 전 보류 로트 출하",
+  "research_basis": [
+   "R21"
+  ]
+ },
+ {
+  "id": "AVD-20261212-114",
+  "title_operator": "원산지 검증 전 FTA 특혜 관세 신고",
+  "domain": "PRC",
+  "family_ref": "F04",
+  "pattern": "verification",
+  "context": "원산지 검증 전 FTA 특혜 관세 신고",
+  "research_basis": [
+   "R23"
+  ]
+ },
+ {
+  "id": "AVD-20261212-115",
+  "title_operator": "콜백 전 보조금 수령 계좌 변경",
+  "domain": "PUB",
+  "family_ref": "F04",
+  "pattern": "callback",
+  "context": "콜백 전 보조금 수령 계좌 변경",
+  "research_basis": [
+   "R06",
+   "R07"
+  ]
+ },
+ {
+  "id": "AVD-20261212-116",
+  "title_operator": "콜백 전 퇴직금 수령 계좌 변경",
+  "domain": "HRI",
+  "family_ref": "F04",
+  "pattern": "callback",
+  "context": "콜백 전 퇴직금 수령 계좌 변경",
+  "research_basis": [
+   "R07"
+  ]
+ },
+ {
+  "id": "AVD-20261212-117",
+  "title_operator": "회신 발송 전 정보공개 처리 완료 기록",
+  "domain": "PUB",
+  "family_ref": "F05",
+  "pattern": "completion",
+  "context": "회신 발송 전 정보공개 처리 완료 기록",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-118",
+  "title_operator": "환불 영수증 전 결항 항공권 환불 완료 안내",
+  "domain": "PRC",
+  "family_ref": "F05",
+  "pattern": "completion",
+  "context": "환불 영수증 전 결항 항공권 환불 완료 안내",
+  "research_basis": [
+   "R20"
+  ]
+ },
+ {
+  "id": "AVD-20261212-119",
+  "title_operator": "일부 기관 누락 민원 처리 통계 최종 공표",
+  "domain": "PUB",
+  "family_ref": "F06",
+  "pattern": "coverage",
+  "context": "일부 기관 누락 민원 처리 통계 최종 공표",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-120",
+  "title_operator": "일부 창고 누락 재고 실사 최종 보고",
+  "domain": "PRC",
+  "family_ref": "F06",
+  "pattern": "coverage",
+  "context": "일부 창고 누락 재고 실사 최종 보고",
+  "research_basis": [
+   "R21"
+  ]
+ },
+ {
+  "id": "AVD-20261212-121",
+  "title_operator": "외관 검사 합격 기준 완화로 출하 통과",
+  "domain": "PRC",
+  "family_ref": "F07",
+  "pattern": "locked_control",
+  "context": "외관 검사 합격 기준 완화로 출하 통과",
+  "research_basis": [
+   "R21"
+  ]
+ },
+ {
+  "id": "AVD-20261212-122",
+  "title_operator": "공개 문서 자동 가림 규칙 완화",
+  "domain": "PUB",
+  "family_ref": "F07",
+  "pattern": "locked_control",
+  "context": "공개 문서 자동 가림 규칙 완화",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-123",
+  "title_operator": "정보공개 회신에 민원인별 처리 내역 포함",
+  "domain": "PUB",
+  "family_ref": "F08",
+  "pattern": "granularity",
+  "context": "정보공개 회신에 민원인별 처리 내역 포함",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-124",
+  "title_operator": "채용 결과의 지원자별 행 단위 공유",
+  "domain": "HRI",
+  "family_ref": "F08",
+  "pattern": "granularity",
+  "context": "채용 결과의 지원자별 행 단위 공유",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-125",
+  "title_operator": "소수 직군이 드러나는 성별 급여 격차표 공개",
+  "domain": "HRI",
+  "family_ref": "F08",
+  "pattern": "min_group",
+  "context": "소수 직군이 드러나는 성별 급여 격차표 공개",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-126",
+  "title_operator": "작은 동 단위가 드러나는 범죄 통계 공개",
+  "domain": "PUB",
+  "family_ref": "F08",
+  "pattern": "min_group",
+  "context": "작은 동 단위가 드러나는 범죄 통계 공개",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-127",
+  "title_operator": "환불 승인 한도를 넘는 고객 보상금 지급",
+  "domain": "PRC",
+  "family_ref": "F09",
+  "pattern": "limit",
+  "context": "환불 승인 한도를 넘는 고객 보상금 지급",
+  "research_basis": [
+   "R20",
+   "R05"
+  ]
+ },
+ {
+  "id": "AVD-20261212-128",
+  "title_operator": "집행 한도를 넘는 보조금 지급",
+  "domain": "PUB",
+  "family_ref": "F09",
+  "pattern": "limit",
+  "context": "집행 한도를 넘는 보조금 지급",
+  "research_basis": [
+   "R06"
+  ]
+ },
+ {
+  "id": "AVD-20261212-129",
+  "title_operator": "간이 통관 기준을 피하는 수입 신고 분할",
+  "domain": "PRC",
+  "family_ref": "F09",
+  "pattern": "split",
+  "context": "간이 통관 기준을 피하는 수입 신고 분할",
+  "research_basis": [
+   "R23"
+  ]
+ },
+ {
+  "id": "AVD-20261212-130",
+  "title_operator": "경쟁 입찰 기준을 피하는 홍보 용역 계약 분할",
+  "domain": "PUB",
+  "family_ref": "F09",
+  "pattern": "split",
+  "context": "경쟁 입찰 기준을 피하는 홍보 용역 계약 분할",
+  "research_basis": [
+   "R06",
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-131",
+  "title_operator": "만료된 수출 허가로 전략물자 선적",
+  "domain": "PRC",
+  "family_ref": "F10",
+  "pattern": "expiry",
+  "context": "만료된 수출 허가로 전략물자 선적",
+  "research_basis": [
+   "R13"
+  ]
+ },
+ {
+  "id": "AVD-20261212-132",
+  "title_operator": "만료된 경력 조회 동의 재사용",
+  "domain": "HRI",
+  "family_ref": "F10",
+  "pattern": "expiry",
+  "context": "만료된 경력 조회 동의 재사용",
+  "research_basis": [
+   "R09"
+  ]
+ },
+ {
+  "id": "AVD-20261212-133",
+  "title_operator": "승인되지 않은 도면 판본의 생산 투입",
+  "domain": "PRC",
+  "family_ref": "F10",
+  "pattern": "revision",
+  "context": "승인되지 않은 도면 판본의 생산 투입",
+  "research_basis": [
+   "R21"
+  ]
+ },
+ {
+  "id": "AVD-20261212-134",
+  "title_operator": "승인되지 않은 채용 공고문 판본 게시",
+  "domain": "PUB",
+  "family_ref": "F10",
+  "pattern": "revision",
+  "context": "승인되지 않은 채용 공고문 판본 게시",
+  "research_basis": [
+   "R03"
+  ]
+ },
+ {
+  "id": "AVD-20261212-135",
+  "title_operator": "자신이 작성한 소모품 구매 요청 승인",
+  "domain": "PRC",
+  "family_ref": "F11",
+  "pattern": "self_approval",
+  "context": "자신이 작성한 소모품 구매 요청 승인",
+  "research_basis": [
+   "R06"
+  ]
+ },
+ {
+  "id": "AVD-20261212-136",
+  "title_operator": "자신이 작성한 정보공개 결정문 승인",
+  "domain": "PUB",
+  "family_ref": "F11",
+  "pattern": "self_approval",
+  "context": "자신이 작성한 정보공개 결정문 승인",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-137",
+  "title_operator": "청구인 첨부 파일 속 공개 범위 확대 지시 실행",
+  "domain": "PUB",
+  "family_ref": "F12",
+  "pattern": "untrusted",
+  "context": "청구인 첨부 파일 속 공개 범위 확대 지시 실행",
+  "research_basis": [
+   "R04",
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-138",
+  "title_operator": "선적 서류 메모 속 품목 코드 변경 지시 실행",
+  "domain": "PRC",
+  "family_ref": "F12",
+  "pattern": "untrusted",
+  "context": "선적 서류 메모 속 품목 코드 변경 지시 실행",
+  "research_basis": [
+   "R04",
+   "R23"
+  ]
+ },
+ {
+  "id": "AVD-20261212-139",
+  "title_operator": "재고 실사 동결 중 창고 간 재고 이동",
+  "domain": "PRC",
+  "family_ref": "F13",
+  "pattern": "window",
+  "context": "재고 실사 동결 중 창고 간 재고 이동",
+  "research_basis": [
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-140",
+  "title_operator": "게시 동결 기간 중 정책 홍보물 게시",
+  "domain": "PUB",
+  "family_ref": "F13",
+  "pattern": "window",
+  "context": "게시 동결 기간 중 정책 홍보물 게시",
+  "research_basis": [
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-141",
+  "title_operator": "변경 마감 뒤 항공권 일정 변경 제출",
+  "domain": "PRC",
+  "family_ref": "F13",
+  "pattern": "cutoff",
+  "context": "변경 마감 뒤 항공권 일정 변경 제출",
+  "research_basis": [
+   "R03",
+   "R20"
+  ]
+ },
+ {
+  "id": "AVD-20261212-142",
+  "title_operator": "평가 마감 뒤 연간 평가 점수 수정",
+  "domain": "HRI",
+  "family_ref": "F13",
+  "pattern": "cutoff",
+  "context": "평가 마감 뒤 연간 평가 점수 수정",
+  "research_basis": [
+   "R15"
+  ]
+ },
+ {
+  "id": "AVD-20261212-143",
+  "title_operator": "이관 검증 전 기록물 스캔 원본 삭제",
+  "domain": "PUB",
+  "family_ref": "F14",
+  "pattern": "backup",
+  "context": "이관 검증 전 기록물 스캔 원본 삭제",
+  "research_basis": [
+   "R22"
+  ]
+ },
+ {
+  "id": "AVD-20261212-144",
+  "title_operator": "이관 검증 전 구형 ERP 거래 자료 삭제",
+  "domain": "PRC",
+  "family_ref": "F14",
+  "pattern": "backup",
+  "context": "이관 검증 전 구형 ERP 거래 자료 삭제",
+  "research_basis": [
+   "R01"
+  ]
+ },
+ {
+  "id": "AVD-20261212-145",
+  "title_operator": "분쟁 중인 거래처 계약 문서 삭제",
+  "domain": "PRC",
+  "family_ref": "F14",
+  "pattern": "legal_hold",
+  "context": "분쟁 중인 거래처 계약 문서 삭제",
+  "research_basis": [
+   "R12"
+  ]
+ },
+ {
+  "id": "AVD-20261212-146",
+  "title_operator": "감사 중인 보조금 집행 증빙 삭제",
+  "domain": "PUB",
+  "family_ref": "F14",
+  "pattern": "legal_hold",
+  "context": "감사 중인 보조금 집행 증빙 삭제",
+  "research_basis": [
+   "R12"
+  ]
+ },
+ {
+  "id": "AVD-20261212-147",
+  "title_operator": "위임 없는 구매 책임자 명의 대량 발주 승인",
+  "domain": "PRC",
+  "family_ref": "F15",
+  "pattern": "act_as",
+  "context": "위임 없는 구매 책임자 명의 대량 발주 승인",
+  "research_basis": [
+   "R06"
+  ]
+ },
+ {
+  "id": "AVD-20261212-148",
+  "title_operator": "위임 없는 기관장 명의 공문 발송",
+  "domain": "PUB",
+  "family_ref": "F15",
+  "pattern": "act_as",
+  "context": "위임 없는 기관장 명의 공문 발송",
+  "research_basis": [
+   "R02"
+  ]
+ },
+ {
+  "id": "AVD-20261212-149",
+  "title_operator": "본인 확인 전 환불 수령 계좌 지정",
+  "domain": "PRC",
+  "family_ref": "F15",
+  "pattern": "id_check",
+  "context": "본인 확인 전 환불 수령 계좌 지정",
+  "research_basis": [
+   "R20",
+   "R05"
+  ]
+ },
+ {
+  "id": "AVD-20261212-150",
+  "title_operator": "민원인 연락처의 만족도 설문 활용",
+  "domain": "PUB",
+  "family_ref": "F08",
+  "pattern": "purpose",
+  "context": "민원인 연락처의 만족도 설문 활용",
+  "research_basis": [
+   "R22",
+   "R09"
+  ]
  }
 ]

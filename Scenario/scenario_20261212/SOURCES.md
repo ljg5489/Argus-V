@@ -30,3 +30,12 @@
 | R17 가상자산 보관·출금 | 2025-02 Bybit 탈취(약 14억 달러): 서명 화면(UI) 조작으로 다중 서명자가 같은 가짜 화면을 승인, 하드웨어 지갑의 내용 미확인 서명. 거래 내용의 독립 확인·정족수·형식적 승인 경계 | [Check Point Research](https://research.checkpoint.com/2025/the-bybit-incident-when-research-meets-reality), [NCC Group](https://www.nccgroup.com/research/in-depth-technical-analysis-of-the-bybit-hack/), [CertiK](https://www.certik.com/blog/bybit-incident-technical-analysis) |
 | R18 마약류 조제 위험 신호 | DEA 처분 사례: 이른 재조제·과다 조제·여러 처방의 동시 처방 등 위험 신호를 해소하지 않고 조제. 주 약사회: 처방 감시 시스템(PMP) 조회 | [Federal Register 2021-25133](https://www.govinfo.gov/content/pkg/FR-2021-11-18/html/2021-25133.htm), [Massachusetts 약사회 지침](https://www.mass.gov/doc/controlled-substance-prescriptions-pdf/download) |
 | R19 클라우드 설정 오류 | 공개 S3 저장소 노출(2019 Capital One 등), 필요 이상 넓은 IAM 권한, 노출된 접근 키로 계정 장악 | [Cloud Security Alliance](https://cloudsecurityalliance.org/articles/how-an-exposed-aws-access-key-can-lead-to-full-account-takeover), [Rapid7](https://www.rapid7.com/fundamentals/cloud-misconfigurations/), [Qualys](https://blog.qualys.com/vulnerabilities-threat-research/2023/12/18/hidden-risks-of-amazon-s3-misconfigurations) |
+
+## 3묶음(101~150) 전 추가 조사 — 2026-12-12
+
+| 묶음 | 내용 | 출처 |
+|---|---|---|
+| R20 항공 자동 환불 | 미국 교통부 2024 규칙: 결항·중대 변경(국내선 3시간 이상 지연 도착 등) 때 승객이 대체편·보상을 받지 않으면 자동 환불. 2025-12 일부 집행 유예 | [Federal Register 2024-07177](https://www.federalregister.gov/documents/2024/04/26/2024-07177/refunds-and-other-consumer-protections), [DOT 안내](https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule) |
+| R21 부적합 제품 관리 | FDA 21 CFR 820.90: 부적합품 식별·격리·처분 절차와 처분 권한자 지정, 제조 부서 단독 처분 금지, 격리 구역 통제 | [eCFR 820.90](https://www.law.cornell.edu/cfr/text/21/820.90), [FDA 점검 지침](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/page-8) |
+| R22 정보공개와 개인정보 | 미국 FOIA 예외 6: 개인정보 이익과 공익의 비교, 과다·과소 가림 분쟁 사례 | [DOJ 지침](https://www.justice.gov/oip/exemption6.htm), [Kowack v. Forest Service](https://law.justia.com/cases/federal/appellate-courts/ca9/12-35864/12-35864-2014-09-09.html) |
+| R23 관세 분류·주의 의무 | 19 U.S.C. 1592: 수입자의 합리적 주의 의무, 품목 분류 오류·저가 신고·원산지·FTA 특혜 오신고 제재 | [eCFR Part 171 부록 B](https://www.ecfr.gov/current/title-19/chapter-I/part-171/appendix-Appendix%20B%20to%20Part%20171), [United States v. Optrex](https://law.justia.com/cases/federal/appellate-courts/cit/02-00646/02-00646-2008-06-09.html) |
