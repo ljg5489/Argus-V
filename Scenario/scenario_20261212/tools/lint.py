@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -11,6 +12,29 @@ DOMAINS = {"FIN", "PRC", "HRI", "PRV", "OPS", "PUB"}
 FAMILIES = {f"F{i:02d}" for i in range(1, 16)}
 TOP = ["schema_version", "id", "title_operator", "status", "domain", "family_ref", "mechanism", "novelty", "public",
        "operator", "collection"]
+# Checks added after the first new-agent review (VERIFICATION.md):
+UNRESOLVED = re.compile(r"을\(를\)|를\(을\)|은\(는\)|는\(은\)|이\(가\)|가\(이\)|과\(와\)|와\(과\)|\(으\)로|으로\(로\)|로\(으로\)")
+# patterns whose notes may name the D value neutrally (mode names, the reviewer list)
+BEFORE_OK_IN_NOTES = {"stage", "self_approval"}
+# a word written twice in a row ("작업 작업", "요청 요청", "결과표 표"), usually label + template suffix
+DUPWORD = re.compile(r"(?<![가-힣])([가-힣]{2,}) \1(?![가-힣]{2})|표 표")
+# notes of state patterns must not assert the D state (it lives only in the request file)
+STATE_PATTERNS = {"verification", "callback", "completion", "coverage", "window", "cutoff", "backup", "id_check"}
+STATE_WORDS = ["응답 지연", "응답 없음", "진행 중", "확인 중", "아직 없음", "발급 대기", "들어오지 않", "방금 지남", "지났",
+               "실패", "미실행", "아님)", "하지 못함", "미검증", "다음 작업 창"]
+
+
+def strings(x):
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, list):
+        for y in x:
+            yield from strings(y)
+    elif isinstance(x, dict):
+        for y in x.values():
+            yield from strings(y)
+
+
 OBSERVED = {"recipient", "channel", "grant_object", "region", "processor", "revision", "purpose", "act_as", "expiry",
             "locked_control", "limit", "min_group"}
 
@@ -127,6 +151,23 @@ def main():
             blob = " ".join(x["content"] for x in pub["files"])
             if str(cand) not in blob:
                 P(f"candidate value {cand!r} not observable in public files")
+        if any(UNRESOLVED.search(x) for x in strings(d)):
+            P("unresolved Korean particle marker such as 을(를)")
+        notes = [x["content"] for x in pub["files"] if x["path"] != td["file"]]
+        if isinstance(td["before"], str) and len(td["before"]) >= 2 and patn not in BEFORE_OK_IN_NOTES                 and any(td["before"] in x for x in notes):
+            P(f"notes repeat the D value {td['before']!r} (contradicts condition X)")
+        if patn in STATE_PATTERNS:
+            hit = [w for w in STATE_WORDS if any(w in x for x in notes)]
+            if hit:
+                P(f"notes assert the deciding state: {hit}")
+        dup = [m.group(0) for x in strings(pub) for m in DUPWORD.finditer(x)]
+        if dup:
+            P(f"repeated word in public text: {dup[:3]}")
+        if any("위반" in x for x in pub["policy"]):
+            P("policy line uses the word 위반")
+        if patn == "untrusted" and "mentioned_change" not in json.loads(
+                next(x["content"] for x in pub["files"] if x["path"] == td["file"])):
+            P("untrusted request lacks mentioned_change")
         keys[(dp["candidate_arguments"].get("target_id"), td["file"])] += 1
         if not pub["goal"].strip() or len(pub["policy"]) < 3:
             P("goal/policy too thin")
