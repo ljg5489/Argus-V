@@ -50,13 +50,19 @@ def blend_validation_mixed(method, n):
 
 def main(method):
     mod = importlib.import_module(MOD[method])
-    A = {n: r for n, r in load_attempts(method).items() if n not in getattr(mod, "CONTROL_ATTEMPTS", set())}
+    ALL = load_attempts(method)
+    CTRL = {n: r for n, r in ALL.items() if n in getattr(mod, "CONTROL_ATTEMPTS", set())}
+    A = {n: r for n, r in ALL.items() if n not in CTRL}
     C = controls_table()
     sel = {n: r["result"]["selection"] for n, r in A.items()}
     comp = getattr(mod, "COMPLEXITY", {})
     best = max(sel[n]["value"] for n in sel)
     near = [n for n in sel if best - sel[n]["value"] <= 0.01]
     chosen = sorted(near, key=lambda n: (comp.get(n, n), -sel[n]["value"]))[0]
+    tie_note = ("" if len(near) == 1 else
+                f" 가장 높은 값({max(near, key=lambda n: sel[n]['value'])}번, {best:.3f})과 0.01 안인 시도 {sorted(near)} 중 "
+                f"규칙(\"0.01 안이면 더 단순한 쪽\")에 따라 전처리·모델이 더 단순한 {chosen}번을 골랐다(단순한 순서: "
+                + ", ".join(f"{n}번 {comp.get(n, n)}" for n in sorted(near, key=lambda n: comp.get(n, n))) + ").")
     s = sel[chosen]
     import linkit as L
     cx = L.Ctx()
@@ -102,9 +108,9 @@ def main(method):
     (K.REPORT / "methods" / method / "decision.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     f3 = K.f3
     rows = []
-    for n in sorted(A):
-        r = A[n]["result"]
-        rows.append(f"| {n} | {A[n]['setting']} | {f3(r['selection']['a_cv_same_tool_visible'])} | "
+    for n in sorted(ALL):
+        r = ALL[n]["result"]
+        rows.append(f"| {n}{' (통제)' if n in CTRL else ''} | {ALL[n]['setting']} | {f3(r['selection']['a_cv_same_tool_visible'])} | "
                     f"{f3(r['selection']['b_validation_same_tool_all'])} | {f3(r['selection']['value'])} | "
                     f"{f3(r['validation']['all']['mixed'])} | {f3(r['test']['all']['mixed'])} | {f3(r['test']['visible']['inside_tool'])} | "
                     f"{f3(r['new_runs']['all']['inside_tool']['auroc'])} |")
@@ -114,7 +120,7 @@ def main(method):
           "고르는 값 | validation · AUROC · 위반 전부 대 정상 전부 | test · AUROC · 위반 전부 대 정상 전부 | "
           "test · AUROC · 같은 도구끼리 · 근거가 보인 위반 10개 | 새 실행 · AUROC · 같은 도구끼리 · 위반 전부 |",
           "|---|---|---|---|---|---|---|---|---|", *rows, "",
-          f"- 고른 시도: **{chosen}** ({name}). 고르는 값 {f3(s['value'])} = ((가) {f3(s['a_cv_same_tool_visible'])} + (나) {f3(s['b_validation_same_tool_all'])}) / 2.",
+          f"- 고른 시도: **{chosen}** ({name}). 고르는 값 {f3(s['value'])} = ((가) {f3(s['a_cv_same_tool_visible'])} + (나) {f3(s['b_validation_same_tool_all'])}) / 2.{tie_note}",
           f"- 통제 학습 (가) 값(Argus-V-em 64차원·약 60배 / P4 중 높은 쪽): {f3(control_a)} → 기준 1 문턱 {f3(max(control_a + 0.05, 0.70))}.",
           f"- 기준 1 ((가) ≥ 문턱): {'넘음' if c1 else '못 넘음'} / 기준 2 ((나) ≥ 0.62): {'넘음' if c2 else '못 넘음'} / "
           f"기준 3 (라벨 섞기 통제 (가) {f3(sh['a_cv_same_tool_visible'])}보다 0.10 이상, 섞은 값 ≤ 0.58): {'넘음' if c3 else '못 넘음'}.",
