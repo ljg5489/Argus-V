@@ -16,7 +16,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import evalkit as K  # noqa: E402
 
-MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs", "m05_nonlinear": "m05_nonlinear", "m11_text": "m11_text", "m12_knn": "m12_knn", "m06_nnpairs": "m06_nnpairs"}
+MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase", "m03_rank": "m03_rank", "m04_newpairs": "m04_newpairs", "m05_nonlinear": "m05_nonlinear", "m11_text": "m11_text", "m12_knn": "m12_knn", "m06_nnpairs": "m06_nnpairs", "m07_adversarial": "m07_adversarial"}
 
 
 def load_attempts(method):
