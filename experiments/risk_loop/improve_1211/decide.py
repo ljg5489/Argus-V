@@ -16,7 +16,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import evalkit as K  # noqa: E402
 
-MOD = {"m01_contrast": "m01_contrast"}
+MOD = {"m01_contrast": "m01_contrast", "m02_erase": "m02_erase"}
 
 
 def load_attempts(method):
@@ -50,7 +50,7 @@ def blend_validation_mixed(method, n):
 
 def main(method):
     mod = importlib.import_module(MOD[method])
-    A = load_attempts(method)
+    A = {n: r for n, r in load_attempts(method).items() if n not in getattr(mod, "CONTROL_ATTEMPTS", set())}
     C = controls_table()
     sel = {n: r["result"]["selection"] for n, r in A.items()}
     comp = getattr(mod, "COMPLEXITY", {})

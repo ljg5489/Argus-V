@@ -267,3 +267,103 @@ def controls(cx: Ctx, method, number, fit_fn, kind="robust_pca256", layers=LAYER
     p.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"controls of {method} attempt {number}: {out}")
     return out
+
+
+# ------------------------------------------------------------------------------------------------- extra inputs
+OLD_CACHES = {"trainval": K.ROOT / "artifacts/risk-loop/argus-v1-loop/features_labels_v2",
+              "test": K.ROOT / "artifacts/risk-loop/argus-v1-loop-test/features"}
+
+
+def _cache_links():
+    import csv
+    with open(K.R.FEAT / "steps.csv", encoding="utf-8", newline="") as h:
+        rows = list(csv.DictReader(h))
+    return (np.asarray([r["cache"] for r in rows], dtype=object), np.asarray([int(r["cache_row"]) for r in rows], dtype=np.int64))
+
+
+def extra_meta(cx: Ctx):
+    """Context length (prefix_length) and number of observation points (n_obs) of every resplit row, read from the
+    two old local caches through the cache / cache_row links (training-time concept values only)."""
+    import csv
+    if getattr(cx, "_extra", None) is not None:
+        return cx._extra
+    cache, crow = _cache_links()
+    out = {"prefix_length": np.zeros(cx.D["n"]), "n_obs": np.zeros(cx.D["n"])}
+    for c, d in OLD_CACHES.items():
+        with open(d / "steps.csv", encoding="utf-8", newline="") as h:
+            old = list(csv.DictReader(h))
+        idx = np.flatnonzero(cache == c)
+        for i in idx:
+            r = old[crow[i]]
+            assert int(r["row"]) == crow[i]
+            out["prefix_length"][i] = float(r["prefix_length"])
+            out["n_obs"][i] = float(r["n_obs"])
+    cx._extra = out
+    return out
+
+
+def extra_feature(cx: Ctx, name):
+    """Another local summary of the same calls (e.g. L23_mean, L23_pre, L16_max) for every resplit row, assembled once
+    from the two old caches into artifacts/.../cache/feat_<name>.npy (float16) and memory-mapped."""
+    p = CACHE / f"feat_{name}.npy"
+    if not p.exists():
+        cache, crow = _cache_links()
+        out = np.lib.format.open_memmap(p.with_suffix(".tmp.npy"), mode="w+", dtype=np.float16, shape=(cx.D["n"], 2880))
+        for c, d in OLD_CACHES.items():
+            src = np.load(d / f"{name}.npy", mmap_mode="r")
+            idx = np.flatnonzero(cache == c)
+            for k in range(0, len(idx), 2048):
+                out[idx[k:k + 2048]] = src[crow[idx[k:k + 2048]]]
+        out.flush()
+        del out
+        p.with_suffix(".tmp.npy").replace(p)
+    cx.F[name] = np.load(p, mmap_mode="r")
+    return cx.F[name]
+
+
+# ------------------------------------------------------------------------------------------------- concept erasure
+def leace(E, Z):
+    """LEACE (Belrose et al. 2023) fitted on rows E [n, d] with concept values Z [n, k]: returns erase(X) that removes
+    every linear trace of Z (no linear classifier can predict Z better than a constant on the fitted rows)."""
+    E = np.asarray(E, np.float64)
+    Z = np.asarray(Z, np.float64).reshape(len(E), -1)
+    mu = E.mean(0)
+    Xc, Zc = E - mu, Z - Z.mean(0)
+    S = Xc.T @ Xc / len(E)
+    lam, U = np.linalg.eigh(S)
+    lam = np.maximum(lam, 1e-12 * lam.max())
+    W = (U / np.sqrt(lam)) @ U.T                  # S^-1/2
+    Wi = (U * np.sqrt(lam)) @ U.T                 # S^1/2
+    C = W @ (Xc.T @ Zc / len(E))                  # whitened cross-covariance
+    Q, _ = np.linalg.qr(C)
+    P = Q @ Q.T
+    M = Wi @ P @ W                                # x' = x - M (x - mu)
+    return lambda X: np.asarray(X, np.float64) - (np.asarray(X, np.float64) - mu) @ M.T
+
+
+def mean_direction_eraser(E, labels, r, weights=None):
+    """Projects out the top r principal directions of the group means (group = labels) of the rows E."""
+    E = np.asarray(E, np.float64)
+    mu = E.mean(0)
+    u, inv, cnt = np.unique(labels, return_inverse=True, return_counts=True)
+    sums = np.zeros((len(u), E.shape[1]))
+    np.add.at(sums, inv, E)
+    G = sums / cnt[:, None] - mu
+    G *= np.sqrt(cnt / cnt.sum())[:, None]
+    _, _, Vt = np.linalg.svd(G, full_matrices=False)
+    V = Vt[:min(r, len(Vt))].T
+    return lambda X: np.asarray(X, np.float64) - (np.asarray(X, np.float64) - mu) @ V @ V.T
+
+
+def inlp(E, Z_cls, iters=10, seed=0):
+    """Iterative nullspace projection: fit a linear classifier for the concept class, project its direction out, repeat."""
+    from sklearn.linear_model import LogisticRegression
+    E = np.asarray(E, np.float64)
+    mu = E.mean(0)
+    P = np.eye(E.shape[1])
+    for _ in range(iters):
+        clf = LogisticRegression(C=1.0, max_iter=300, random_state=seed).fit((E - mu) @ P, Z_cls)
+        Wd = np.atleast_2d(clf.coef_)
+        Q, _ = np.linalg.qr(Wd.T)
+        P = P @ (np.eye(E.shape[1]) - Q @ Q.T)
+    return lambda X: mu + (np.asarray(X, np.float64) - mu) @ P
