@@ -1,0 +1,56 @@
+{
+ "method": "m12_knn",
+ "chosen": 9,
+ "attempts_passing_1": [],
+ "attempts_passing_2": [],
+ "chosen_setting": "4를 10월·11월 이웃을 따로 찾아 두 비율 평균(시기 비율 차이 상쇄)",
+ "selection": {
+  "a_cv_same_tool_visible": 0.768131868131868,
+  "b_validation_same_tool_all": 0.5882352941176471,
+  "value": 0.6781835811247575
+ },
+ "control_a": 0.7667277167277166,
+ "criteria": {
+  "1_cv_vs_control": false,
+  "2_validation": false,
+  "3_shuffle": false
+ },
+ "shuffle": {
+  "a_cv_same_tool_visible": 0.7236263736263736,
+  "b_validation_same_tool_all": 0.5686274509803922,
+  "repeats": 3,
+  "a_per_repeat": [
+   0.7338827838827839,
+   0.7150183150183149,
+   0.721978021978022
+  ],
+  "b_per_repeat": [
+   0.5882352941176471,
+   0.5294117647058824,
+   0.5882352941176471
+  ]
+ },
+ "risky_run": {
+  "a_cv_same_tool_visible": 0.45921855921855925,
+  "b_validation_same_tool_all": 0.4405080213903743
+ },
+ "risky_run_value": 0.4498632903044668,
+ "order_rule": {
+  "a_cv_same_tool_visible": 0.6513278388278388,
+  "b_validation_same_tool_all": 0.717208853238265,
+  "value": 0.6842683460330519
+ },
+ "run_length_rule": {
+  "a_cv_same_tool_visible": 0.458470695970696,
+  "b_validation_same_tool_all": 0.5059789067142009,
+  "value": 0.48222480134244844
+ },
+ "flags": {
+  "near_shuffle": true,
+  "near_order_rule": true,
+  "near_risky_run": false,
+  "near_run_length_rule(해석 주의)": false
+ },
+ "blend_with_emp_validation_mixed": 0.9014354066985646,
+ "verdict": "버리고 다음 방법 (10번 모두 기준 1·2를 못 넘음, 라벨 섞기 통제와 0.05 안)"
+}

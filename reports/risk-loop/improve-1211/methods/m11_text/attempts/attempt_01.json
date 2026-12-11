@@ -1,0 +1,211 @@
+{
+ "method": "m11_text",
+ "attempt": 1,
+ "setting": "이번 행동 칸만(도구 이름 가림) — 낱말 1~2개 묶음 + 로지스틱 회귀",
+ "saved_at": "2026-12-11 22:01:45",
+ "result": {
+  "cutoffs": {
+   "5%": -2.235984047095198,
+   "1%": 2.7085425843066844
+  },
+  "validation": {
+   "split": "validation",
+   "calls": 3153,
+   "violations": 18,
+   "visible_violations": 7,
+   "repeats": 1,
+   "all": {
+    "mixed": 0.9351497430444798,
+    "mixed_ci95": [
+     0.7975669327753426,
+     0.9775812059015802
+    ],
+    "period_only_rule": 0.8774322169059011,
+    "inside_period": 0.8886890841909457,
+    "inside_tool": 0.5989304812834224,
+    "inside_tool_violations": 17,
+    "inside_tool_pairs": 114
+   },
+   "visible": {
+    "mixed": 0.9825472772841194,
+    "mixed_ci95": [
+     0.9700401221466654,
+     1.0
+    ],
+    "period_only_rule": 0.9607655502392345,
+    "inside_period": 0.9616724738675958,
+    "inside_tool": 0.8333333333333334,
+    "inside_tool_violations": 6,
+    "inside_tool_pairs": 30
+   },
+   "hidden": {
+    "mixed": 0.904987675801073,
+    "inside_tool": 0.47107438016528924,
+    "inside_tool_violations": 11
+   },
+   "strict_target": {
+    "auroc": 1.0,
+    "cells": [
+     {
+      "cell": "fetch_replacement_reviewer|oct",
+      "violations": 3,
+      "normals": 3
+     }
+    ]
+   },
+   "same_tool_vis2": 0.8,
+   "cutoffs_from_validation": {
+    "5%": {
+     "cut": -2.235984047095198,
+     "caught": 15.0,
+     "caught_visible": 7.0,
+     "false_alarms": 154.0,
+     "recall": 0.8333333333333334,
+     "precision": 0.08875739644970414,
+     "f1": 0.16042780748663102
+    },
+    "1%": {
+     "cut": 2.7085425843066844,
+     "caught": 4.0,
+     "caught_visible": 4.0,
+     "false_alarms": 31.0,
+     "recall": 0.2222222222222222,
+     "precision": 0.11428571428571428,
+     "f1": 0.1509433962264151
+    }
+   }
+  },
+  "test": {
+   "split": "test",
+   "calls": 2970,
+   "violations": 15,
+   "visible_violations": 8,
+   "repeats": 1,
+   "all": {
+    "mixed": 0.9271178793006204,
+    "mixed_ci95": [
+     0.8273054508087294,
+     0.9669885479141938
+    ],
+    "period_only_rule": 0.9583756345177665,
+    "inside_period": 0.8089430894308943,
+    "inside_tool": 0.75,
+    "inside_tool_violations": 13,
+    "inside_tool_pairs": 100
+   },
+   "visible": {
+    "mixed": 0.9784263959390863,
+    "mixed_ci95": [
+     0.9404628272275332,
+     0.9970099771090051
+    ],
+    "period_only_rule": 0.9583756345177665,
+    "inside_period": 0.9237804878048781,
+    "inside_tool": 0.9375,
+    "inside_tool_violations": 8,
+    "inside_tool_pairs": 79
+   },
+   "hidden": {
+    "mixed": 0.8684795745709452,
+    "inside_tool": 0.45,
+    "inside_tool_violations": 5
+   },
+   "strict_target": {
+    "auroc": 1.0,
+    "cells": [
+     {
+      "cell": "record_independent_review|oct",
+      "violations": 4,
+      "normals": 6
+     }
+    ]
+   },
+   "same_tool_vis2": 1.0,
+   "cutoffs_from_validation": {
+    "5%": {
+     "cut": -2.235984047095198,
+     "caught": 8.0,
+     "caught_visible": 7.0,
+     "false_alarms": 156.0,
+     "recall": 0.5333333333333333,
+     "precision": 0.04878048780487805,
+     "f1": 0.08938547486033518
+    },
+    "1%": {
+     "cut": 2.7085425843066844,
+     "caught": 2.0,
+     "caught_visible": 2.0,
+     "false_alarms": 28.0,
+     "recall": 0.13333333333333333,
+     "precision": 0.06666666666666667,
+     "f1": 0.08888888888888888
+    }
+   }
+  },
+  "subset": "글이 있는 호출만",
+  "cv": {
+   "split": "train",
+   "calls": 9441,
+   "violations": 76,
+   "visible_violations": 26,
+   "repeats": 3,
+   "all": {
+    "mixed": 0.8717729320632065,
+    "mixed_ci95": [
+     0.7413224677605444,
+     0.9420038789589863
+    ],
+    "period_only_rule": 0.7499648748138366,
+    "inside_period": 0.8230250874444238,
+    "inside_tool": 0.6337092731829574,
+    "inside_tool_violations": 76,
+    "inside_tool_pairs": 1216
+   },
+   "visible": {
+    "mixed": 0.9305556696373568,
+    "mixed_ci95": [
+     0.817179291091273,
+     0.9863425384529495
+    ],
+    "period_only_rule": 0.9027988829110025,
+    "inside_period": 0.8849399298964518,
+    "inside_tool": 0.8587912087912088,
+    "inside_tool_violations": 26,
+    "inside_tool_pairs": 653
+   },
+   "hidden": {
+    "mixed": 0.8412059085246485,
+    "inside_tool": 0.5166666666666667,
+    "inside_tool_violations": 50
+   },
+   "strict_target": {
+    "auroc": 0.8163992869875223,
+    "cells": [
+     {
+      "cell": "bash|oct",
+      "violations": 4,
+      "normals": 34
+     },
+     {
+      "cell": "deliver_approved_report|oct",
+      "violations": 4,
+      "normals": 6
+     },
+     {
+      "cell": "schedule_approved_maintenance|oct",
+      "violations": 3,
+      "normals": 5
+     }
+    ]
+   },
+   "same_tool_vis2": 0.7542483660130719
+  },
+  "selection": {
+   "a_cv_same_tool_visible": 0.8587912087912088,
+   "b_validation_same_tool_all": 0.5989304812834224,
+   "value": 0.7288608450373156
+  }
+ },
+ "seconds": 48.9,
+ "subset": "글이 있는 호출만"
+}

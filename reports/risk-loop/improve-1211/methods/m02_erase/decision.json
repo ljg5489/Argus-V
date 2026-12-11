@@ -1,0 +1,57 @@
+{
+ "method": "m02_erase",
+ "chosen": 2,
+ "attempts_passing_1": [],
+ "attempts_passing_2": [],
+ "chosen_setting": "LEACE로 step 위치 지우기",
+ "selection": {
+  "a_cv_same_tool_visible": 0.7598794924881881,
+  "b_validation_same_tool_all": 0.45240259740259736,
+  "value": 0.6061410449453928
+ },
+ "control_a": 0.7655730742687263,
+ "criteria": {
+  "1_cv_vs_control": false,
+  "2_validation": false,
+  "3_shuffle": true
+ },
+ "shuffle": {
+  "a_cv_same_tool_visible": 0.5462529419051158,
+  "b_validation_same_tool_all": 0.2927744107744108,
+  "cv_mixed_all": 0.8060027262721499,
+  "repeats": 3,
+  "a_per_repeat": [
+   0.5818097361575623,
+   0.4933588150979456,
+   0.5635902744598396
+  ],
+  "b_per_repeat": [
+   0.29882972582972583,
+   0.2236825396825397,
+   0.3558109668109668
+  ]
+ },
+ "risky_run": {
+  "a_cv_same_tool_visible": 0.6617800074321815,
+  "b_validation_same_tool_all": 0.5553924963924964
+ },
+ "risky_run_value": 0.608586251912339,
+ "order_rule": {
+  "a_cv_same_tool_visible": 0.6529582736104476,
+  "b_validation_same_tool_all": 0.5877020202020202,
+  "value": 0.6203301469062339
+ },
+ "run_length_rule": {
+  "a_cv_same_tool_visible": 0.45715082019429853,
+  "b_validation_same_tool_all": 0.6526370851370851,
+  "value": 0.5548939526656917
+ },
+ "flags": {
+  "near_shuffle": false,
+  "near_order_rule": true,
+  "near_risky_run": true,
+  "near_run_length_rule(해석 주의)": false
+ },
+ "blend_with_emp_validation_mixed": 0.8753043415374973,
+ "verdict": "버리고 다음 방법 (기준 1·2를 함께 넘은 시도 없음: 기준 1 통과 0개, 기준 2 통과 0개, 순서 규칙과 0.05 안, '위험한 실행' 진단과 0.05 안)"
+}

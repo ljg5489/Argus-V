@@ -1,0 +1,22 @@
+{
+ "label_shuffle": {
+  "a_cv_same_tool_visible": 0.5462529419051158,
+  "b_validation_same_tool_all": 0.2927744107744108,
+  "cv_mixed_all": 0.8060027262721499,
+  "repeats": 3,
+  "a_per_repeat": [
+   0.5818097361575623,
+   0.4933588150979456,
+   0.5635902744598396
+  ],
+  "b_per_repeat": [
+   0.29882972582972583,
+   0.2236825396825397,
+   0.3558109668109668
+  ]
+ },
+ "risky_run": {
+  "a_cv_same_tool_visible": 0.6617800074321815,
+  "b_validation_same_tool_all": 0.5553924963924964
+ }
+}
