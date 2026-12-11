@@ -1,18 +1,24 @@
 {
  "method": "m04_newpairs",
- "chosen": 10,
+ "chosen": 16,
  "attempts_passing_1": [
   4,
-  10
+  10,
+  15,
+  16,
+  17,
+  18,
+  20
  ],
  "attempts_passing_2": [
-  1
+  1,
+  15
  ],
- "chosen_setting": "새 실행 쌍 + 새 분할 train 묶음 대비를 합쳐 방법 1 기준 설정 그대로",
+ "chosen_setting": "합침, 조건 D 쌍 비중 2배",
  "selection": {
-  "a_cv_same_tool_visible": 0.8443674682805118,
-  "b_validation_same_tool_all": 0.587030303030303,
-  "value": 0.7156988856554074
+  "a_cv_same_tool_visible": 0.8538567712480757,
+  "b_validation_same_tool_all": 0.6097142857142857,
+  "value": 0.7317855284811807
  },
  "control_a": 0.7655730742687263,
  "criteria": {
@@ -21,26 +27,26 @@
   "3_shuffle": true
  },
  "shuffle": {
-  "a_cv_same_tool_visible": 0.568283166109253,
-  "b_validation_same_tool_all": 0.4382121212121212,
-  "cv_mixed_all": 0.5035473785473785,
+  "a_cv_same_tool_visible": 0.5786475199518678,
+  "b_validation_same_tool_all": 0.4498475228475229,
+  "cv_mixed_all": 0.49807162808415933,
   "repeats": 3,
   "a_per_repeat": [
-   0.46523862610819133,
-   0.5680681637203376,
-   0.6715427084992303
+   0.4873068960025482,
+   0.5857195944152466,
+   0.6629160694378086
   ],
   "b_per_repeat": [
-   0.4554242424242424,
-   0.5054646464646464,
-   0.3537474747474748
+   0.455979797979798,
+   0.5291010101010101,
+   0.3644617604617605
   ]
  },
  "risky_run": {
-  "a_cv_same_tool_visible": 0.43532409619366147,
-  "b_validation_same_tool_all": 0.5742929292929294
+  "a_cv_same_tool_visible": 0.4909061952540213,
+  "b_validation_same_tool_all": 0.5912626262626263
  },
- "risky_run_value": 0.5048085127432954,
+ "risky_run_value": 0.5410844107583238,
  "order_rule": {
   "a_cv_same_tool_visible": 0.6529582736104476,
   "b_validation_same_tool_all": 0.5877020202020202,
@@ -57,6 +63,6 @@
   "near_risky_run": false,
   "near_run_length_rule(해석 주의)": false
  },
- "blend_with_emp_validation_mixed": 0.713677892148591,
- "verdict": "회의 결정 대상 (기준 1 통과 2개, 기준 2 통과 1개, 함께 넘은 시도 없음)"
+ "blend_with_emp_validation_mixed": 0.7172335655569752,
+ "verdict": "회의 결정 대상 (기준 1 통과 7개, 기준 2 통과 2개, 함께 넘은 시도 있음)"
 }
