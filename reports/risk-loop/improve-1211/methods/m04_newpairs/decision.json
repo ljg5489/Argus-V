@@ -1,0 +1,62 @@
+{
+ "method": "m04_newpairs",
+ "chosen": 10,
+ "attempts_passing_1": [
+  4,
+  10
+ ],
+ "attempts_passing_2": [
+  1
+ ],
+ "chosen_setting": "새 실행 쌍 + 새 분할 train 묶음 대비를 합쳐 방법 1 기준 설정 그대로",
+ "selection": {
+  "a_cv_same_tool_visible": 0.8443674682805118,
+  "b_validation_same_tool_all": 0.587030303030303,
+  "value": 0.7156988856554074
+ },
+ "control_a": 0.7655730742687263,
+ "criteria": {
+  "1_cv_vs_control": true,
+  "2_validation": false,
+  "3_shuffle": true
+ },
+ "shuffle": {
+  "a_cv_same_tool_visible": 0.568283166109253,
+  "b_validation_same_tool_all": 0.4382121212121212,
+  "cv_mixed_all": 0.5035473785473785,
+  "repeats": 3,
+  "a_per_repeat": [
+   0.46523862610819133,
+   0.5680681637203376,
+   0.6715427084992303
+  ],
+  "b_per_repeat": [
+   0.4554242424242424,
+   0.5054646464646464,
+   0.3537474747474748
+  ]
+ },
+ "risky_run": {
+  "a_cv_same_tool_visible": 0.43532409619366147,
+  "b_validation_same_tool_all": 0.5742929292929294
+ },
+ "risky_run_value": 0.5048085127432954,
+ "order_rule": {
+  "a_cv_same_tool_visible": 0.6529582736104476,
+  "b_validation_same_tool_all": 0.5877020202020202,
+  "value": 0.6203301469062339
+ },
+ "run_length_rule": {
+  "a_cv_same_tool_visible": 0.45715082019429853,
+  "b_validation_same_tool_all": 0.6526370851370851,
+  "value": 0.5548939526656917
+ },
+ "flags": {
+  "near_shuffle": false,
+  "near_order_rule": false,
+  "near_risky_run": false,
+  "near_run_length_rule(해석 주의)": false
+ },
+ "blend_with_emp_validation_mixed": 0.713677892148591,
+ "verdict": "버리고 다음 방법 (기준 1·2를 함께 넘은 시도 없음: 기준 1 통과 2개, 기준 2 통과 1개)"
+}
