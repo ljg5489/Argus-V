@@ -46,6 +46,7 @@ class Ctx:
         self.group_st = np.asarray([f"{s}|{t}" for s, t in zip(D["scenario_id"].astype(str), D["tool"].astype(str))], dtype=object)
         self._hash = None
         self._newF = {}
+        self.new_sides = K.new_run_sides(self.N)
 
     def new_features(self, name):
         if name not in self._newF:
@@ -171,8 +172,11 @@ def run_scores(cx: Ctx, fit_fn, kind="robust_pca256", layers=LAYERS, label_fn=No
         for fi, (a, b) in enumerate(folds):
             acc = np.zeros(len(b))
             for layer in layers:
-                E, _ = prep(cx, kind, layer, f"cv{si}f{fi}", a)
+                need_new = getattr(fit_fn, "needs_new", False)
+                E, En = prep(cx, kind, layer, f"cv{si}f{fi}", a, with_new=need_new)
                 m = cx.meta(a)
+                if need_new:
+                    m.update(E_new=En, N=cx.N, N_side=cx.new_sides, E_all=E, layer=layer)
                 if label_fn is not None:
                     m = label_fn(m, si * 10 + fi)
                 sc = fit_fn(E[a], m)
@@ -185,6 +189,8 @@ def run_scores(cx: Ctx, fit_fn, kind="robust_pca256", layers=LAYERS, label_fn=No
     for layer in layers:
         E, En = prep(cx, kind, layer, "full", tr, with_new=True)
         m = cx.meta(tr)
+        if getattr(fit_fn, "needs_new", False):
+            m.update(E_new=En, N=cx.N, N_side=cx.new_sides, E_all=E, layer=layer)
         if label_fn is not None:
             m = label_fn(m, 99)
         sc = fit_fn(E[tr], m)
@@ -197,7 +203,8 @@ def run_scores(cx: Ctx, fit_fn, kind="robust_pca256", layers=LAYERS, label_fn=No
     return out
 
 
-def attempt(cx: Ctx, method, number, setting, fit_fn, kind="robust_pca256", layers=LAYERS, note="", basis=None):
+def attempt(cx: Ctx, method, number, setting, fit_fn, kind="robust_pca256", layers=LAYERS, note="", basis=None,
+            new_trained=False):
     t0 = time.time()
     log(f"{method} attempt {number}: {setting}")
     S = run_scores(cx, fit_fn, kind, layers)
@@ -205,9 +212,11 @@ def attempt(cx: Ctx, method, number, setting, fit_fn, kind="robust_pca256", laye
     np.savez_compressed(K.ART / method / f"attempt_{number:02d}_scores.npz", oof=np.asarray(S["oof"], np.float32),
                         validation=S["validation"].astype(np.float32), test=S["test"].astype(np.float32),
                         new=S["new"].astype(np.float32))
-    res = K.grade_all(cx.D, {"validation": S["validation"], "test": S["test"]}, cx.N, S["new"], oof=S["oof"])
+    res = K.grade_all(cx.D, {"validation": S["validation"], "test": S["test"]}, cx.N, S["new"], oof=S["oof"],
+                      new_trained=new_trained)
     K.save_result(method, number, setting, res, extra={"note": note, "seconds": round(time.time() - t0, 1),
-                                                       "preprocessing": kind, "layers": list(layers)})
+                                                       "preprocessing": kind, "layers": list(layers),
+                                                       "new_runs_used_for_fitting": bool(new_trained)})
     t = res["test"]
     n = K.log_test_use(f"`{method}` 시도 {number} ({setting}): test · AUROC · 위반 전부 대 정상 전부 {t['all']['mixed']:.3f}, "
                        f"같은 도구끼리 근거가 보인 위반 {K.f3(t['visible']['inside_tool'])}; 새 실행 · AUROC · 위반 전부 대 정상 전부 "
@@ -247,12 +256,18 @@ def others_mean(score, ids):
     return out
 
 
-def controls(cx: Ctx, method, number, fit_fn, kind="robust_pca256", layers=LAYERS):
+def controls(cx: Ctx, method, number, fit_fn, kind="robust_pca256", layers=LAYERS, n_shuffle=3):
     """Shuffle control (CV + validation only, no test) and the risky-run diagnostic of a chosen attempt."""
     D = cx.D
-    S = run_scores(cx, fit_fn, kind, layers, label_fn=lambda m, s: shuffle_within_groups(m, s), verbose=False)
-    cv = K.grade_split(D, "train", S["oof"])
-    va = K.grade_split(D, "validation", S["validation"])
+    cvs, vas = [], []
+    for rep in range(n_shuffle):                 # several shuffles: one shuffle's value can sit well below 0.5 by chance
+        S = run_scores(cx, fit_fn, kind, layers, label_fn=lambda m, s, rep=rep: shuffle_within_groups(m, s + 1000 * rep),
+                       verbose=False)
+        cvs.append(K.grade_split(D, "train", S["oof"]))
+        vas.append(K.grade_split(D, "validation", S["validation"]))
+    cv = {"visible": {"inside_tool": float(np.mean([c["visible"]["inside_tool"] for c in cvs]))},
+          "all": {"mixed": float(np.mean([c["all"]["mixed"] for c in cvs]))}}
+    va = {"all": {"inside_tool": float(np.mean([v["all"]["inside_tool"] for v in vas]))}}
     z = np.load(K.ART / method / f"attempt_{number:02d}_scores.npz")
     tr, vrows = D["idx"]["train"], D["idx"]["validation"]
     risky_oof = [others_mean(o, D["trajectory_id"][tr]) for o in z["oof"]]
@@ -261,6 +276,9 @@ def controls(cx: Ctx, method, number, fit_fn, kind="robust_pca256", layers=LAYER
     out = {"label_shuffle": {"a_cv_same_tool_visible": cv["visible"]["inside_tool"], "b_validation_same_tool_all": va["all"]["inside_tool"],
                              "cv_mixed_all": cv["all"]["mixed"]},
            "risky_run": {"a_cv_same_tool_visible": rcv["visible"]["inside_tool"], "b_validation_same_tool_all": rva["all"]["inside_tool"]}}
+    out["label_shuffle"]["repeats"] = n_shuffle
+    out["label_shuffle"]["a_per_repeat"] = [c["visible"]["inside_tool"] for c in cvs]
+    out["label_shuffle"]["b_per_repeat"] = [v["all"]["inside_tool"] for v in vas]
     p = K.REPORT / "methods" / method / "attempts" / f"controls_{number:02d}.json"
     p.parent.mkdir(parents=True, exist_ok=True)
     import json

@@ -1,6 +1,12 @@
 {
  "method": "m01_contrast",
  "chosen": 10,
+ "attempts_passing_1": [],
+ "attempts_passing_2": [
+  4,
+  8,
+  10
+ ],
  "chosen_setting": "2 + 복제 행 합치기 + 묶음마다 같은 비중",
  "selection": {
   "a_cv_same_tool_visible": 0.7758427562775387,
@@ -40,5 +46,5 @@
   "near_run_length_rule(해석 주의)": false
  },
  "blend_with_emp_validation_mixed": 0.7709242340235759,
- "verdict": "버리고 다음 방법 (10번 모두 기준 1·2 미달)"
+ "verdict": "버리고 다음 방법 (기준 1·2를 함께 넘은 시도 없음: 기준 1 통과 0개, 기준 2 통과 3개)"
 }

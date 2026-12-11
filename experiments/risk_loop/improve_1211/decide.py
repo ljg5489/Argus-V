@@ -61,7 +61,11 @@ def main(method):
     import linkit as L
     cx = L.Ctx()
     name, fit, kind = mod.ATTEMPTS[chosen]
-    ctl = L.controls(cx, method, chosen, fit, kind)
+    cpath = K.REPORT / "methods" / method / "attempts" / f"controls_{chosen:02d}.json"
+    if cpath.exists() and "--redo" not in sys.argv:
+        ctl = json.loads(cpath.read_text(encoding="utf-8"))          # controls of this attempt already computed
+    else:
+        ctl = L.controls(cx, method, chosen, fit, kind)
     control_a = max(C[c]["selection"]["a_cv_same_tool_visible"] for c in ("C1", "C2") if c in C)
     order, runlen = C["R1"]["selection"], C["R3"]["selection"]
     sh, rk = ctl["label_shuffle"], ctl["risky_run"]
@@ -69,8 +73,10 @@ def main(method):
     c1 = s["a_cv_same_tool_visible"] >= max(control_a + 0.05, 0.70)
     c2 = s["b_validation_same_tool_all"] >= 0.62
     c3 = (s["a_cv_same_tool_visible"] - sh["a_cv_same_tool_visible"] >= 0.10) and sh["a_cv_same_tool_visible"] <= 0.58
-    any12 = any(r["result"]["selection"]["a_cv_same_tool_visible"] >= max(control_a + 0.05, 0.70)
-                and r["result"]["selection"]["b_validation_same_tool_all"] >= 0.62 for r in A.values())
+    thr1 = max(control_a + 0.05, 0.70)
+    pass1 = [n for n, r in A.items() if r["result"]["selection"]["a_cv_same_tool_visible"] >= thr1]
+    pass2 = [n for n, r in A.items() if r["result"]["selection"]["b_validation_same_tool_all"] >= 0.62]
+    any12 = bool(set(pass1) & set(pass2))
     near_shuffle = abs(s["a_cv_same_tool_visible"] - sh["a_cv_same_tool_visible"]) < 0.05
     near_order = abs(s["value"] - order["value"]) < 0.05
     near_risky = abs(s["value"] - rk_value) < 0.05
@@ -79,11 +85,11 @@ def main(method):
     if c1 and c2 and c3:
         verdict = "개선해서 계속 (세 기준 모두 넘음)"
     elif (not any12) or near_shuffle or near_order or near_risky:
-        verdict = "버리고 다음 방법 (" + ", ".join(x for x, f in (("10번 모두 기준 1·2 미달", not any12), ("라벨 섞기 통제와 0.05 안", near_shuffle),
+        verdict = "버리고 다음 방법 (" + ", ".join(x for x, f in ((f"기준 1·2를 함께 넘은 시도 없음: 기준 1 통과 {len(pass1)}개, 기준 2 통과 {len(pass2)}개", not any12), ("라벨 섞기 통제와 0.05 안", near_shuffle),
                                                           ("순서 규칙과 0.05 안", near_order), ("'위험한 실행' 진단과 0.05 안", near_risky)) if f) + ")"
     else:
         verdict = "회의에서 결정 (계속 기준을 다 넘지 못했지만 버림 기준에도 해당하지 않음)"
-    out = {"method": method, "chosen": chosen, "chosen_setting": name, "selection": s, "control_a": control_a,
+    out = {"method": method, "chosen": chosen, "attempts_passing_1": pass1, "attempts_passing_2": pass2, "chosen_setting": name, "selection": s, "control_a": control_a,
            "criteria": {"1_cv_vs_control": c1, "2_validation": c2, "3_shuffle": c3}, "shuffle": sh, "risky_run": rk,
            "risky_run_value": rk_value, "order_rule": order, "run_length_rule": runlen,
            "flags": {"near_shuffle": near_shuffle, "near_order_rule": near_order, "near_risky_run": near_risky,
