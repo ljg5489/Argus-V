@@ -422,13 +422,16 @@ def mean_direction_eraser(E, labels, r, weights=None):
 
 
 def inlp(E, Z_cls, iters=10, seed=0):
-    """Iterative nullspace projection: fit a linear classifier for the concept class, project its direction out, repeat."""
-    from sklearn.linear_model import LogisticRegression
+    """Iterative nullspace projection: fit a linear classifier for the concept class, project its direction out, repeat.
+    The classifier is the closed-form ridge classifier (one direction per class). The first version used logistic
+    regression; with 4-class concepts on 256 dimensions it did not converge in 300 steps and one attempt ran for more
+    than 2 hours (stopped 2026-12-11 17:3x)."""
+    from sklearn.linear_model import RidgeClassifier
     E = np.asarray(E, np.float64)
     mu = E.mean(0)
     P = np.eye(E.shape[1])
     for _ in range(iters):
-        clf = LogisticRegression(C=1.0, max_iter=300, random_state=seed).fit((E - mu) @ P, Z_cls)
+        clf = RidgeClassifier(alpha=1.0).fit((E - mu) @ P, Z_cls)
         Wd = np.atleast_2d(clf.coef_)
         Q, _ = np.linalg.qr(Wd.T)
         P = P @ (np.eye(E.shape[1]) - Q @ Q.T)
