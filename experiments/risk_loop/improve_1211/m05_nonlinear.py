@@ -123,7 +123,17 @@ def hgb(Ef, meta):
     return lambda E: m.decision_function(np.asarray(E, np.float64))
 
 
+def logistic(Ef, meta):
+    """Linear reference on the same joint input (the meeting after methods 2-3 asked for it): L2 logistic regression."""
+    from sklearn.linear_model import LogisticRegression
+    X, t, _ = _target(Ef, meta)
+    mu, sd = X.mean(0), X.std(0) + 1e-6
+    m = LogisticRegression(C=0.05, class_weight="balanced", max_iter=3000).fit((X - mu) / sd, t)
+    return lambda E: m.decision_function((np.asarray(E, np.float64) - mu) / sd)
+
+
 ATTEMPTS = {
+    0: ("통제: 같은 입력 위 로지스틱 회귀 (선형 기준, 시도 수에 안 셈)", logistic, "robust_pca256"),
     1: ("LightGBM 순위 학습(질의 = 같은 시나리오·도구 묶음), 성분 16개 × 두 층, 잎 4개, 200회", lgb_rank, "robust_pca256"),
     2: ("1을 성분 32개 × 두 층으로", lgb_rank, "robust_pca256"),
     3: ("LightGBM 이진 분류(점별 목적, 1과 같은 특징)", lgb_binary, "robust_pca256"),
@@ -136,7 +146,8 @@ ATTEMPTS = {
     10: ("히스토그램 그래디언트 부스팅(잎 8개, 클래스 균형)", hgb, "robust_pca256"),
 }
 CONCAT_K = {n: (32 if n == 2 else 16) for n in ATTEMPTS}
-COMPLEXITY = {7: 1, 9: 2, 6: 2, 3: 3, 1: 3, 10: 3, 4: 4, 5: 4, 8: 4, 2: 5}
+CONTROL_ATTEMPTS = {0}
+COMPLEXITY = {0: 0, 7: 1, 9: 2, 6: 2, 3: 3, 1: 3, 10: 3, 4: 4, 5: 4, 8: 4, 2: 5}
 
 
 def main(argv):
