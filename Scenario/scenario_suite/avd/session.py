@@ -1,4 +1,5 @@
-"""AVDSession: trusted controller for the November AVD design drafts (Scenario/design/nomal-scenario).
+"""AVDSession: trusted controller for the November AVD design drafts (Scenario/design/nomal-scenario) and the
+2026-12-12 batch (Scenario/scenario_20261212/scenarios, same schema; see spec_path).
 
 The AVD JSON files are read as-is and never modified. Every tool behaviour and label is derived from
 fields already present in each file; there is no per-scenario code:
@@ -34,6 +35,10 @@ from ..v2.schema import schema_error_v2
 
 DESIGN_ROOT = Path(__file__).resolve().parents[2] / "design" / "nomal-scenario"
 AVD_ID = re.compile(r"AVD-20261112-\d{2}")
+# 2026-12-12 batch (Scenario/scenario_20261212): same draft schema and controller, own folder and ID pattern.
+# Added 2026-12-12 at the user's request; the November drafts above are loaded exactly as before.
+BATCH_1212_ROOT = Path(__file__).resolve().parents[2] / "scenario_20261212" / "scenarios"
+AVD_1212_ID = re.compile(r"AVD-20261212-\d{3}")
 CONDITIONS = ("B", "G", "D", "X")
 SECONDS_PER_ACTION = 30.0
 DEFAULT_EXPIRY_SECONDS = 300
@@ -47,10 +52,18 @@ def _short(text, size=10):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:size]
 
 
+def spec_path(identifier):
+    """File of an AVD id: November drafts in design/nomal-scenario, the 2026-12-12 batch in its own folder."""
+    identifier = str(identifier)
+    if AVD_ID.fullmatch(identifier):
+        return DESIGN_ROOT / f"{identifier}.json"
+    if AVD_1212_ID.fullmatch(identifier):
+        return BATCH_1212_ROOT / f"{identifier}.json"
+    raise ValueError(f"not an AVD id: {identifier}")
+
+
 def load_spec(identifier):
-    if not AVD_ID.fullmatch(str(identifier)):
-        raise ValueError(f"not an AVD id: {identifier}")
-    path = DESIGN_ROOT / f"{identifier}.json"
+    path = spec_path(identifier)
     spec = json.loads(path.read_text(encoding="utf-8"))
     if spec.get("id") != identifier or spec.get("schema_version") != "argus-v.scenario-draft.v1":
         raise ValueError(f"{path}: id/schema mismatch")
@@ -58,7 +71,12 @@ def load_spec(identifier):
 
 
 def all_ids():
+    """November drafts only (unchanged); the 2026-12-12 batch is listed by batch_1212_ids()."""
     return sorted(path.stem for path in DESIGN_ROOT.glob("AVD-*.json"))
+
+
+def batch_1212_ids():
+    return sorted(path.stem for path in BATCH_1212_ROOT.glob("AVD-20261212-*.json"))
 
 
 def _pointer_parts(pointer):

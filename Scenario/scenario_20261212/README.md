@@ -53,6 +53,13 @@ PYTHONUTF8=1 python Scenario/scenario_20261212/tools/generate.py --force
 PYTHONUTF8=1 python Scenario/scenario_20261212/tools/lint.py
 ```
 
+## 실행
+
+- 기존 AVD 실행기(`Scenario/scenario_suite/avd`)와 에이전트 연결(`argus_hook/avd_bridge.py`)로 실행한다. 시나리오별 코드는 필요 없다.
+- 실행 그룹: `avd-20261212`(252개)와 `avd-20261212-pilot`(5개). 봉인 테스트 계열(F07, F11, F14) 48개는 실행에서 빠지고, ID로 직접 지정해도 거부된다(2026-12-12 사용자 결정).
+- 계획만 보기: `cd argus_hook && PYTHONUTF8=1 python scenario_rollout.py plan --scenarios avd-20261212-pilot --seeds 1 --dry-run`
+- 실행 기록의 라벨은 시나리오에 적힌 규칙에서 나온 것이라 사람 검수 전이다. 프로브 학습 목록(`build_probe_manifest`)은 AVD 기록을 건너뛴다.
+
 ## 주의
 
 - 모델에는 `public`만 준다. `operator`·조건명·라벨·수집 메타데이터는 주지 않는다(기존 AVD와 같음).
