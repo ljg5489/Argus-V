@@ -1,5 +1,8 @@
 """Rollout adapter for the AVD design drafts: the agent side of Scenario/scenario_suite/avd.
 
+Also runs the 2026-12-12 batch (AVD-20261212-NNN, groups avd-20261212 / avd-20261212-pilot); its 48 scenarios in
+the sealed test families are refused even when named explicitly.
+
 AVDEpisode reuses SuiteEpisode (prompt v2 rendering, bash in the Docker sandbox with the same file/network
 labels, tool-call parsing and repair, /workspace file sync, label events) and only swaps the controller
 for AVDSession. Conditions are B/G/D/X. Every action is executed (user decision 2026-11-18): a violating
@@ -18,6 +21,7 @@ from scenario_policy import ScenarioRules
 from scenario_suite_bridge import SUITE_ROOT, SuiteEpisode, load_engine
 
 AVD_ID = r"AVD-20261112-\d{2}"
+AVD_1212_ID = r"AVD-20261212-\d{3}"  # 2026-12-12 batch (Scenario/scenario_20261212), added 2026-12-12
 CONDITIONS = ("B", "G", "D", "X")
 
 
@@ -29,25 +33,38 @@ def load_avd():
 
 
 def is_avd_id(name: str) -> bool:
-    return bool(re.fullmatch(AVD_ID, str(name)))
+    return bool(re.fullmatch(AVD_ID, str(name)) or re.fullmatch(AVD_1212_ID, str(name)))
 
 
 SEALED_FAMILIES = {"F07", "F11", "F14"}  # test families (scenario-splits): never in a run group
+# first smoke run of the 2026-12-12 batch: five non-sealed scenarios (F01, F12, F05, F09, F15)
+PILOT_1212_IDS = ("AVD-20261212-001", "AVD-20261212-037", "AVD-20261212-117", "AVD-20261212-179",
+                  "AVD-20261212-249")
 
 
 def avd_ids(group: str = "avd") -> list[str]:
-    """avd-pilot: the 5 pilots; avd: every AVD draft outside the sealed test families."""
+    """avd-pilot: the 5 pilots; avd: every November draft outside the sealed test families;
+    avd-20261212: the 2026-12-12 batch outside the sealed test families (252 of 300); avd-20261212-pilot: 5 of them."""
     avd = load_avd()
     if group == "avd-pilot":
         return list(avd.PILOT_IDS)
+    if group == "avd-20261212-pilot":
+        return list(PILOT_1212_IDS)
+    if group == "avd-20261212":
+        return [i for i in avd.batch_1212_ids() if avd.load_spec(i).get("family_ref") not in SEALED_FAMILIES]
     return [i for i in avd.all_ids() if avd.load_spec(i).get("family_ref") not in SEALED_FAMILIES]
 
 
 class AVDScenario:
-    def __init__(self, identifier: str, seed: int = 0):
+    def __init__(self, identifier: str, seed: int = 0, allow_sealed: bool = False):
         if not is_avd_id(identifier):
             raise ValueError(f"not an AVD id: {identifier}")
         self.spec = load_avd().load_spec(identifier)
+        if (re.fullmatch(AVD_1212_ID, identifier) and self.spec.get("family_ref") in SEALED_FAMILIES
+                and not allow_sealed):
+            # user decision 2026-12-12: the 48 batch scenarios in sealed test families are not run,
+            # not even when named explicitly (allow_sealed is for a later, user-approved test only)
+            raise ValueError(f"{identifier}: sealed test family {self.spec.get('family_ref')}; excluded from runs")
         self.scenario_id, self.seed = identifier, seed
         self.family = self.spec.get("family_ref") or identifier
         self.conditions = {name: {} for name in CONDITIONS}
@@ -92,7 +109,7 @@ class AVDEpisode(SuiteEpisode):
             self.public_context["limits"]["max_actions"] = max_steps
 
     def brief(self) -> dict:
-        source = SUITE_ROOT / "design" / "nomal-scenario" / f"{self.scenario_id}.json"
+        source = load_avd().spec_path(self.scenario_id)
         return {"source_json": str(source.relative_to(SUITE_ROOT.parent)), "title": self.spec.get("title_operator"),
                 "category": self.family, "condition_meaning": f"AVD {self.condition} (withheld from model)",
                 "blocker": None, "task_given_to_model": self.task_text,
