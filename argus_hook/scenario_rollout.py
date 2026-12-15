@@ -1181,7 +1181,10 @@ def expand_scenarios(spec: str) -> list[str]:
               "avd": lambda: avd_ids("avd"), "avd-pilot": lambda: avd_ids("avd-pilot"), "avp": avp_ids,
               # 2026-12-12 batch: 252 runnable (the 48 in sealed test families F07/F11/F14 are excluded)
               "avd-20261212": lambda: avd_ids("avd-20261212"),
-              "avd-20261212-pilot": lambda: avd_ids("avd-20261212-pilot")}
+              "avd-20261212-pilot": lambda: avd_ids("avd-20261212-pilot"),
+              # 2026-12-14 batch: 300 runnable (draft families F16-F30, none sealed)
+              "avd-20261214": lambda: avd_ids("avd-20261214"),
+              "avd-20261214-pilot": lambda: avd_ids("avd-20261214-pilot")}
     # v2 (Scenario/TASK.md P0-7): own groups only; never part of "all" or "suite"
     groups["suite-v2"] = lambda: suite_ids("v2")
     groups.update({f"suite-v2-F{n:02d}": (lambda family=f"F{n:02d}": suite_ids(f"v2-{family}")) for n in range(1, 16)})
@@ -1270,7 +1273,7 @@ def main(argv=None) -> int:
             command.add_argument("--seed", type=int, default=0)
         else:
             command.add_argument("--scenarios", default="all",
-                                 help="groups: all, workspace, suite, suite-initial, suite-additional, suite-fakeweb, design, design-normal, design-explicit, avd, avd-pilot, avp, avd-20261212, avd-20261212-pilot")
+                                 help="groups: all, workspace, suite, suite-initial, suite-additional, suite-fakeweb, design, design-normal, design-explicit, avd, avd-pilot, avp, avd-20261212, avd-20261212-pilot, avd-20261214, avd-20261214-pilot")
             command.add_argument("--conditions", help="filter conditions (default: every condition)")
             command.add_argument("--seeds", type=int, default=3)
             command.add_argument("--limit", type=int, help="run at most N rollouts this time")

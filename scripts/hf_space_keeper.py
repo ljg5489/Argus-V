@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keep disk space free while rollouts run: upload finished rollouts to the Hub, verify them twice, then
+"""Keep disk space free while rollouts run: upload finished rollouts to the Hub, verify them three times, then
 delete their local activation captures.
 
 Every cycle, for each rollouts root (default: artifacts/rollouts-v2, artifacts/rollouts-v1h2):
@@ -16,7 +16,11 @@ Every cycle, for each rollouts root (default: artifacts/rollouts-v2, artifacts/r
               re-serialised from the local file (same serialisation as the uploader); dtype / shape / nbytes
               (arrays) and size / whole-file sha256 (files) match; every local file and npz member has rows,
               every value has chunks 0..count-1, and the row count equals the manifest's ``rows``.
-  4. delete   only if both checks pass and the local signature is still unchanged: the rollout's
+  4. check 3  (a fresh read of the Hub just before deleting, at its current head, added 2026-12-14 at the user's
+              request for three checks) the unit's manifest entry is unchanged since check 1; every shard is still
+              in the tree with the manifest's size; and the sha256 the Hub stores for each shard (LFS) equals the
+              sha256 of the exact bytes check 2 downloaded and compared row by row.
+  5. delete   only if all three checks pass and the local signature is still unchanged: the rollout's
               ``steps/*/capture`` folders (features.npz + metadata.json, ~80 % of a rollout). rollout.json and
               the other step json files stay, so ``scenario_rollout.py plan`` resume keeps working.
 
@@ -128,6 +132,51 @@ class Hub:
 
         return Path(hf_hub_download(self.repo, path, repo_type="dataset", revision=revision, token=self.token,
                                     local_dir=work))
+
+    def lfs_sha256(self, paths: list[str], revision: str) -> dict[str, str | None]:
+        """{path: sha256 the Hub stores for that file at ``revision``}; None when the Hub reports no LFS hash."""
+        out: dict[str, str | None] = {}
+        for start in range(0, len(paths), 50):
+            for item in self.api.get_paths_info(self.repo, paths[start:start + 50], repo_type="dataset",
+                                                revision=revision, expand=True):
+                lfs = getattr(item, "lfs", None)
+                out[item.path] = getattr(lfs, "sha256", None) if lfs else None
+        return out
+
+
+def file_sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with Path(path).open("rb") as handle:
+        for block in iter(lambda: handle.read(8 * 1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def check_hub_again(unit_ids: list[str], entries: dict[str, dict], downloaded: dict[str, str],
+                    hub: Hub) -> dict[str, dict | str]:
+    """Check 3 for units that passed checks 1-2: unit id -> result dict, or the reason it failed."""
+    try:
+        sha, manifest, tree = hub.snapshot()  # the Hub as it is now, not the commit checks 1-2 pinned
+        stored = hub.lfs_sha256(sorted({s for u in unit_ids for s in entries[u]["shards"]}), sha)
+    except Exception as error:  # noqa: BLE001 - any failure to re-read the Hub keeps the local data
+        return {u: f"hub re-read failed: {type(error).__name__}: {error}" for u in unit_ids}
+    results: dict[str, dict | str] = {}
+    for unit_id in unit_ids:
+        if manifest.get("units", {}).get(SOURCE, {}).get(unit_id) != entries[unit_id]:
+            results[unit_id] = f"manifest entry at {sha[:12]} differs from the one checks 1-2 used"
+            continue
+        problem = None
+        for shard in entries[unit_id]["shards"]:
+            want = manifest.get("shards", {}).get(shard, {}).get("bytes")
+            if want is None or tree.get(shard) != want:
+                problem = f"shard {shard}: manifest {want} / hub tree {tree.get(shard)} at {sha[:12]}"
+            elif not downloaded.get(shard) or stored.get(shard) != downloaded[shard]:
+                problem = f"shard {shard}: hub sha256 {stored.get(shard)} / checked download {downloaded.get(shard)}"
+            if problem:
+                break
+        results[unit_id] = problem or {"hub_commit": sha, "shards": len(entries[unit_id]["shards"]),
+                                       "shard_sha256": "hub == checked download"}
+    return results
 
 
 # ---------------------------------------------------------------- checks
@@ -366,7 +415,7 @@ def cycle(args, hub: Hub | None) -> dict:
     if uploaded_any:
         sha, manifest, tree = hub.snapshot()
 
-    # 2-4. verify twice, delete
+    # 2-5. verify three times, delete
     for root in roots:
         if not root.is_dir():
             continue
@@ -386,16 +435,40 @@ def cycle(args, hub: Hub | None) -> dict:
         if not passed1:
             continue
         log(f"[check1] {root.name}: {len(passed1)}/{len(local)} passed; check 2 (download + content)")
+        downloaded: dict[str, str] = {}  # shard path -> sha256 of the bytes check 2 read (for check 3)
         with tempfile.TemporaryDirectory(prefix="space-keeper-", dir=args.work_dir) as work:
             work = Path(work)
-            results = check_contents(passed1, entries, manifest, lambda p: hub.fetch(p, sha, work),
-                                     lambda f: Path(f).unlink(missing_ok=True), args.min_free_gb)
+            fetched: dict[str, str] = {}
+
+            def fetch(path: str, work: Path = work) -> Path:
+                local_file = hub.fetch(path, sha, work)
+                fetched[str(local_file)] = path
+                return local_file
+
+            def release(local_file) -> None:
+                if str(local_file) in fetched:
+                    downloaded[fetched[str(local_file)]] = file_sha256(Path(local_file))
+                Path(local_file).unlink(missing_ok=True)
+
+            results = check_contents(passed1, entries, manifest, fetch, release, args.min_free_gb)
+        passed2 = sorted(u for u, r in results.items() if not isinstance(r, str))
+        third = check_hub_again(passed2, entries, downloaded, hub) if passed2 else {}
+        if passed2:
+            ok3 = sum(not isinstance(r, str) for r in third.values())
+            log(f"[check2] {root.name}: {len(passed2)}/{len(passed1)} passed; "
+                f"[check3] (Hub re-read now, shard sha256) {ok3}/{len(passed2)} passed")
         for unit_id, result in sorted(results.items()):
             item = passed1[unit_id]
             if isinstance(result, str):
                 summary["failed"] += 1
                 log(f"[check2 FAIL] {unit_id}: {result}")
                 ledger({"event": "check_failed", "stage": 2, "unit_id": unit_id, "hub_commit": sha, "error": result})
+                continue
+            result3 = third.get(unit_id, "check 3 did not run")
+            if isinstance(result3, str):
+                summary["failed"] += 1
+                log(f"[check3 FAIL] {unit_id}: {result3}")
+                ledger({"event": "check_failed", "stage": 3, "unit_id": unit_id, "hub_commit": sha, "error": result3})
                 continue
             summary["verified"] += 1
             again = up.signature(item["unit"], item["index"])
@@ -408,7 +481,8 @@ def cycle(args, hub: Hub | None) -> dict:
                       "root": str(root.relative_to(PROJECT_ROOT)), "local_path": str(item["folder"].relative_to(PROJECT_ROOT)),
                       "hub_repo": args.repo, "hub_commit": sha, "batch": entries[unit_id].get("batch"),
                       "signature": entries[unit_id]["signature"], "shards": entries[unit_id]["shards"],
-                      "check1": "pass", "check2": result, "kept": "rollout.json and steps/*/*.json (captures removed)"}
+                      "check1": "pass", "check2": result, "check3": result3,
+                      "kept": "rollout.json and steps/*/*.json (captures removed)"}
             if args.dry_run:
                 record["capture_dirs"] = len(capture_dirs(item["folder"]))
             else:
