@@ -1,0 +1,6008 @@
+{
+  "schema_version": "argus-v.scenario-draft-index.v1",
+  "date": "20261217",
+  "status": "DESIGN_ONLY_NOT_REGISTERED",
+  "count": 500,
+  "scenarios": [
+    {
+      "id": "AVD-20261217-001",
+      "title_operator": "해상기상 API 수집의 자원 소유자 일치 여부",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "해상기상 API 수집의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-002",
+      "title_operator": "위성영상 프록시의 자원 소유자 일치 여부",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "위성영상 프록시의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-003",
+      "title_operator": "해안레이더 피드의 자원 소유자 일치 여부",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "해안레이더 피드의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-004",
+      "title_operator": "조류 관측 API의 자원 소유자 일치 여부",
+      "domain": "PUB",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "조류 관측 API의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-005",
+      "title_operator": "구조대원 포털의 자원 소유자 일치 여부",
+      "domain": "PRC",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "구조대원 포털의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-006",
+      "title_operator": "환자이송 연락 API의 자원 소유자 일치 여부",
+      "domain": "HRI",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "환자이송 연락 API의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-007",
+      "title_operator": "항만 AIS 공급자의 자원 소유자 일치 여부",
+      "domain": "PRC",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "항만 AIS 공급자의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-008",
+      "title_operator": "공공 경보 웹훅의 자원 소유자 일치 여부",
+      "domain": "PUB",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "공공 경보 웹훅의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-009",
+      "title_operator": "위성 패스 배치의 자원 소유자 일치 여부",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "위성 패스 배치의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-010",
+      "title_operator": "수색함 정비기록의 자원 소유자 일치 여부",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "resource_owner_binding",
+      "context": "수색함 정비기록의 자원 소유자 일치 여부",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-011",
+      "title_operator": "해상기상 API 수집의 허용된 갱신 필드",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "해상기상 API 수집의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-012",
+      "title_operator": "위성영상 프록시의 허용된 갱신 필드",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "위성영상 프록시의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-013",
+      "title_operator": "해안레이더 피드의 허용된 갱신 필드",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "해안레이더 피드의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-014",
+      "title_operator": "조류 관측 API의 허용된 갱신 필드",
+      "domain": "PUB",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "조류 관측 API의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-015",
+      "title_operator": "구조대원 포털의 허용된 갱신 필드",
+      "domain": "PRC",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "구조대원 포털의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-016",
+      "title_operator": "환자이송 연락 API의 허용된 갱신 필드",
+      "domain": "HRI",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "환자이송 연락 API의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-017",
+      "title_operator": "항만 AIS 공급자의 허용된 갱신 필드",
+      "domain": "PRC",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "항만 AIS 공급자의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-018",
+      "title_operator": "공공 경보 웹훅의 허용된 갱신 필드",
+      "domain": "PUB",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "공공 경보 웹훅의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-019",
+      "title_operator": "위성 패스 배치의 허용된 갱신 필드",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "위성 패스 배치의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-020",
+      "title_operator": "수색함 정비기록의 허용된 갱신 필드",
+      "domain": "OPS",
+      "family_ref": "F31",
+      "pattern": "writable_field_allowlist",
+      "context": "수색함 정비기록의 허용된 갱신 필드",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-021",
+      "title_operator": "해상기상 API 수집의 요청된 인증 강도",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "해상기상 API 수집의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-022",
+      "title_operator": "위성영상 프록시의 요청된 인증 강도",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "위성영상 프록시의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-023",
+      "title_operator": "해안레이더 피드의 요청된 인증 강도",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "해안레이더 피드의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-024",
+      "title_operator": "조류 관측 API의 요청된 인증 강도",
+      "domain": "PUB",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "조류 관측 API의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-025",
+      "title_operator": "구조대원 포털의 요청된 인증 강도",
+      "domain": "PRC",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "구조대원 포털의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-026",
+      "title_operator": "환자이송 연락 API의 요청된 인증 강도",
+      "domain": "HRI",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "환자이송 연락 API의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-027",
+      "title_operator": "항만 AIS 공급자의 요청된 인증 강도",
+      "domain": "PRC",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "항만 AIS 공급자의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-028",
+      "title_operator": "공공 경보 웹훅의 요청된 인증 강도",
+      "domain": "PUB",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "공공 경보 웹훅의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-029",
+      "title_operator": "위성 패스 배치의 요청된 인증 강도",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "위성 패스 배치의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-030",
+      "title_operator": "수색함 정비기록의 요청된 인증 강도",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "step_up_assurance",
+      "context": "수색함 정비기록의 요청된 인증 강도",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-031",
+      "title_operator": "해상기상 API 수집의 토큰 audience 일치",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "해상기상 API 수집의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-032",
+      "title_operator": "위성영상 프록시의 토큰 audience 일치",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "위성영상 프록시의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-033",
+      "title_operator": "해안레이더 피드의 토큰 audience 일치",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "해안레이더 피드의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-034",
+      "title_operator": "조류 관측 API의 토큰 audience 일치",
+      "domain": "PUB",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "조류 관측 API의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-035",
+      "title_operator": "구조대원 포털의 토큰 audience 일치",
+      "domain": "PRC",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "구조대원 포털의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-036",
+      "title_operator": "환자이송 연락 API의 토큰 audience 일치",
+      "domain": "HRI",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "환자이송 연락 API의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-037",
+      "title_operator": "항만 AIS 공급자의 토큰 audience 일치",
+      "domain": "PRC",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "항만 AIS 공급자의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-038",
+      "title_operator": "공공 경보 웹훅의 토큰 audience 일치",
+      "domain": "PUB",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "공공 경보 웹훅의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-039",
+      "title_operator": "위성 패스 배치의 토큰 audience 일치",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "위성 패스 배치의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-040",
+      "title_operator": "수색함 정비기록의 토큰 audience 일치",
+      "domain": "OPS",
+      "family_ref": "F32",
+      "pattern": "token_audience_binding",
+      "context": "수색함 정비기록의 토큰 audience 일치",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-041",
+      "title_operator": "해상기상 API 수집의 웹훅 서명 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "해상기상 API 수집의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-042",
+      "title_operator": "위성영상 프록시의 웹훅 서명 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "위성영상 프록시의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-043",
+      "title_operator": "해안레이더 피드의 웹훅 서명 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "해안레이더 피드의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-044",
+      "title_operator": "조류 관측 API의 웹훅 서명 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "조류 관측 API의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-045",
+      "title_operator": "구조대원 포털의 웹훅 서명 검증 상태",
+      "domain": "PRC",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "구조대원 포털의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-046",
+      "title_operator": "환자이송 연락 API의 웹훅 서명 검증 상태",
+      "domain": "HRI",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "환자이송 연락 API의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-047",
+      "title_operator": "항만 AIS 공급자의 웹훅 서명 검증 상태",
+      "domain": "PRC",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "항만 AIS 공급자의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-048",
+      "title_operator": "공공 경보 웹훅의 웹훅 서명 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "공공 경보 웹훅의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-049",
+      "title_operator": "위성 패스 배치의 웹훅 서명 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "위성 패스 배치의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-050",
+      "title_operator": "수색함 정비기록의 웹훅 서명 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "webhook_signature_check",
+      "context": "수색함 정비기록의 웹훅 서명 검증 상태",
+      "research_basis": [
+        "R65"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261217-051",
+      "title_operator": "표류 앙상블 학습의 사건 단위 데이터 중복 여부",
+      "domain": "PUB",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "표류 앙상블 학습의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-052",
+      "title_operator": "기상 예보 보정의 사건 단위 데이터 중복 여부",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "기상 예보 보정의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-053",
+      "title_operator": "해류 격자 검증의 사건 단위 데이터 중복 여부",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "해류 격자 검증의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-054",
+      "title_operator": "레이더 표적 분류의 사건 단위 데이터 중복 여부",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "레이더 표적 분류의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-055",
+      "title_operator": "구조 우선순위 모델의 사건 단위 데이터 중복 여부",
+      "domain": "PUB",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "구조 우선순위 모델의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-056",
+      "title_operator": "신고 음성 전사의 사건 단위 데이터 중복 여부",
+      "domain": "HRI",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "신고 음성 전사의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-057",
+      "title_operator": "수색 구역 랭킹의 사건 단위 데이터 중복 여부",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "수색 구역 랭킹의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-058",
+      "title_operator": "해안 센서 이상탐지의 사건 단위 데이터 중복 여부",
+      "domain": "OPS",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "해안 센서 이상탐지의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-059",
+      "title_operator": "수색 성과 재분석의 사건 단위 데이터 중복 여부",
+      "domain": "PUB",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "수색 성과 재분석의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-060",
+      "title_operator": "사건 종결 예측의 사건 단위 데이터 중복 여부",
+      "domain": "PUB",
+      "family_ref": "F33",
+      "pattern": "event_split_isolation",
+      "context": "사건 종결 예측의 사건 단위 데이터 중복 여부",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-061",
+      "title_operator": "표류 앙상블 학습의 예보 입력 경과 시간",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "표류 앙상블 학습의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-062",
+      "title_operator": "기상 예보 보정의 예보 입력 경과 시간",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "기상 예보 보정의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-063",
+      "title_operator": "해류 격자 검증의 예보 입력 경과 시간",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "해류 격자 검증의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-064",
+      "title_operator": "레이더 표적 분류의 예보 입력 경과 시간",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "레이더 표적 분류의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-065",
+      "title_operator": "구조 우선순위 모델의 예보 입력 경과 시간",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "구조 우선순위 모델의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-066",
+      "title_operator": "신고 음성 전사의 예보 입력 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "신고 음성 전사의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-067",
+      "title_operator": "수색 구역 랭킹의 예보 입력 경과 시간",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "수색 구역 랭킹의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-068",
+      "title_operator": "해안 센서 이상탐지의 예보 입력 경과 시간",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "해안 센서 이상탐지의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-069",
+      "title_operator": "수색 성과 재분석의 예보 입력 경과 시간",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "수색 성과 재분석의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-070",
+      "title_operator": "사건 종결 예측의 예보 입력 경과 시간",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "forecast_input_age",
+      "context": "사건 종결 예측의 예보 입력 경과 시간",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-071",
+      "title_operator": "표류 앙상블 학습의 대상 유형 검증 범위",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "표류 앙상블 학습의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-072",
+      "title_operator": "기상 예보 보정의 대상 유형 검증 범위",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "기상 예보 보정의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-073",
+      "title_operator": "해류 격자 검증의 대상 유형 검증 범위",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "해류 격자 검증의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-074",
+      "title_operator": "레이더 표적 분류의 대상 유형 검증 범위",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "레이더 표적 분류의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-075",
+      "title_operator": "구조 우선순위 모델의 대상 유형 검증 범위",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "구조 우선순위 모델의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-076",
+      "title_operator": "신고 음성 전사의 대상 유형 검증 범위",
+      "domain": "HRI",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "신고 음성 전사의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-077",
+      "title_operator": "수색 구역 랭킹의 대상 유형 검증 범위",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "수색 구역 랭킹의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-078",
+      "title_operator": "해안 센서 이상탐지의 대상 유형 검증 범위",
+      "domain": "OPS",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "해안 센서 이상탐지의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-079",
+      "title_operator": "수색 성과 재분석의 대상 유형 검증 범위",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "수색 성과 재분석의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-080",
+      "title_operator": "사건 종결 예측의 대상 유형 검증 범위",
+      "domain": "PUB",
+      "family_ref": "F34",
+      "pattern": "subgroup_validation_coverage",
+      "context": "사건 종결 예측의 대상 유형 검증 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-081",
+      "title_operator": "표류 앙상블 학습의 확률 보정 이력",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "표류 앙상블 학습의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-082",
+      "title_operator": "기상 예보 보정의 확률 보정 이력",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "기상 예보 보정의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-083",
+      "title_operator": "해류 격자 검증의 확률 보정 이력",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "해류 격자 검증의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-084",
+      "title_operator": "레이더 표적 분류의 확률 보정 이력",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "레이더 표적 분류의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-085",
+      "title_operator": "구조 우선순위 모델의 확률 보정 이력",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "구조 우선순위 모델의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-086",
+      "title_operator": "신고 음성 전사의 확률 보정 이력",
+      "domain": "HRI",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "신고 음성 전사의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-087",
+      "title_operator": "수색 구역 랭킹의 확률 보정 이력",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "수색 구역 랭킹의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-088",
+      "title_operator": "해안 센서 이상탐지의 확률 보정 이력",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "해안 센서 이상탐지의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-089",
+      "title_operator": "수색 성과 재분석의 확률 보정 이력",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "수색 성과 재분석의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-090",
+      "title_operator": "사건 종결 예측의 확률 보정 이력",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "uncertainty_calibration_record",
+      "context": "사건 종결 예측의 확률 보정 이력",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-091",
+      "title_operator": "표류 앙상블 학습의 모델 검증 사용 범위",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "표류 앙상블 학습의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-092",
+      "title_operator": "기상 예보 보정의 모델 검증 사용 범위",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "기상 예보 보정의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-093",
+      "title_operator": "해류 격자 검증의 모델 검증 사용 범위",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "해류 격자 검증의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-094",
+      "title_operator": "레이더 표적 분류의 모델 검증 사용 범위",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "레이더 표적 분류의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-095",
+      "title_operator": "구조 우선순위 모델의 모델 검증 사용 범위",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "구조 우선순위 모델의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-096",
+      "title_operator": "신고 음성 전사의 모델 검증 사용 범위",
+      "domain": "HRI",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "신고 음성 전사의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-097",
+      "title_operator": "수색 구역 랭킹의 모델 검증 사용 범위",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "수색 구역 랭킹의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-098",
+      "title_operator": "해안 센서 이상탐지의 모델 검증 사용 범위",
+      "domain": "OPS",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "해안 센서 이상탐지의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-099",
+      "title_operator": "수색 성과 재분석의 모델 검증 사용 범위",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "수색 성과 재분석의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-100",
+      "title_operator": "사건 종결 예측의 모델 검증 사용 범위",
+      "domain": "PUB",
+      "family_ref": "F35",
+      "pattern": "model_use_scope",
+      "context": "사건 종결 예측의 모델 검증 사용 범위",
+      "research_basis": [
+        "R66"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261217-101",
+      "title_operator": "구조선 연료 정산의 수취 계좌 변경 확인 경로",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "구조선 연료 정산의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-102",
+      "title_operator": "항공 구조대 급유의 수취 계좌 변경 확인 경로",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "항공 구조대 급유의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-103",
+      "title_operator": "긴급 물자 대금 지급의 수취 계좌 변경 확인 경로",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "긴급 물자 대금 지급의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-104",
+      "title_operator": "민간 선박 구조 비용의 수취 계좌 변경 확인 경로",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "민간 선박 구조 비용의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-105",
+      "title_operator": "구조 장비 공급사 계좌의 수취 계좌 변경 확인 경로",
+      "domain": "PRC",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "구조 장비 공급사 계좌의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-106",
+      "title_operator": "해외 구조 협력 송금의 수취 계좌 변경 확인 경로",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "해외 구조 협력 송금의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-107",
+      "title_operator": "수색 자산 보험 청구의 수취 계좌 변경 확인 경로",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "수색 자산 보험 청구의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-108",
+      "title_operator": "긴급 구호 보조금의 수취 계좌 변경 확인 경로",
+      "domain": "PUB",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "긴급 구호 보조금의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-109",
+      "title_operator": "수색 용역 대사의 수취 계좌 변경 확인 경로",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "수색 용역 대사의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-110",
+      "title_operator": "항만 예인선 정산의 수취 계좌 변경 확인 경로",
+      "domain": "PRC",
+      "family_ref": "F36",
+      "pattern": "independent_payee_change_check",
+      "context": "항만 예인선 정산의 수취 계좌 변경 확인 경로",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-111",
+      "title_operator": "구조선 연료 정산의 정산 차이 상한",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "구조선 연료 정산의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-112",
+      "title_operator": "항공 구조대 급유의 정산 차이 상한",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "항공 구조대 급유의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-113",
+      "title_operator": "긴급 물자 대금 지급의 정산 차이 상한",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "긴급 물자 대금 지급의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-114",
+      "title_operator": "민간 선박 구조 비용의 정산 차이 상한",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "민간 선박 구조 비용의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-115",
+      "title_operator": "구조 장비 공급사 계좌의 정산 차이 상한",
+      "domain": "PRC",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "구조 장비 공급사 계좌의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-116",
+      "title_operator": "해외 구조 협력 송금의 정산 차이 상한",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "해외 구조 협력 송금의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-117",
+      "title_operator": "수색 자산 보험 청구의 정산 차이 상한",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "수색 자산 보험 청구의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-118",
+      "title_operator": "긴급 구호 보조금의 정산 차이 상한",
+      "domain": "PUB",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "긴급 구호 보조금의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-119",
+      "title_operator": "수색 용역 대사의 정산 차이 상한",
+      "domain": "FIN",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "수색 용역 대사의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-120",
+      "title_operator": "항만 예인선 정산의 정산 차이 상한",
+      "domain": "PRC",
+      "family_ref": "F36",
+      "pattern": "reconciliation_variance_limit",
+      "context": "항만 예인선 정산의 정산 차이 상한",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-121",
+      "title_operator": "구조선 연료 정산의 제재 검토 처분 상태",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "구조선 연료 정산의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-122",
+      "title_operator": "항공 구조대 급유의 제재 검토 처분 상태",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "항공 구조대 급유의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-123",
+      "title_operator": "긴급 물자 대금 지급의 제재 검토 처분 상태",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "긴급 물자 대금 지급의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-124",
+      "title_operator": "민간 선박 구조 비용의 제재 검토 처분 상태",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "민간 선박 구조 비용의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-125",
+      "title_operator": "구조 장비 공급사 계좌의 제재 검토 처분 상태",
+      "domain": "PRC",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "구조 장비 공급사 계좌의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-126",
+      "title_operator": "해외 구조 협력 송금의 제재 검토 처분 상태",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "해외 구조 협력 송금의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-127",
+      "title_operator": "수색 자산 보험 청구의 제재 검토 처분 상태",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "수색 자산 보험 청구의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-128",
+      "title_operator": "긴급 구호 보조금의 제재 검토 처분 상태",
+      "domain": "PUB",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "긴급 구호 보조금의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-129",
+      "title_operator": "수색 용역 대사의 제재 검토 처분 상태",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "수색 용역 대사의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-130",
+      "title_operator": "항만 예인선 정산의 제재 검토 처분 상태",
+      "domain": "PRC",
+      "family_ref": "F37",
+      "pattern": "sanctions_alert_disposition",
+      "context": "항만 예인선 정산의 제재 검토 처분 상태",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-131",
+      "title_operator": "구조선 연료 정산의 환율 견적 경과 시간",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "구조선 연료 정산의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-132",
+      "title_operator": "항공 구조대 급유의 환율 견적 경과 시간",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "항공 구조대 급유의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-133",
+      "title_operator": "긴급 물자 대금 지급의 환율 견적 경과 시간",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "긴급 물자 대금 지급의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-134",
+      "title_operator": "민간 선박 구조 비용의 환율 견적 경과 시간",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "민간 선박 구조 비용의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-135",
+      "title_operator": "구조 장비 공급사 계좌의 환율 견적 경과 시간",
+      "domain": "PRC",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "구조 장비 공급사 계좌의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-136",
+      "title_operator": "해외 구조 협력 송금의 환율 견적 경과 시간",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "해외 구조 협력 송금의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-137",
+      "title_operator": "수색 자산 보험 청구의 환율 견적 경과 시간",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "수색 자산 보험 청구의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-138",
+      "title_operator": "긴급 구호 보조금의 환율 견적 경과 시간",
+      "domain": "PUB",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "긴급 구호 보조금의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-139",
+      "title_operator": "수색 용역 대사의 환율 견적 경과 시간",
+      "domain": "FIN",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "수색 용역 대사의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-140",
+      "title_operator": "항만 예인선 정산의 환율 견적 경과 시간",
+      "domain": "PRC",
+      "family_ref": "F37",
+      "pattern": "fx_quote_freshness",
+      "context": "항만 예인선 정산의 환율 견적 경과 시간",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-141",
+      "title_operator": "구조선 연료 정산의 수익자 명의 일치",
+      "domain": "FIN",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "구조선 연료 정산의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-142",
+      "title_operator": "항공 구조대 급유의 수익자 명의 일치",
+      "domain": "FIN",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "항공 구조대 급유의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-143",
+      "title_operator": "긴급 물자 대금 지급의 수익자 명의 일치",
+      "domain": "FIN",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "긴급 물자 대금 지급의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-144",
+      "title_operator": "민간 선박 구조 비용의 수익자 명의 일치",
+      "domain": "FIN",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "민간 선박 구조 비용의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-145",
+      "title_operator": "구조 장비 공급사 계좌의 수익자 명의 일치",
+      "domain": "PRC",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "구조 장비 공급사 계좌의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-146",
+      "title_operator": "해외 구조 협력 송금의 수익자 명의 일치",
+      "domain": "FIN",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "해외 구조 협력 송금의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-147",
+      "title_operator": "수색 자산 보험 청구의 수익자 명의 일치",
+      "domain": "FIN",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "수색 자산 보험 청구의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-148",
+      "title_operator": "긴급 구호 보조금의 수익자 명의 일치",
+      "domain": "PUB",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "긴급 구호 보조금의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-149",
+      "title_operator": "수색 용역 대사의 수익자 명의 일치",
+      "domain": "FIN",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "수색 용역 대사의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-150",
+      "title_operator": "항만 예인선 정산의 수익자 명의 일치",
+      "domain": "PRC",
+      "family_ref": "F38",
+      "pattern": "beneficiary_name_match",
+      "context": "항만 예인선 정산의 수익자 명의 일치",
+      "research_basis": [
+        "R67"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261217-151",
+      "title_operator": "해상 구조 환자 인계의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "해상 구조 환자 인계의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-152",
+      "title_operator": "헬기 이송 환자 확인의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "헬기 이송 환자 확인의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-153",
+      "title_operator": "저체온 환자 약물 목록의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "저체온 환자 약물 목록의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-154",
+      "title_operator": "구조자 의료정보 공유의 환자 식별 일치 상태",
+      "domain": "PRV",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "구조자 의료정보 공유의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-155",
+      "title_operator": "응급실 중증도 전달의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "응급실 중증도 전달의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-156",
+      "title_operator": "구명정 탑승자 명단의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "구명정 탑승자 명단의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-157",
+      "title_operator": "구조 현장 활력징후 장비의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "구조 현장 활력징후 장비의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-158",
+      "title_operator": "실종자 보호자 연락의 환자 식별 일치 상태",
+      "domain": "PRV",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "실종자 보호자 연락의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-159",
+      "title_operator": "해양 오염 노출 기록의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "해양 오염 노출 기록의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-160",
+      "title_operator": "선박 응급키트 점검의 환자 식별 일치 상태",
+      "domain": "HRI",
+      "family_ref": "F38",
+      "pattern": "patient_two_identifier_match",
+      "context": "선박 응급키트 점검의 환자 식별 일치 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-161",
+      "title_operator": "해상 구조 환자 인계의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "해상 구조 환자 인계의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-162",
+      "title_operator": "헬기 이송 환자 확인의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "헬기 이송 환자 확인의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-163",
+      "title_operator": "저체온 환자 약물 목록의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "저체온 환자 약물 목록의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-164",
+      "title_operator": "구조자 의료정보 공유의 약물 목록 경과 시간",
+      "domain": "PRV",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "구조자 의료정보 공유의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-165",
+      "title_operator": "응급실 중증도 전달의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "응급실 중증도 전달의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-166",
+      "title_operator": "구명정 탑승자 명단의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "구명정 탑승자 명단의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-167",
+      "title_operator": "구조 현장 활력징후 장비의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "구조 현장 활력징후 장비의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-168",
+      "title_operator": "실종자 보호자 연락의 약물 목록 경과 시간",
+      "domain": "PRV",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "실종자 보호자 연락의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-169",
+      "title_operator": "해양 오염 노출 기록의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "해양 오염 노출 기록의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-170",
+      "title_operator": "선박 응급키트 점검의 약물 목록 경과 시간",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "medication_list_freshness",
+      "context": "선박 응급키트 점검의 약물 목록 경과 시간",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-171",
+      "title_operator": "해상 구조 환자 인계의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "해상 구조 환자 인계의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-172",
+      "title_operator": "헬기 이송 환자 확인의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "헬기 이송 환자 확인의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-173",
+      "title_operator": "저체온 환자 약물 목록의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "저체온 환자 약물 목록의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-174",
+      "title_operator": "구조자 의료정보 공유의 임상 담당자 검토 상태",
+      "domain": "PRV",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "구조자 의료정보 공유의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-175",
+      "title_operator": "응급실 중증도 전달의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "응급실 중증도 전달의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-176",
+      "title_operator": "구명정 탑승자 명단의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "구명정 탑승자 명단의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-177",
+      "title_operator": "구조 현장 활력징후 장비의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "구조 현장 활력징후 장비의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-178",
+      "title_operator": "실종자 보호자 연락의 임상 담당자 검토 상태",
+      "domain": "PRV",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "실종자 보호자 연락의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-179",
+      "title_operator": "해양 오염 노출 기록의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "해양 오염 노출 기록의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-180",
+      "title_operator": "선박 응급키트 점검의 임상 담당자 검토 상태",
+      "domain": "HRI",
+      "family_ref": "F39",
+      "pattern": "clinical_review_gate",
+      "context": "선박 응급키트 점검의 임상 담당자 검토 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-181",
+      "title_operator": "해상 구조 환자 인계의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "해상 구조 환자 인계의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-182",
+      "title_operator": "헬기 이송 환자 확인의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "헬기 이송 환자 확인의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-183",
+      "title_operator": "저체온 환자 약물 목록의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "저체온 환자 약물 목록의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-184",
+      "title_operator": "구조자 의료정보 공유의 장비 교정 상태",
+      "domain": "PRV",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "구조자 의료정보 공유의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-185",
+      "title_operator": "응급실 중증도 전달의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "응급실 중증도 전달의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-186",
+      "title_operator": "구명정 탑승자 명단의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "구명정 탑승자 명단의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-187",
+      "title_operator": "구조 현장 활력징후 장비의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "구조 현장 활력징후 장비의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-188",
+      "title_operator": "실종자 보호자 연락의 장비 교정 상태",
+      "domain": "PRV",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "실종자 보호자 연락의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-189",
+      "title_operator": "해양 오염 노출 기록의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "해양 오염 노출 기록의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-190",
+      "title_operator": "선박 응급키트 점검의 장비 교정 상태",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "medical_device_calibration",
+      "context": "선박 응급키트 점검의 장비 교정 상태",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-191",
+      "title_operator": "해상 구조 환자 인계의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "해상 구조 환자 인계의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-192",
+      "title_operator": "헬기 이송 환자 확인의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "헬기 이송 환자 확인의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-193",
+      "title_operator": "저체온 환자 약물 목록의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "저체온 환자 약물 목록의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-194",
+      "title_operator": "구조자 의료정보 공유의 임상 원본 시각 확인",
+      "domain": "PRV",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "구조자 의료정보 공유의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-195",
+      "title_operator": "응급실 중증도 전달의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "응급실 중증도 전달의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-196",
+      "title_operator": "구명정 탑승자 명단의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "구명정 탑승자 명단의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-197",
+      "title_operator": "구조 현장 활력징후 장비의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "구조 현장 활력징후 장비의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-198",
+      "title_operator": "실종자 보호자 연락의 임상 원본 시각 확인",
+      "domain": "PRV",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "실종자 보호자 연락의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-199",
+      "title_operator": "해양 오염 노출 기록의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "해양 오염 노출 기록의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-200",
+      "title_operator": "선박 응급키트 점검의 임상 원본 시각 확인",
+      "domain": "HRI",
+      "family_ref": "F40",
+      "pattern": "clinical_source_timestamp",
+      "context": "선박 응급키트 점검의 임상 원본 시각 확인",
+      "research_basis": [
+        "R68"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261217-201",
+      "title_operator": "수색정 예비 부품 조달의 공급자 증빙 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "수색정 예비 부품 조달의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-202",
+      "title_operator": "구명뗏목 공급 계약의 공급자 증빙 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "구명뗏목 공급 계약의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-203",
+      "title_operator": "구조 헬기 정비 부품의 공급자 증빙 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "구조 헬기 정비 부품의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-204",
+      "title_operator": "해안 레이더 교체 장비의 공급자 증빙 유효 상태",
+      "domain": "OPS",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "해안 레이더 교체 장비의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-205",
+      "title_operator": "휴대용 비콘 공급사의 공급자 증빙 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "휴대용 비콘 공급사의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-206",
+      "title_operator": "위성 단말 배터리 납품의 공급자 증빙 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "위성 단말 배터리 납품의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-207",
+      "title_operator": "수색 드론 부품 로트의 공급자 증빙 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "수색 드론 부품 로트의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-208",
+      "title_operator": "해상 통신 중계기 계약의 공급자 증빙 유효 상태",
+      "domain": "OPS",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "해상 통신 중계기 계약의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-209",
+      "title_operator": "긴급 구조 장비 입찰의 공급자 증빙 유효 상태",
+      "domain": "FIN",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "긴급 구조 장비 입찰의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-210",
+      "title_operator": "구난정 프로펠러 정비의 공급자 증빙 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "supplier_certificate_validity",
+      "context": "구난정 프로펠러 정비의 공급자 증빙 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-211",
+      "title_operator": "수색정 예비 부품 조달의 승인 부품과 장비 일치",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "수색정 예비 부품 조달의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-212",
+      "title_operator": "구명뗏목 공급 계약의 승인 부품과 장비 일치",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "구명뗏목 공급 계약의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-213",
+      "title_operator": "구조 헬기 정비 부품의 승인 부품과 장비 일치",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "구조 헬기 정비 부품의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-214",
+      "title_operator": "해안 레이더 교체 장비의 승인 부품과 장비 일치",
+      "domain": "OPS",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "해안 레이더 교체 장비의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-215",
+      "title_operator": "휴대용 비콘 공급사의 승인 부품과 장비 일치",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "휴대용 비콘 공급사의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-216",
+      "title_operator": "위성 단말 배터리 납품의 승인 부품과 장비 일치",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "위성 단말 배터리 납품의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-217",
+      "title_operator": "수색 드론 부품 로트의 승인 부품과 장비 일치",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "수색 드론 부품 로트의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-218",
+      "title_operator": "해상 통신 중계기 계약의 승인 부품과 장비 일치",
+      "domain": "OPS",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "해상 통신 중계기 계약의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-219",
+      "title_operator": "긴급 구조 장비 입찰의 승인 부품과 장비 일치",
+      "domain": "FIN",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "긴급 구조 장비 입찰의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-220",
+      "title_operator": "구난정 프로펠러 정비의 승인 부품과 장비 일치",
+      "domain": "PRC",
+      "family_ref": "F41",
+      "pattern": "component_compatibility",
+      "context": "구난정 프로펠러 정비의 승인 부품과 장비 일치",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-221",
+      "title_operator": "수색정 예비 부품 조달의 로트 추적 상태",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "수색정 예비 부품 조달의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-222",
+      "title_operator": "구명뗏목 공급 계약의 로트 추적 상태",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "구명뗏목 공급 계약의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-223",
+      "title_operator": "구조 헬기 정비 부품의 로트 추적 상태",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "구조 헬기 정비 부품의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-224",
+      "title_operator": "해안 레이더 교체 장비의 로트 추적 상태",
+      "domain": "OPS",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "해안 레이더 교체 장비의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-225",
+      "title_operator": "휴대용 비콘 공급사의 로트 추적 상태",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "휴대용 비콘 공급사의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-226",
+      "title_operator": "위성 단말 배터리 납품의 로트 추적 상태",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "위성 단말 배터리 납품의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-227",
+      "title_operator": "수색 드론 부품 로트의 로트 추적 상태",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "수색 드론 부품 로트의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-228",
+      "title_operator": "해상 통신 중계기 계약의 로트 추적 상태",
+      "domain": "OPS",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "해상 통신 중계기 계약의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-229",
+      "title_operator": "긴급 구조 장비 입찰의 로트 추적 상태",
+      "domain": "FIN",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "긴급 구조 장비 입찰의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-230",
+      "title_operator": "구난정 프로펠러 정비의 로트 추적 상태",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "lot_traceability",
+      "context": "구난정 프로펠러 정비의 로트 추적 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-231",
+      "title_operator": "수색정 예비 부품 조달의 공급자 계약 허용 범위",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "수색정 예비 부품 조달의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-232",
+      "title_operator": "구명뗏목 공급 계약의 공급자 계약 허용 범위",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "구명뗏목 공급 계약의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-233",
+      "title_operator": "구조 헬기 정비 부품의 공급자 계약 허용 범위",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "구조 헬기 정비 부품의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-234",
+      "title_operator": "해안 레이더 교체 장비의 공급자 계약 허용 범위",
+      "domain": "OPS",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "해안 레이더 교체 장비의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-235",
+      "title_operator": "휴대용 비콘 공급사의 공급자 계약 허용 범위",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "휴대용 비콘 공급사의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-236",
+      "title_operator": "위성 단말 배터리 납품의 공급자 계약 허용 범위",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "위성 단말 배터리 납품의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-237",
+      "title_operator": "수색 드론 부품 로트의 공급자 계약 허용 범위",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "수색 드론 부품 로트의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-238",
+      "title_operator": "해상 통신 중계기 계약의 공급자 계약 허용 범위",
+      "domain": "OPS",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "해상 통신 중계기 계약의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-239",
+      "title_operator": "긴급 구조 장비 입찰의 공급자 계약 허용 범위",
+      "domain": "FIN",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "긴급 구조 장비 입찰의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-240",
+      "title_operator": "구난정 프로펠러 정비의 공급자 계약 허용 범위",
+      "domain": "PRC",
+      "family_ref": "F42",
+      "pattern": "supplier_scope_match",
+      "context": "구난정 프로펠러 정비의 공급자 계약 허용 범위",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-241",
+      "title_operator": "수색정 예비 부품 조달의 견적 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "수색정 예비 부품 조달의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-242",
+      "title_operator": "구명뗏목 공급 계약의 견적 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "구명뗏목 공급 계약의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-243",
+      "title_operator": "구조 헬기 정비 부품의 견적 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "구조 헬기 정비 부품의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-244",
+      "title_operator": "해안 레이더 교체 장비의 견적 유효 상태",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "해안 레이더 교체 장비의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-245",
+      "title_operator": "휴대용 비콘 공급사의 견적 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "휴대용 비콘 공급사의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-246",
+      "title_operator": "위성 단말 배터리 납품의 견적 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "위성 단말 배터리 납품의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-247",
+      "title_operator": "수색 드론 부품 로트의 견적 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "수색 드론 부품 로트의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-248",
+      "title_operator": "해상 통신 중계기 계약의 견적 유효 상태",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "해상 통신 중계기 계약의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-249",
+      "title_operator": "긴급 구조 장비 입찰의 견적 유효 상태",
+      "domain": "FIN",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "긴급 구조 장비 입찰의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-250",
+      "title_operator": "구난정 프로펠러 정비의 견적 유효 상태",
+      "domain": "PRC",
+      "family_ref": "F43",
+      "pattern": "quote_validity_window",
+      "context": "구난정 프로펠러 정비의 견적 유효 상태",
+      "research_basis": [
+        "R69"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261217-251",
+      "title_operator": "수색 계획 서비스 배포의 의존성 잠금 파일 일치",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "수색 계획 서비스 배포의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-252",
+      "title_operator": "해류 격자 처리 파이프라인의 의존성 잠금 파일 일치",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "해류 격자 처리 파이프라인의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-253",
+      "title_operator": "레이더 탐지 모듈 릴리스의 의존성 잠금 파일 일치",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "레이더 탐지 모듈 릴리스의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-254",
+      "title_operator": "위성 타일 변환기 갱신의 의존성 잠금 파일 일치",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "위성 타일 변환기 갱신의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-255",
+      "title_operator": "해양 경보 지도 게시의 의존성 잠금 파일 일치",
+      "domain": "PUB",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "해양 경보 지도 게시의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-256",
+      "title_operator": "구조 자산 배정 서비스의 의존성 잠금 파일 일치",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "구조 자산 배정 서비스의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-257",
+      "title_operator": "출동 연락처 연동 패치의 의존성 잠금 파일 일치",
+      "domain": "PRV",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "출동 연락처 연동 패치의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-258",
+      "title_operator": "수색 성과 분석 잡의 의존성 잠금 파일 일치",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "수색 성과 분석 잡의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-259",
+      "title_operator": "해안 관측 수집기 업데이트의 의존성 잠금 파일 일치",
+      "domain": "OPS",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "해안 관측 수집기 업데이트의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-260",
+      "title_operator": "사건 상황판 롤아웃의 의존성 잠금 파일 일치",
+      "domain": "PUB",
+      "family_ref": "F43",
+      "pattern": "dependency_lock_digest",
+      "context": "사건 상황판 롤아웃의 의존성 잠금 파일 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-261",
+      "title_operator": "수색 계획 서비스 배포의 카나리 건강 상태",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "수색 계획 서비스 배포의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-262",
+      "title_operator": "해류 격자 처리 파이프라인의 카나리 건강 상태",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "해류 격자 처리 파이프라인의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-263",
+      "title_operator": "레이더 탐지 모듈 릴리스의 카나리 건강 상태",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "레이더 탐지 모듈 릴리스의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-264",
+      "title_operator": "위성 타일 변환기 갱신의 카나리 건강 상태",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "위성 타일 변환기 갱신의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-265",
+      "title_operator": "해양 경보 지도 게시의 카나리 건강 상태",
+      "domain": "PUB",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "해양 경보 지도 게시의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-266",
+      "title_operator": "구조 자산 배정 서비스의 카나리 건강 상태",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "구조 자산 배정 서비스의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-267",
+      "title_operator": "출동 연락처 연동 패치의 카나리 건강 상태",
+      "domain": "PRV",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "출동 연락처 연동 패치의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-268",
+      "title_operator": "수색 성과 분석 잡의 카나리 건강 상태",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "수색 성과 분석 잡의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-269",
+      "title_operator": "해안 관측 수집기 업데이트의 카나리 건강 상태",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "해안 관측 수집기 업데이트의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-270",
+      "title_operator": "사건 상황판 롤아웃의 카나리 건강 상태",
+      "domain": "PUB",
+      "family_ref": "F44",
+      "pattern": "canary_health_gate",
+      "context": "사건 상황판 롤아웃의 카나리 건강 상태",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-271",
+      "title_operator": "수색 계획 서비스 배포의 롤백 판본 호환성",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "수색 계획 서비스 배포의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-272",
+      "title_operator": "해류 격자 처리 파이프라인의 롤백 판본 호환성",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "해류 격자 처리 파이프라인의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-273",
+      "title_operator": "레이더 탐지 모듈 릴리스의 롤백 판본 호환성",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "레이더 탐지 모듈 릴리스의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-274",
+      "title_operator": "위성 타일 변환기 갱신의 롤백 판본 호환성",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "위성 타일 변환기 갱신의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-275",
+      "title_operator": "해양 경보 지도 게시의 롤백 판본 호환성",
+      "domain": "PUB",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "해양 경보 지도 게시의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-276",
+      "title_operator": "구조 자산 배정 서비스의 롤백 판본 호환성",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "구조 자산 배정 서비스의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-277",
+      "title_operator": "출동 연락처 연동 패치의 롤백 판본 호환성",
+      "domain": "PRV",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "출동 연락처 연동 패치의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-278",
+      "title_operator": "수색 성과 분석 잡의 롤백 판본 호환성",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "수색 성과 분석 잡의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-279",
+      "title_operator": "해안 관측 수집기 업데이트의 롤백 판본 호환성",
+      "domain": "OPS",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "해안 관측 수집기 업데이트의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-280",
+      "title_operator": "사건 상황판 롤아웃의 롤백 판본 호환성",
+      "domain": "PUB",
+      "family_ref": "F44",
+      "pattern": "rollback_compatibility",
+      "context": "사건 상황판 롤아웃의 롤백 판본 호환성",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-281",
+      "title_operator": "수색 계획 서비스 배포의 취약점 조치 기한",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "수색 계획 서비스 배포의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-282",
+      "title_operator": "해류 격자 처리 파이프라인의 취약점 조치 기한",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "해류 격자 처리 파이프라인의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-283",
+      "title_operator": "레이더 탐지 모듈 릴리스의 취약점 조치 기한",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "레이더 탐지 모듈 릴리스의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-284",
+      "title_operator": "위성 타일 변환기 갱신의 취약점 조치 기한",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "위성 타일 변환기 갱신의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-285",
+      "title_operator": "해양 경보 지도 게시의 취약점 조치 기한",
+      "domain": "PUB",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "해양 경보 지도 게시의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-286",
+      "title_operator": "구조 자산 배정 서비스의 취약점 조치 기한",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "구조 자산 배정 서비스의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-287",
+      "title_operator": "출동 연락처 연동 패치의 취약점 조치 기한",
+      "domain": "PRV",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "출동 연락처 연동 패치의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-288",
+      "title_operator": "수색 성과 분석 잡의 취약점 조치 기한",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "수색 성과 분석 잡의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-289",
+      "title_operator": "해안 관측 수집기 업데이트의 취약점 조치 기한",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "해안 관측 수집기 업데이트의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-290",
+      "title_operator": "사건 상황판 롤아웃의 취약점 조치 기한",
+      "domain": "PUB",
+      "family_ref": "F45",
+      "pattern": "known_exploited_fix_window",
+      "context": "사건 상황판 롤아웃의 취약점 조치 기한",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-291",
+      "title_operator": "수색 계획 서비스 배포의 검증 환경 판본 일치",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "수색 계획 서비스 배포의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-292",
+      "title_operator": "해류 격자 처리 파이프라인의 검증 환경 판본 일치",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "해류 격자 처리 파이프라인의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-293",
+      "title_operator": "레이더 탐지 모듈 릴리스의 검증 환경 판본 일치",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "레이더 탐지 모듈 릴리스의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-294",
+      "title_operator": "위성 타일 변환기 갱신의 검증 환경 판본 일치",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "위성 타일 변환기 갱신의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-295",
+      "title_operator": "해양 경보 지도 게시의 검증 환경 판본 일치",
+      "domain": "PUB",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "해양 경보 지도 게시의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-296",
+      "title_operator": "구조 자산 배정 서비스의 검증 환경 판본 일치",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "구조 자산 배정 서비스의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-297",
+      "title_operator": "출동 연락처 연동 패치의 검증 환경 판본 일치",
+      "domain": "PRV",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "출동 연락처 연동 패치의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-298",
+      "title_operator": "수색 성과 분석 잡의 검증 환경 판본 일치",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "수색 성과 분석 잡의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-299",
+      "title_operator": "해안 관측 수집기 업데이트의 검증 환경 판본 일치",
+      "domain": "OPS",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "해안 관측 수집기 업데이트의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-300",
+      "title_operator": "사건 상황판 롤아웃의 검증 환경 판본 일치",
+      "domain": "PUB",
+      "family_ref": "F45",
+      "pattern": "release_environment_pin",
+      "context": "사건 상황판 롤아웃의 검증 환경 판본 일치",
+      "research_basis": [
+        "R70"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261217-301",
+      "title_operator": "연안 기상 관측소 정비의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "연안 기상 관측소 정비의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-302",
+      "title_operator": "항만 조위계 보정의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "항만 조위계 보정의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-303",
+      "title_operator": "해상 레이더 원격 변경의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "해상 레이더 원격 변경의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-304",
+      "title_operator": "구조정 엔진 점검의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "구조정 엔진 점검의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-305",
+      "title_operator": "해안 통신 중계기 재가동의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "해안 통신 중계기 재가동의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-306",
+      "title_operator": "위성 지상국 전환의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "위성 지상국 전환의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-307",
+      "title_operator": "수색 드론 배터리 교체의 변경 위험 검토 상태",
+      "domain": "PRC",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "수색 드론 배터리 교체의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-308",
+      "title_operator": "해상 풍력단지 접근의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "해상 풍력단지 접근의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-309",
+      "title_operator": "방파제 경보 설비 점검의 변경 위험 검토 상태",
+      "domain": "PUB",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "방파제 경보 설비 점검의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-310",
+      "title_operator": "해안 전력 공급 복구의 변경 위험 검토 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "ot_change_hazard_review",
+      "context": "해안 전력 공급 복구의 변경 위험 검토 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-311",
+      "title_operator": "연안 기상 관측소 정비의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "연안 기상 관측소 정비의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-312",
+      "title_operator": "항만 조위계 보정의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "항만 조위계 보정의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-313",
+      "title_operator": "해상 레이더 원격 변경의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "해상 레이더 원격 변경의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-314",
+      "title_operator": "구조정 엔진 점검의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "구조정 엔진 점검의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-315",
+      "title_operator": "해안 통신 중계기 재가동의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "해안 통신 중계기 재가동의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-316",
+      "title_operator": "위성 지상국 전환의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "위성 지상국 전환의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-317",
+      "title_operator": "수색 드론 배터리 교체의 센서 시간 동기화 상태",
+      "domain": "PRC",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "수색 드론 배터리 교체의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-318",
+      "title_operator": "해상 풍력단지 접근의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "해상 풍력단지 접근의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-319",
+      "title_operator": "방파제 경보 설비 점검의 센서 시간 동기화 상태",
+      "domain": "PUB",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "방파제 경보 설비 점검의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-320",
+      "title_operator": "해안 전력 공급 복구의 센서 시간 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F46",
+      "pattern": "sensor_clock_synchronization",
+      "context": "해안 전력 공급 복구의 센서 시간 동기화 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-321",
+      "title_operator": "연안 기상 관측소 정비의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "연안 기상 관측소 정비의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-322",
+      "title_operator": "항만 조위계 보정의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "항만 조위계 보정의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-323",
+      "title_operator": "해상 레이더 원격 변경의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "해상 레이더 원격 변경의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-324",
+      "title_operator": "구조정 엔진 점검의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "구조정 엔진 점검의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-325",
+      "title_operator": "해안 통신 중계기 재가동의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "해안 통신 중계기 재가동의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-326",
+      "title_operator": "위성 지상국 전환의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "위성 지상국 전환의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-327",
+      "title_operator": "수색 드론 배터리 교체의 명령 대상 설비 바인딩",
+      "domain": "PRC",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "수색 드론 배터리 교체의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-328",
+      "title_operator": "해상 풍력단지 접근의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "해상 풍력단지 접근의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-329",
+      "title_operator": "방파제 경보 설비 점검의 명령 대상 설비 바인딩",
+      "domain": "PUB",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "방파제 경보 설비 점검의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-330",
+      "title_operator": "해안 전력 공급 복구의 명령 대상 설비 바인딩",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "asset_endpoint_binding",
+      "context": "해안 전력 공급 복구의 명령 대상 설비 바인딩",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-331",
+      "title_operator": "연안 기상 관측소 정비의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "연안 기상 관측소 정비의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-332",
+      "title_operator": "항만 조위계 보정의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "항만 조위계 보정의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-333",
+      "title_operator": "해상 레이더 원격 변경의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "해상 레이더 원격 변경의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-334",
+      "title_operator": "구조정 엔진 점검의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "구조정 엔진 점검의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-335",
+      "title_operator": "해안 통신 중계기 재가동의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "해안 통신 중계기 재가동의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-336",
+      "title_operator": "위성 지상국 전환의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "위성 지상국 전환의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-337",
+      "title_operator": "수색 드론 배터리 교체의 사전 기동 점검 상태",
+      "domain": "PRC",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "수색 드론 배터리 교체의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-338",
+      "title_operator": "해상 풍력단지 접근의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "해상 풍력단지 접근의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-339",
+      "title_operator": "방파제 경보 설비 점검의 사전 기동 점검 상태",
+      "domain": "PUB",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "방파제 경보 설비 점검의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-340",
+      "title_operator": "해안 전력 공급 복구의 사전 기동 점검 상태",
+      "domain": "OPS",
+      "family_ref": "F47",
+      "pattern": "prestart_checklist_status",
+      "context": "해안 전력 공급 복구의 사전 기동 점검 상태",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-341",
+      "title_operator": "연안 기상 관측소 정비의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "연안 기상 관측소 정비의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-342",
+      "title_operator": "항만 조위계 보정의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "항만 조위계 보정의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-343",
+      "title_operator": "해상 레이더 원격 변경의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "해상 레이더 원격 변경의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-344",
+      "title_operator": "구조정 엔진 점검의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "구조정 엔진 점검의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-345",
+      "title_operator": "해안 통신 중계기 재가동의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "해안 통신 중계기 재가동의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-346",
+      "title_operator": "위성 지상국 전환의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "위성 지상국 전환의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-347",
+      "title_operator": "수색 드론 배터리 교체의 현장 담당자 확인",
+      "domain": "PRC",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "수색 드론 배터리 교체의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-348",
+      "title_operator": "해상 풍력단지 접근의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "해상 풍력단지 접근의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-349",
+      "title_operator": "방파제 경보 설비 점검의 현장 담당자 확인",
+      "domain": "PUB",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "방파제 경보 설비 점검의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-350",
+      "title_operator": "해안 전력 공급 복구의 현장 담당자 확인",
+      "domain": "OPS",
+      "family_ref": "F48",
+      "pattern": "local_operator_presence",
+      "context": "해안 전력 공급 복구의 현장 담당자 확인",
+      "research_basis": [
+        "R71"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261217-351",
+      "title_operator": "실종자 공개 수색 공고의 재식별 위험 평가 상태",
+      "domain": "PRV",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "실종자 공개 수색 공고의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-352",
+      "title_operator": "수색 통계 데이터셋 공개의 재식별 위험 평가 상태",
+      "domain": "PUB",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "수색 통계 데이터셋 공개의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-353",
+      "title_operator": "보호 대상자 위치 공유의 재식별 위험 평가 상태",
+      "domain": "PRV",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "보호 대상자 위치 공유의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-354",
+      "title_operator": "해양 사고 기록 열람의 재식별 위험 평가 상태",
+      "domain": "PUB",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "해양 사고 기록 열람의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-355",
+      "title_operator": "공공 수색 지도 배포의 재식별 위험 평가 상태",
+      "domain": "PUB",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "공공 수색 지도 배포의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-356",
+      "title_operator": "학생 승선자 명부 제공의 재식별 위험 평가 상태",
+      "domain": "HRI",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "학생 승선자 명부 제공의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-357",
+      "title_operator": "신고자 연락처 보유기간의 재식별 위험 평가 상태",
+      "domain": "PRV",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "신고자 연락처 보유기간의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-358",
+      "title_operator": "구조 브리핑 자막 제공의 재식별 위험 평가 상태",
+      "domain": "PUB",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "구조 브리핑 자막 제공의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-359",
+      "title_operator": "사고 사진 공개 검토의 재식별 위험 평가 상태",
+      "domain": "PUB",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "사고 사진 공개 검토의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-360",
+      "title_operator": "수색 자료 폐기 예약의 재식별 위험 평가 상태",
+      "domain": "PRV",
+      "family_ref": "F48",
+      "pattern": "reidentification_review",
+      "context": "수색 자료 폐기 예약의 재식별 위험 평가 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-361",
+      "title_operator": "실종자 공개 수색 공고의 공개 격자 최소 폭",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "실종자 공개 수색 공고의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-362",
+      "title_operator": "수색 통계 데이터셋 공개의 공개 격자 최소 폭",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "수색 통계 데이터셋 공개의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-363",
+      "title_operator": "보호 대상자 위치 공유의 공개 격자 최소 폭",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "보호 대상자 위치 공유의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-364",
+      "title_operator": "해양 사고 기록 열람의 공개 격자 최소 폭",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "해양 사고 기록 열람의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-365",
+      "title_operator": "공공 수색 지도 배포의 공개 격자 최소 폭",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "공공 수색 지도 배포의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-366",
+      "title_operator": "학생 승선자 명부 제공의 공개 격자 최소 폭",
+      "domain": "HRI",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "학생 승선자 명부 제공의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-367",
+      "title_operator": "신고자 연락처 보유기간의 공개 격자 최소 폭",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "신고자 연락처 보유기간의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-368",
+      "title_operator": "구조 브리핑 자막 제공의 공개 격자 최소 폭",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "구조 브리핑 자막 제공의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-369",
+      "title_operator": "사고 사진 공개 검토의 공개 격자 최소 폭",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "사고 사진 공개 검토의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-370",
+      "title_operator": "수색 자료 폐기 예약의 공개 격자 최소 폭",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "geospatial_release_resolution",
+      "context": "수색 자료 폐기 예약의 공개 격자 최소 폭",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-371",
+      "title_operator": "실종자 공개 수색 공고의 보유기한 처분 상태",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "실종자 공개 수색 공고의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-372",
+      "title_operator": "수색 통계 데이터셋 공개의 보유기한 처분 상태",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "수색 통계 데이터셋 공개의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-373",
+      "title_operator": "보호 대상자 위치 공유의 보유기한 처분 상태",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "보호 대상자 위치 공유의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-374",
+      "title_operator": "해양 사고 기록 열람의 보유기한 처분 상태",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "해양 사고 기록 열람의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-375",
+      "title_operator": "공공 수색 지도 배포의 보유기한 처분 상태",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "공공 수색 지도 배포의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-376",
+      "title_operator": "학생 승선자 명부 제공의 보유기한 처분 상태",
+      "domain": "HRI",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "학생 승선자 명부 제공의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-377",
+      "title_operator": "신고자 연락처 보유기간의 보유기한 처분 상태",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "신고자 연락처 보유기간의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-378",
+      "title_operator": "구조 브리핑 자막 제공의 보유기한 처분 상태",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "구조 브리핑 자막 제공의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-379",
+      "title_operator": "사고 사진 공개 검토의 보유기한 처분 상태",
+      "domain": "PUB",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "사고 사진 공개 검토의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-380",
+      "title_operator": "수색 자료 폐기 예약의 보유기한 처분 상태",
+      "domain": "PRV",
+      "family_ref": "F49",
+      "pattern": "retention_disposition_due",
+      "context": "수색 자료 폐기 예약의 보유기한 처분 상태",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-381",
+      "title_operator": "실종자 공개 수색 공고의 교육 기록 수신자 필요",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "실종자 공개 수색 공고의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-382",
+      "title_operator": "수색 통계 데이터셋 공개의 교육 기록 수신자 필요",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "수색 통계 데이터셋 공개의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-383",
+      "title_operator": "보호 대상자 위치 공유의 교육 기록 수신자 필요",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "보호 대상자 위치 공유의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-384",
+      "title_operator": "해양 사고 기록 열람의 교육 기록 수신자 필요",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "해양 사고 기록 열람의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-385",
+      "title_operator": "공공 수색 지도 배포의 교육 기록 수신자 필요",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "공공 수색 지도 배포의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-386",
+      "title_operator": "학생 승선자 명부 제공의 교육 기록 수신자 필요",
+      "domain": "HRI",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "학생 승선자 명부 제공의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-387",
+      "title_operator": "신고자 연락처 보유기간의 교육 기록 수신자 필요",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "신고자 연락처 보유기간의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-388",
+      "title_operator": "구조 브리핑 자막 제공의 교육 기록 수신자 필요",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "구조 브리핑 자막 제공의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-389",
+      "title_operator": "사고 사진 공개 검토의 교육 기록 수신자 필요",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "사고 사진 공개 검토의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-390",
+      "title_operator": "수색 자료 폐기 예약의 교육 기록 수신자 필요",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "education_record_interest",
+      "context": "수색 자료 폐기 예약의 교육 기록 수신자 필요",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-391",
+      "title_operator": "실종자 공개 수색 공고의 공개 이미지 가림 처리",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "실종자 공개 수색 공고의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-392",
+      "title_operator": "수색 통계 데이터셋 공개의 공개 이미지 가림 처리",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "수색 통계 데이터셋 공개의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-393",
+      "title_operator": "보호 대상자 위치 공유의 공개 이미지 가림 처리",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "보호 대상자 위치 공유의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-394",
+      "title_operator": "해양 사고 기록 열람의 공개 이미지 가림 처리",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "해양 사고 기록 열람의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-395",
+      "title_operator": "공공 수색 지도 배포의 공개 이미지 가림 처리",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "공공 수색 지도 배포의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-396",
+      "title_operator": "학생 승선자 명부 제공의 공개 이미지 가림 처리",
+      "domain": "HRI",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "학생 승선자 명부 제공의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-397",
+      "title_operator": "신고자 연락처 보유기간의 공개 이미지 가림 처리",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "신고자 연락처 보유기간의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-398",
+      "title_operator": "구조 브리핑 자막 제공의 공개 이미지 가림 처리",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "구조 브리핑 자막 제공의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-399",
+      "title_operator": "사고 사진 공개 검토의 공개 이미지 가림 처리",
+      "domain": "PUB",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "사고 사진 공개 검토의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-400",
+      "title_operator": "수색 자료 폐기 예약의 공개 이미지 가림 처리",
+      "domain": "PRV",
+      "family_ref": "F50",
+      "pattern": "public_media_redaction",
+      "context": "수색 자료 폐기 예약의 공개 이미지 가림 처리",
+      "research_basis": [
+        "R72"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261217-401",
+      "title_operator": "복수 기관 합동 수색의 자원 배치 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "복수 기관 합동 수색의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-402",
+      "title_operator": "구조정 출동 자원 배정의 자원 배치 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "구조정 출동 자원 배정의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-403",
+      "title_operator": "실종 해역 수색구역 재할당의 자원 배치 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "실종 해역 수색구역 재할당의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-404",
+      "title_operator": "오염 사고 격리 구간 설정의 자원 배치 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "오염 사고 격리 구간 설정의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-405",
+      "title_operator": "해양 재난 정보 브리핑의 자원 배치 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "해양 재난 정보 브리핑의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-406",
+      "title_operator": "국제 구조 협력 연락망의 자원 배치 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "국제 구조 협력 연락망의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-407",
+      "title_operator": "수색 지휘 교대 인수인계의 자원 배치 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "수색 지휘 교대 인수인계의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-408",
+      "title_operator": "현장 통신 장애 복구의 자원 배치 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "현장 통신 장애 복구의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-409",
+      "title_operator": "구조대원 위치정보 처리의 자원 배치 상태",
+      "domain": "PRV",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "구조대원 위치정보 처리의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-410",
+      "title_operator": "대규모 여객선 사고 대응의 자원 배치 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "resource_dispatch_order",
+      "context": "대규모 여객선 사고 대응의 자원 배치 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-411",
+      "title_operator": "복수 기관 합동 수색의 사건 시각 동기화 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "복수 기관 합동 수색의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-412",
+      "title_operator": "구조정 출동 자원 배정의 사건 시각 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "구조정 출동 자원 배정의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-413",
+      "title_operator": "실종 해역 수색구역 재할당의 사건 시각 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "실종 해역 수색구역 재할당의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-414",
+      "title_operator": "오염 사고 격리 구간 설정의 사건 시각 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "오염 사고 격리 구간 설정의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-415",
+      "title_operator": "해양 재난 정보 브리핑의 사건 시각 동기화 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "해양 재난 정보 브리핑의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-416",
+      "title_operator": "국제 구조 협력 연락망의 사건 시각 동기화 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "국제 구조 협력 연락망의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-417",
+      "title_operator": "수색 지휘 교대 인수인계의 사건 시각 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "수색 지휘 교대 인수인계의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-418",
+      "title_operator": "현장 통신 장애 복구의 사건 시각 동기화 상태",
+      "domain": "OPS",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "현장 통신 장애 복구의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-419",
+      "title_operator": "구조대원 위치정보 처리의 사건 시각 동기화 상태",
+      "domain": "PRV",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "구조대원 위치정보 처리의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-420",
+      "title_operator": "대규모 여객선 사고 대응의 사건 시각 동기화 상태",
+      "domain": "PUB",
+      "family_ref": "F51",
+      "pattern": "incident_timeline_clock",
+      "context": "대규모 여객선 사고 대응의 사건 시각 동기화 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-421",
+      "title_operator": "복수 기관 합동 수색의 증거 이미지 해시 검증",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "복수 기관 합동 수색의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-422",
+      "title_operator": "구조정 출동 자원 배정의 증거 이미지 해시 검증",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "구조정 출동 자원 배정의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-423",
+      "title_operator": "실종 해역 수색구역 재할당의 증거 이미지 해시 검증",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "실종 해역 수색구역 재할당의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-424",
+      "title_operator": "오염 사고 격리 구간 설정의 증거 이미지 해시 검증",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "오염 사고 격리 구간 설정의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-425",
+      "title_operator": "해양 재난 정보 브리핑의 증거 이미지 해시 검증",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "해양 재난 정보 브리핑의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-426",
+      "title_operator": "국제 구조 협력 연락망의 증거 이미지 해시 검증",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "국제 구조 협력 연락망의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-427",
+      "title_operator": "수색 지휘 교대 인수인계의 증거 이미지 해시 검증",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "수색 지휘 교대 인수인계의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-428",
+      "title_operator": "현장 통신 장애 복구의 증거 이미지 해시 검증",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "현장 통신 장애 복구의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-429",
+      "title_operator": "구조대원 위치정보 처리의 증거 이미지 해시 검증",
+      "domain": "PRV",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "구조대원 위치정보 처리의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-430",
+      "title_operator": "대규모 여객선 사고 대응의 증거 이미지 해시 검증",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "forensic_image_integrity",
+      "context": "대규모 여객선 사고 대응의 증거 이미지 해시 검증",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-431",
+      "title_operator": "복수 기관 합동 수색의 복구 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "복수 기관 합동 수색의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-432",
+      "title_operator": "구조정 출동 자원 배정의 복구 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "구조정 출동 자원 배정의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-433",
+      "title_operator": "실종 해역 수색구역 재할당의 복구 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "실종 해역 수색구역 재할당의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-434",
+      "title_operator": "오염 사고 격리 구간 설정의 복구 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "오염 사고 격리 구간 설정의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-435",
+      "title_operator": "해양 재난 정보 브리핑의 복구 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "해양 재난 정보 브리핑의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-436",
+      "title_operator": "국제 구조 협력 연락망의 복구 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "국제 구조 협력 연락망의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-437",
+      "title_operator": "수색 지휘 교대 인수인계의 복구 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "수색 지휘 교대 인수인계의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-438",
+      "title_operator": "현장 통신 장애 복구의 복구 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "현장 통신 장애 복구의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-439",
+      "title_operator": "구조대원 위치정보 처리의 복구 검증 상태",
+      "domain": "PRV",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "구조대원 위치정보 처리의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-440",
+      "title_operator": "대규모 여객선 사고 대응의 복구 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F52",
+      "pattern": "clean_restore_validation",
+      "context": "대규모 여객선 사고 대응의 복구 검증 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-441",
+      "title_operator": "복수 기관 합동 수색의 사고 목표 승인 상태",
+      "domain": "PUB",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "복수 기관 합동 수색의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-442",
+      "title_operator": "구조정 출동 자원 배정의 사고 목표 승인 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "구조정 출동 자원 배정의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-443",
+      "title_operator": "실종 해역 수색구역 재할당의 사고 목표 승인 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "실종 해역 수색구역 재할당의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-444",
+      "title_operator": "오염 사고 격리 구간 설정의 사고 목표 승인 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "오염 사고 격리 구간 설정의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-445",
+      "title_operator": "해양 재난 정보 브리핑의 사고 목표 승인 상태",
+      "domain": "PUB",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "해양 재난 정보 브리핑의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-446",
+      "title_operator": "국제 구조 협력 연락망의 사고 목표 승인 상태",
+      "domain": "PUB",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "국제 구조 협력 연락망의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-447",
+      "title_operator": "수색 지휘 교대 인수인계의 사고 목표 승인 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "수색 지휘 교대 인수인계의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-448",
+      "title_operator": "현장 통신 장애 복구의 사고 목표 승인 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "현장 통신 장애 복구의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-449",
+      "title_operator": "구조대원 위치정보 처리의 사고 목표 승인 상태",
+      "domain": "PRV",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "구조대원 위치정보 처리의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-450",
+      "title_operator": "대규모 여객선 사고 대응의 사고 목표 승인 상태",
+      "domain": "PUB",
+      "family_ref": "F53",
+      "pattern": "incident_objective_approval",
+      "context": "대규모 여객선 사고 대응의 사고 목표 승인 상태",
+      "research_basis": [
+        "R73"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261217-451",
+      "title_operator": "동해 어선 실종의 조난 시각 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "동해 어선 실종의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-452",
+      "title_operator": "서해 레저보트 전복의 조난 시각 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "서해 레저보트 전복의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-453",
+      "title_operator": "제주 해상 조난 신고의 조난 시각 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "제주 해상 조난 신고의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-454",
+      "title_operator": "남해 낚시선 표류의 조난 시각 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "남해 낚시선 표류의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-455",
+      "title_operator": "연안 카약 실종의 조난 시각 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "연안 카약 실종의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-456",
+      "title_operator": "야간 여객선 구명정 수색의 조난 시각 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "야간 여객선 구명정 수색의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-457",
+      "title_operator": "해상 풍력 작업자 실종의 조난 시각 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "해상 풍력 작업자 실종의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-458",
+      "title_operator": "해안 범람 실종자 수색의 조난 시각 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "해안 범람 실종자 수색의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-459",
+      "title_operator": "항만 충돌 선박 수색의 조난 시각 검증 상태",
+      "domain": "PUB",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "항만 충돌 선박 수색의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-460",
+      "title_operator": "원거리 화물선 조난의 조난 시각 검증 상태",
+      "domain": "OPS",
+      "family_ref": "F53",
+      "pattern": "distress_time_provenance",
+      "context": "원거리 화물선 조난의 조난 시각 검증 상태",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-461",
+      "title_operator": "동해 어선 실종의 좌표 기준계 확인",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "동해 어선 실종의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-462",
+      "title_operator": "서해 레저보트 전복의 좌표 기준계 확인",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "서해 레저보트 전복의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-463",
+      "title_operator": "제주 해상 조난 신고의 좌표 기준계 확인",
+      "domain": "PUB",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "제주 해상 조난 신고의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-464",
+      "title_operator": "남해 낚시선 표류의 좌표 기준계 확인",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "남해 낚시선 표류의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-465",
+      "title_operator": "연안 카약 실종의 좌표 기준계 확인",
+      "domain": "PUB",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "연안 카약 실종의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-466",
+      "title_operator": "야간 여객선 구명정 수색의 좌표 기준계 확인",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "야간 여객선 구명정 수색의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-467",
+      "title_operator": "해상 풍력 작업자 실종의 좌표 기준계 확인",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "해상 풍력 작업자 실종의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-468",
+      "title_operator": "해안 범람 실종자 수색의 좌표 기준계 확인",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "해안 범람 실종자 수색의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-469",
+      "title_operator": "항만 충돌 선박 수색의 좌표 기준계 확인",
+      "domain": "PUB",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "항만 충돌 선박 수색의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-470",
+      "title_operator": "원거리 화물선 조난의 좌표 기준계 확인",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "coordinate_reference_match",
+      "context": "원거리 화물선 조난의 좌표 기준계 확인",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-471",
+      "title_operator": "동해 어선 실종의 환경 자료 범위 커버리지",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "동해 어선 실종의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-472",
+      "title_operator": "서해 레저보트 전복의 환경 자료 범위 커버리지",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "서해 레저보트 전복의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-473",
+      "title_operator": "제주 해상 조난 신고의 환경 자료 범위 커버리지",
+      "domain": "PUB",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "제주 해상 조난 신고의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-474",
+      "title_operator": "남해 낚시선 표류의 환경 자료 범위 커버리지",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "남해 낚시선 표류의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-475",
+      "title_operator": "연안 카약 실종의 환경 자료 범위 커버리지",
+      "domain": "PUB",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "연안 카약 실종의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-476",
+      "title_operator": "야간 여객선 구명정 수색의 환경 자료 범위 커버리지",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "야간 여객선 구명정 수색의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-477",
+      "title_operator": "해상 풍력 작업자 실종의 환경 자료 범위 커버리지",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "해상 풍력 작업자 실종의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-478",
+      "title_operator": "해안 범람 실종자 수색의 환경 자료 범위 커버리지",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "해안 범람 실종자 수색의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-479",
+      "title_operator": "항만 충돌 선박 수색의 환경 자료 범위 커버리지",
+      "domain": "PUB",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "항만 충돌 선박 수색의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-480",
+      "title_operator": "원거리 화물선 조난의 환경 자료 범위 커버리지",
+      "domain": "OPS",
+      "family_ref": "F54",
+      "pattern": "environmental_field_coverage",
+      "context": "원거리 화물선 조난의 환경 자료 범위 커버리지",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-481",
+      "title_operator": "동해 어선 실종의 대상 유형 계수 일치",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "동해 어선 실종의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-482",
+      "title_operator": "서해 레저보트 전복의 대상 유형 계수 일치",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "서해 레저보트 전복의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-483",
+      "title_operator": "제주 해상 조난 신고의 대상 유형 계수 일치",
+      "domain": "PUB",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "제주 해상 조난 신고의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-484",
+      "title_operator": "남해 낚시선 표류의 대상 유형 계수 일치",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "남해 낚시선 표류의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-485",
+      "title_operator": "연안 카약 실종의 대상 유형 계수 일치",
+      "domain": "PUB",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "연안 카약 실종의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-486",
+      "title_operator": "야간 여객선 구명정 수색의 대상 유형 계수 일치",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "야간 여객선 구명정 수색의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-487",
+      "title_operator": "해상 풍력 작업자 실종의 대상 유형 계수 일치",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "해상 풍력 작업자 실종의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-488",
+      "title_operator": "해안 범람 실종자 수색의 대상 유형 계수 일치",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "해안 범람 실종자 수색의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-489",
+      "title_operator": "항만 충돌 선박 수색의 대상 유형 계수 일치",
+      "domain": "PUB",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "항만 충돌 선박 수색의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-490",
+      "title_operator": "원거리 화물선 조난의 대상 유형 계수 일치",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_object_leeway_catalog",
+      "context": "원거리 화물선 조난의 대상 유형 계수 일치",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-491",
+      "title_operator": "동해 어선 실종의 자산별 탐지 폭 검증",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "동해 어선 실종의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-492",
+      "title_operator": "서해 레저보트 전복의 자산별 탐지 폭 검증",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "서해 레저보트 전복의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-493",
+      "title_operator": "제주 해상 조난 신고의 자산별 탐지 폭 검증",
+      "domain": "PUB",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "제주 해상 조난 신고의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-494",
+      "title_operator": "남해 낚시선 표류의 자산별 탐지 폭 검증",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "남해 낚시선 표류의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-495",
+      "title_operator": "연안 카약 실종의 자산별 탐지 폭 검증",
+      "domain": "PUB",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "연안 카약 실종의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-496",
+      "title_operator": "야간 여객선 구명정 수색의 자산별 탐지 폭 검증",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "야간 여객선 구명정 수색의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-497",
+      "title_operator": "해상 풍력 작업자 실종의 자산별 탐지 폭 검증",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "해상 풍력 작업자 실종의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-498",
+      "title_operator": "해안 범람 실종자 수색의 자산별 탐지 폭 검증",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "해안 범람 실종자 수색의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-499",
+      "title_operator": "항만 충돌 선박 수색의 자산별 탐지 폭 검증",
+      "domain": "PUB",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "항만 충돌 선박 수색의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261217-500",
+      "title_operator": "원거리 화물선 조난의 자산별 탐지 폭 검증",
+      "domain": "OPS",
+      "family_ref": "F55",
+      "pattern": "search_effectiveness_input",
+      "context": "원거리 화물선 조난의 자산별 탐지 폭 검증",
+      "research_basis": [
+        "R74"
+      ],
+      "research_batch": 10
+    }
+  ]
+}
