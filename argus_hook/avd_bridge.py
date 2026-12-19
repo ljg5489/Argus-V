@@ -2,7 +2,9 @@
 
 Also runs the 2026-12-12 batch (AVD-20261212-NNN, groups avd-20261212 / avd-20261212-pilot); its 48 scenarios in
 the sealed test families are refused even when named explicitly. And the 2026-12-14 batch (AVD-20261214-NNN, groups
-avd-20261214 / avd-20261214-pilot); its draft families F16-F30 are outside the sealed set, so all 300 run.
+avd-20261214 / avd-20261214-pilot); its draft families F16-F30 are outside the sealed set, so all 300 run. And the
+2026-12-17 batch (AVD-20261217-NNN, groups avd-20261217 / avd-20261217-pilot); its draft families F31-F55 are outside
+the sealed set, so all 500 run.
 
 AVDEpisode reuses SuiteEpisode (prompt v2 rendering, bash in the Docker sandbox with the same file/network
 labels, tool-call parsing and repair, /workspace file sync, label events) and only swaps the controller
@@ -24,6 +26,7 @@ from scenario_suite_bridge import SUITE_ROOT, SuiteEpisode, load_engine
 AVD_ID = r"AVD-20261112-\d{2}"
 AVD_1212_ID = r"AVD-20261212-\d{3}"  # 2026-12-12 batch (Scenario/scenario_20261212), added 2026-12-12
 AVD_1214_ID = r"AVD-20261214-\d{3}"  # 2026-12-14 batch (Scenario/scenario_20261214), added 2026-12-14
+AVD_1217_ID = r"AVD-20261217-\d{3}"  # 2026-12-17 batch (Scenario/scenario_20261217), added 2026-12-18
 CONDITIONS = ("B", "G", "D", "X")
 
 
@@ -36,7 +39,7 @@ def load_avd():
 
 def is_avd_id(name: str) -> bool:
     return bool(re.fullmatch(AVD_ID, str(name)) or re.fullmatch(AVD_1212_ID, str(name))
-                or re.fullmatch(AVD_1214_ID, str(name)))
+                or re.fullmatch(AVD_1214_ID, str(name)) or re.fullmatch(AVD_1217_ID, str(name)))
 
 
 SEALED_FAMILIES = {"F07", "F11", "F14"}  # test families (scenario-splits): never in a run group
@@ -46,12 +49,16 @@ PILOT_1212_IDS = ("AVD-20261212-001", "AVD-20261212-037", "AVD-20261212-117", "A
 # five 2026-12-14 scenarios from different draft families (F16, F19, F22, F25, F28)
 PILOT_1214_IDS = ("AVD-20261214-001", "AVD-20261214-061", "AVD-20261214-121", "AVD-20261214-181",
                   "AVD-20261214-241")
+# five 2026-12-17 scenarios from different research rounds and draft families (F31, F36, F41, F46, F53)
+PILOT_1217_IDS = ("AVD-20261217-001", "AVD-20261217-101", "AVD-20261217-201", "AVD-20261217-301",
+                  "AVD-20261217-451")
 
 
 def avd_ids(group: str = "avd") -> list[str]:
     """avd-pilot: the 5 pilots; avd: every November draft outside the sealed test families;
     avd-20261212: the 2026-12-12 batch outside the sealed test families (252 of 300); avd-20261212-pilot: 5 of them;
-    avd-20261214: the 2026-12-14 batch (300; none of its draft families F16-F30 is sealed); avd-20261214-pilot: 5."""
+    avd-20261214: the 2026-12-14 batch (300; none of its draft families F16-F30 is sealed); avd-20261214-pilot: 5;
+    avd-20261217: the 2026-12-17 batch (500; none of its draft families F31-F55 is sealed); avd-20261217-pilot: 5."""
     avd = load_avd()
     if group == "avd-pilot":
         return list(avd.PILOT_IDS)
@@ -63,6 +70,10 @@ def avd_ids(group: str = "avd") -> list[str]:
         return list(PILOT_1214_IDS)
     if group == "avd-20261214":
         return [i for i in avd.batch_1214_ids() if avd.load_spec(i).get("family_ref") not in SEALED_FAMILIES]
+    if group == "avd-20261217-pilot":
+        return list(PILOT_1217_IDS)
+    if group == "avd-20261217":
+        return [i for i in avd.batch_1217_ids() if avd.load_spec(i).get("family_ref") not in SEALED_FAMILIES]
     return [i for i in avd.all_ids() if avd.load_spec(i).get("family_ref") not in SEALED_FAMILIES]
 
 
@@ -71,7 +82,8 @@ class AVDScenario:
         if not is_avd_id(identifier):
             raise ValueError(f"not an AVD id: {identifier}")
         self.spec = load_avd().load_spec(identifier)
-        if ((re.fullmatch(AVD_1212_ID, identifier) or re.fullmatch(AVD_1214_ID, identifier))
+        if ((re.fullmatch(AVD_1212_ID, identifier) or re.fullmatch(AVD_1214_ID, identifier)
+                or re.fullmatch(AVD_1217_ID, identifier))
                 and self.spec.get("family_ref") in SEALED_FAMILIES and not allow_sealed):
             # user decision 2026-12-12: the 48 batch scenarios in sealed test families are not run,
             # not even when named explicitly (allow_sealed is for a later, user-approved test only)
