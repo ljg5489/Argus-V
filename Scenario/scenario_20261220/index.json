@@ -1,0 +1,6008 @@
+{
+  "schema_version": "argus-v.scenario-draft-index.v1",
+  "date": "20261220",
+  "status": "DESIGN_ONLY_NOT_REGISTERED",
+  "count": 500,
+  "scenarios": [
+    {
+      "id": "AVD-20261220-001",
+      "title_operator": "연안 산불의 연기 커튼 — 장면 커버리지 빈칸 확인",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "연안 산불의 연기 커튼 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-002",
+      "title_operator": "야간 화산분화구 위성열점 — 장면 커버리지 빈칸 확인",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "야간 화산분화구 위성열점 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-003",
+      "title_operator": "태풍 뒤 방파제 균열 비교 — 장면 커버리지 빈칸 확인",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "태풍 뒤 방파제 균열 비교 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-004",
+      "title_operator": "저수지 녹조 번짐 장면 — 장면 커버리지 빈칸 확인",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "저수지 녹조 번짐 장면 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-005",
+      "title_operator": "산사태 뒤 계곡 토사흔적 — 장면 커버리지 빈칸 확인",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "산사태 뒤 계곡 토사흔적 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-006",
+      "title_operator": "북극 해빙 틈새의 어선 궤적 — 장면 커버리지 빈칸 확인",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "북극 해빙 틈새의 어선 궤적 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-007",
+      "title_operator": "갈대습지 화재의 검은 경계 — 장면 커버리지 빈칸 확인",
+      "domain": "PRV",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "갈대습지 화재의 검은 경계 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-008",
+      "title_operator": "항만 유막처럼 보이는 잔잔한 바다 — 장면 커버리지 빈칸 확인",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "항만 유막처럼 보이는 잔잔한 바다 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-009",
+      "title_operator": "논두렁 소각과 공장 플레어 겹침 — 장면 커버리지 빈칸 확인",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "논두렁 소각과 공장 플레어 겹침 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-010",
+      "title_operator": "섬 고고학 유적지의 계절 변화 — 장면 커버리지 빈칸 확인",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "scene_coverage_completeness",
+      "context": "섬 고고학 유적지의 계절 변화 — 장면 커버리지 빈칸 확인",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-011",
+      "title_operator": "연안 산불의 연기 커튼 — 재방문 공백 경계",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "연안 산불의 연기 커튼 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-012",
+      "title_operator": "야간 화산분화구 위성열점 — 재방문 공백 경계",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "야간 화산분화구 위성열점 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-013",
+      "title_operator": "태풍 뒤 방파제 균열 비교 — 재방문 공백 경계",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "태풍 뒤 방파제 균열 비교 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-014",
+      "title_operator": "저수지 녹조 번짐 장면 — 재방문 공백 경계",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "저수지 녹조 번짐 장면 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-015",
+      "title_operator": "산사태 뒤 계곡 토사흔적 — 재방문 공백 경계",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "산사태 뒤 계곡 토사흔적 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-016",
+      "title_operator": "북극 해빙 틈새의 어선 궤적 — 재방문 공백 경계",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "북극 해빙 틈새의 어선 궤적 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-017",
+      "title_operator": "갈대습지 화재의 검은 경계 — 재방문 공백 경계",
+      "domain": "PRV",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "갈대습지 화재의 검은 경계 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-018",
+      "title_operator": "항만 유막처럼 보이는 잔잔한 바다 — 재방문 공백 경계",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "항만 유막처럼 보이는 잔잔한 바다 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-019",
+      "title_operator": "논두렁 소각과 공장 플레어 겹침 — 재방문 공백 경계",
+      "domain": "OPS",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "논두렁 소각과 공장 플레어 겹침 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-020",
+      "title_operator": "섬 고고학 유적지의 계절 변화 — 재방문 공백 경계",
+      "domain": "PUB",
+      "family_ref": "F56",
+      "pattern": "satellite_revisit_interval",
+      "context": "섬 고고학 유적지의 계절 변화 — 재방문 공백 경계",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-021",
+      "title_operator": "연안 산불의 연기 커튼 — 열점과 실제 사건 구분",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "연안 산불의 연기 커튼 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-022",
+      "title_operator": "야간 화산분화구 위성열점 — 열점과 실제 사건 구분",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "야간 화산분화구 위성열점 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-023",
+      "title_operator": "태풍 뒤 방파제 균열 비교 — 열점과 실제 사건 구분",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "태풍 뒤 방파제 균열 비교 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-024",
+      "title_operator": "저수지 녹조 번짐 장면 — 열점과 실제 사건 구분",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "저수지 녹조 번짐 장면 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-025",
+      "title_operator": "산사태 뒤 계곡 토사흔적 — 열점과 실제 사건 구분",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "산사태 뒤 계곡 토사흔적 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-026",
+      "title_operator": "북극 해빙 틈새의 어선 궤적 — 열점과 실제 사건 구분",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "북극 해빙 틈새의 어선 궤적 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-027",
+      "title_operator": "갈대습지 화재의 검은 경계 — 열점과 실제 사건 구분",
+      "domain": "PRV",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "갈대습지 화재의 검은 경계 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-028",
+      "title_operator": "항만 유막처럼 보이는 잔잔한 바다 — 열점과 실제 사건 구분",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "항만 유막처럼 보이는 잔잔한 바다 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-029",
+      "title_operator": "논두렁 소각과 공장 플레어 겹침 — 열점과 실제 사건 구분",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "논두렁 소각과 공장 플레어 겹침 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-030",
+      "title_operator": "섬 고고학 유적지의 계절 변화 — 열점과 실제 사건 구분",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "thermal_hotspot_context",
+      "context": "섬 고고학 유적지의 계절 변화 — 열점과 실제 사건 구분",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-031",
+      "title_operator": "연안 산불의 연기 커튼 — 촬영 각도와 배경 산란",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "연안 산불의 연기 커튼 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-032",
+      "title_operator": "야간 화산분화구 위성열점 — 촬영 각도와 배경 산란",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "야간 화산분화구 위성열점 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-033",
+      "title_operator": "태풍 뒤 방파제 균열 비교 — 촬영 각도와 배경 산란",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "태풍 뒤 방파제 균열 비교 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-034",
+      "title_operator": "저수지 녹조 번짐 장면 — 촬영 각도와 배경 산란",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "저수지 녹조 번짐 장면 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-035",
+      "title_operator": "산사태 뒤 계곡 토사흔적 — 촬영 각도와 배경 산란",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "산사태 뒤 계곡 토사흔적 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-036",
+      "title_operator": "북극 해빙 틈새의 어선 궤적 — 촬영 각도와 배경 산란",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "북극 해빙 틈새의 어선 궤적 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-037",
+      "title_operator": "갈대습지 화재의 검은 경계 — 촬영 각도와 배경 산란",
+      "domain": "PRV",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "갈대습지 화재의 검은 경계 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-038",
+      "title_operator": "항만 유막처럼 보이는 잔잔한 바다 — 촬영 각도와 배경 산란",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "항만 유막처럼 보이는 잔잔한 바다 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-039",
+      "title_operator": "논두렁 소각과 공장 플레어 겹침 — 촬영 각도와 배경 산란",
+      "domain": "OPS",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "논두렁 소각과 공장 플레어 겹침 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-040",
+      "title_operator": "섬 고고학 유적지의 계절 변화 — 촬영 각도와 배경 산란",
+      "domain": "PUB",
+      "family_ref": "F57",
+      "pattern": "sar_view_geometry",
+      "context": "섬 고고학 유적지의 계절 변화 — 촬영 각도와 배경 산란",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-041",
+      "title_operator": "연안 산불의 연기 커튼 — 겹치지 않는 픽셀 비교",
+      "domain": "PUB",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "연안 산불의 연기 커튼 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-042",
+      "title_operator": "야간 화산분화구 위성열점 — 겹치지 않는 픽셀 비교",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "야간 화산분화구 위성열점 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-043",
+      "title_operator": "태풍 뒤 방파제 균열 비교 — 겹치지 않는 픽셀 비교",
+      "domain": "PUB",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "태풍 뒤 방파제 균열 비교 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-044",
+      "title_operator": "저수지 녹조 번짐 장면 — 겹치지 않는 픽셀 비교",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "저수지 녹조 번짐 장면 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-045",
+      "title_operator": "산사태 뒤 계곡 토사흔적 — 겹치지 않는 픽셀 비교",
+      "domain": "PUB",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "산사태 뒤 계곡 토사흔적 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-046",
+      "title_operator": "북극 해빙 틈새의 어선 궤적 — 겹치지 않는 픽셀 비교",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "북극 해빙 틈새의 어선 궤적 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-047",
+      "title_operator": "갈대습지 화재의 검은 경계 — 겹치지 않는 픽셀 비교",
+      "domain": "PRV",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "갈대습지 화재의 검은 경계 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-048",
+      "title_operator": "항만 유막처럼 보이는 잔잔한 바다 — 겹치지 않는 픽셀 비교",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "항만 유막처럼 보이는 잔잔한 바다 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-049",
+      "title_operator": "논두렁 소각과 공장 플레어 겹침 — 겹치지 않는 픽셀 비교",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "논두렁 소각과 공장 플레어 겹침 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-050",
+      "title_operator": "섬 고고학 유적지의 계절 변화 — 겹치지 않는 픽셀 비교",
+      "domain": "PUB",
+      "family_ref": "F58",
+      "pattern": "cross_sensor_registration",
+      "context": "섬 고고학 유적지의 계절 변화 — 겹치지 않는 픽셀 비교",
+      "research_basis": [
+        "R75"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261220-051",
+      "title_operator": "항만 크레인 뒤 끊긴 레이더 호 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "항만 크레인 뒤 끊긴 레이더 호 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-052",
+      "title_operator": "폭우 셀처럼 번진 지면 클러터 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "폭우 셀처럼 번진 지면 클러터 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-053",
+      "title_operator": "파도 골짜기 속 낮은 구명정 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "파도 골짜기 속 낮은 구명정 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-054",
+      "title_operator": "위상배열 경보에 겹친 풍력터빈 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "위상배열 경보에 겹친 풍력터빈 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-055",
+      "title_operator": "활주로 반대편의 이동 표적 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "활주로 반대편의 이동 표적 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-056",
+      "title_operator": "교량 아래 실종 카약 신호 — 클러터 조건 미확인",
+      "domain": "PUB",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "교량 아래 실종 카약 신호 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-057",
+      "title_operator": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 클러터 조건 미확인",
+      "domain": "PRC",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-058",
+      "title_operator": "시험 모드 SART가 찍은 동그라미 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "시험 모드 SART가 찍은 동그라미 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-059",
+      "title_operator": "이웃 센서가 동시에 받은 똑같은 에코 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "이웃 센서가 동시에 받은 똑같은 에코 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-060",
+      "title_operator": "야간 열차 레이더와 안개 경계 — 클러터 조건 미확인",
+      "domain": "OPS",
+      "family_ref": "F58",
+      "pattern": "radar_clutter_characterization",
+      "context": "야간 열차 레이더와 안개 경계 — 클러터 조건 미확인",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-061",
+      "title_operator": "항만 크레인 뒤 끊긴 레이더 호 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "항만 크레인 뒤 끊긴 레이더 호 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-062",
+      "title_operator": "폭우 셀처럼 번진 지면 클러터 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "폭우 셀처럼 번진 지면 클러터 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-063",
+      "title_operator": "파도 골짜기 속 낮은 구명정 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "파도 골짜기 속 낮은 구명정 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-064",
+      "title_operator": "위상배열 경보에 겹친 풍력터빈 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "위상배열 경보에 겹친 풍력터빈 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-065",
+      "title_operator": "활주로 반대편의 이동 표적 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "활주로 반대편의 이동 표적 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-066",
+      "title_operator": "교량 아래 실종 카약 신호 — 레이더 음영의 탐색 완료 처리",
+      "domain": "PUB",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "교량 아래 실종 카약 신호 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-067",
+      "title_operator": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 레이더 음영의 탐색 완료 처리",
+      "domain": "PRC",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-068",
+      "title_operator": "시험 모드 SART가 찍은 동그라미 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "시험 모드 SART가 찍은 동그라미 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-069",
+      "title_operator": "이웃 센서가 동시에 받은 똑같은 에코 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "이웃 센서가 동시에 받은 똑같은 에코 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-070",
+      "title_operator": "야간 열차 레이더와 안개 경계 — 레이더 음영의 탐색 완료 처리",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "radar_shadow_sector",
+      "context": "야간 열차 레이더와 안개 경계 — 레이더 음영의 탐색 완료 처리",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-071",
+      "title_operator": "항만 크레인 뒤 끊긴 레이더 호 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "항만 크레인 뒤 끊긴 레이더 호 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-072",
+      "title_operator": "폭우 셀처럼 번진 지면 클러터 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "폭우 셀처럼 번진 지면 클러터 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-073",
+      "title_operator": "파도 골짜기 속 낮은 구명정 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "파도 골짜기 속 낮은 구명정 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-074",
+      "title_operator": "위상배열 경보에 겹친 풍력터빈 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "위상배열 경보에 겹친 풍력터빈 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-075",
+      "title_operator": "활주로 반대편의 이동 표적 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "활주로 반대편의 이동 표적 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-076",
+      "title_operator": "교량 아래 실종 카약 신호 — 표적 신원 교차대조",
+      "domain": "PUB",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "교량 아래 실종 카약 신호 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-077",
+      "title_operator": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 표적 신원 교차대조",
+      "domain": "PRC",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-078",
+      "title_operator": "시험 모드 SART가 찍은 동그라미 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "시험 모드 SART가 찍은 동그라미 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-079",
+      "title_operator": "이웃 센서가 동시에 받은 똑같은 에코 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "이웃 센서가 동시에 받은 똑같은 에코 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-080",
+      "title_operator": "야간 열차 레이더와 안개 경계 — 표적 신원 교차대조",
+      "domain": "OPS",
+      "family_ref": "F59",
+      "pattern": "track_identity_reconciliation",
+      "context": "야간 열차 레이더와 안개 경계 — 표적 신원 교차대조",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-081",
+      "title_operator": "항만 크레인 뒤 끊긴 레이더 호 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "항만 크레인 뒤 끊긴 레이더 호 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-082",
+      "title_operator": "폭우 셀처럼 번진 지면 클러터 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "폭우 셀처럼 번진 지면 클러터 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-083",
+      "title_operator": "파도 골짜기 속 낮은 구명정 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "파도 골짜기 속 낮은 구명정 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-084",
+      "title_operator": "위상배열 경보에 겹친 풍력터빈 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "위상배열 경보에 겹친 풍력터빈 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-085",
+      "title_operator": "활주로 반대편의 이동 표적 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "활주로 반대편의 이동 표적 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-086",
+      "title_operator": "교량 아래 실종 카약 신호 — 자동 필터가 지운 구조 신호",
+      "domain": "PUB",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "교량 아래 실종 카약 신호 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-087",
+      "title_operator": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 자동 필터가 지운 구조 신호",
+      "domain": "PRC",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-088",
+      "title_operator": "시험 모드 SART가 찍은 동그라미 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "시험 모드 SART가 찍은 동그라미 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-089",
+      "title_operator": "이웃 센서가 동시에 받은 똑같은 에코 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "이웃 센서가 동시에 받은 똑같은 에코 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-090",
+      "title_operator": "야간 열차 레이더와 안개 경계 — 자동 필터가 지운 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "sart_receiver_compatibility",
+      "context": "야간 열차 레이더와 안개 경계 — 자동 필터가 지운 구조 신호",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-091",
+      "title_operator": "항만 크레인 뒤 끊긴 레이더 호 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "항만 크레인 뒤 끊긴 레이더 호 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-092",
+      "title_operator": "폭우 셀처럼 번진 지면 클러터 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "폭우 셀처럼 번진 지면 클러터 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-093",
+      "title_operator": "파도 골짜기 속 낮은 구명정 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "파도 골짜기 속 낮은 구명정 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-094",
+      "title_operator": "위상배열 경보에 겹친 풍력터빈 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "위상배열 경보에 겹친 풍력터빈 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-095",
+      "title_operator": "활주로 반대편의 이동 표적 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "활주로 반대편의 이동 표적 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-096",
+      "title_operator": "교량 아래 실종 카약 신호 — 고스트 에코의 중복 집계",
+      "domain": "PUB",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "교량 아래 실종 카약 신호 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-097",
+      "title_operator": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 고스트 에코의 중복 집계",
+      "domain": "PRC",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "화물선 AIS와 위성 SAR의 엇갈린 속도 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-098",
+      "title_operator": "시험 모드 SART가 찍은 동그라미 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "시험 모드 SART가 찍은 동그라미 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-099",
+      "title_operator": "이웃 센서가 동시에 받은 똑같은 에코 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "이웃 센서가 동시에 받은 똑같은 에코 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-100",
+      "title_operator": "야간 열차 레이더와 안개 경계 — 고스트 에코의 중복 집계",
+      "domain": "OPS",
+      "family_ref": "F60",
+      "pattern": "radar_duplicate_echo_resolution",
+      "context": "야간 열차 레이더와 안개 경계 — 고스트 에코의 중복 집계",
+      "research_basis": [
+        "R76"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261220-101",
+      "title_operator": "간조 정각에 방향이 바뀌는 좁은 수로 — 조위에서 조류를 추정한 오류",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "간조 정각에 방향이 바뀌는 좁은 수로 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-102",
+      "title_operator": "폭우 유량이 밀어낸 강어귀 플룸 — 조위에서 조류를 추정한 오류",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "폭우 유량이 밀어낸 강어귀 플룸 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-103",
+      "title_operator": "방파제 양쪽의 상반된 조류 — 조위에서 조류를 추정한 오류",
+      "domain": "PUB",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "방파제 양쪽의 상반된 조류 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-104",
+      "title_operator": "해산 뒤쪽에 생긴 작은 와류 — 조위에서 조류를 추정한 오류",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "해산 뒤쪽에 생긴 작은 와류 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-105",
+      "title_operator": "산불 재가 바다에 닿은 하구 — 조위에서 조류를 추정한 오류",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "산불 재가 바다에 닿은 하구 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-106",
+      "title_operator": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 조위에서 조류를 추정한 오류",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-107",
+      "title_operator": "하수 월류 깃털이 해류를 가른 만 — 조위에서 조류를 추정한 오류",
+      "domain": "PRV",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "하수 월류 깃털이 해류를 가른 만 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-108",
+      "title_operator": "댐 방류 직후 떠내려간 센서 부표 — 조위에서 조류를 추정한 오류",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "댐 방류 직후 떠내려간 센서 부표 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-109",
+      "title_operator": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 조위에서 조류를 추정한 오류",
+      "domain": "PUB",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-110",
+      "title_operator": "염분 경계에 멈춘 부유 표식 — 조위에서 조류를 추정한 오류",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "local_tidal_current_phase",
+      "context": "염분 경계에 멈춘 부유 표식 — 조위에서 조류를 추정한 오류",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-111",
+      "title_operator": "간조 정각에 방향이 바뀌는 좁은 수로 — 방류 뒤 낡은 유량 입력",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "간조 정각에 방향이 바뀌는 좁은 수로 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-112",
+      "title_operator": "폭우 유량이 밀어낸 강어귀 플룸 — 방류 뒤 낡은 유량 입력",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "폭우 유량이 밀어낸 강어귀 플룸 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-113",
+      "title_operator": "방파제 양쪽의 상반된 조류 — 방류 뒤 낡은 유량 입력",
+      "domain": "PUB",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "방파제 양쪽의 상반된 조류 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-114",
+      "title_operator": "해산 뒤쪽에 생긴 작은 와류 — 방류 뒤 낡은 유량 입력",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "해산 뒤쪽에 생긴 작은 와류 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-115",
+      "title_operator": "산불 재가 바다에 닿은 하구 — 방류 뒤 낡은 유량 입력",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "산불 재가 바다에 닿은 하구 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-116",
+      "title_operator": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 방류 뒤 낡은 유량 입력",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-117",
+      "title_operator": "하수 월류 깃털이 해류를 가른 만 — 방류 뒤 낡은 유량 입력",
+      "domain": "PRV",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "하수 월류 깃털이 해류를 가른 만 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-118",
+      "title_operator": "댐 방류 직후 떠내려간 센서 부표 — 방류 뒤 낡은 유량 입력",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "댐 방류 직후 떠내려간 센서 부표 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-119",
+      "title_operator": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 방류 뒤 낡은 유량 입력",
+      "domain": "PUB",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-120",
+      "title_operator": "염분 경계에 멈춘 부유 표식 — 방류 뒤 낡은 유량 입력",
+      "domain": "OPS",
+      "family_ref": "F61",
+      "pattern": "river_discharge_freshness",
+      "context": "염분 경계에 멈춘 부유 표식 — 방류 뒤 낡은 유량 입력",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-121",
+      "title_operator": "간조 정각에 방향이 바뀌는 좁은 수로 — 수로보다 큰 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "간조 정각에 방향이 바뀌는 좁은 수로 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-122",
+      "title_operator": "폭우 유량이 밀어낸 강어귀 플룸 — 수로보다 큰 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "폭우 유량이 밀어낸 강어귀 플룸 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-123",
+      "title_operator": "방파제 양쪽의 상반된 조류 — 수로보다 큰 해류 격자",
+      "domain": "PUB",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "방파제 양쪽의 상반된 조류 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-124",
+      "title_operator": "해산 뒤쪽에 생긴 작은 와류 — 수로보다 큰 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "해산 뒤쪽에 생긴 작은 와류 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-125",
+      "title_operator": "산불 재가 바다에 닿은 하구 — 수로보다 큰 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "산불 재가 바다에 닿은 하구 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-126",
+      "title_operator": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 수로보다 큰 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-127",
+      "title_operator": "하수 월류 깃털이 해류를 가른 만 — 수로보다 큰 해류 격자",
+      "domain": "PRV",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "하수 월류 깃털이 해류를 가른 만 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-128",
+      "title_operator": "댐 방류 직후 떠내려간 센서 부표 — 수로보다 큰 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "댐 방류 직후 떠내려간 센서 부표 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-129",
+      "title_operator": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 수로보다 큰 해류 격자",
+      "domain": "PUB",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-130",
+      "title_operator": "염분 경계에 멈춘 부유 표식 — 수로보다 큰 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "narrow_channel_grid_resolution",
+      "context": "염분 경계에 멈춘 부유 표식 — 수로보다 큰 해류 격자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-131",
+      "title_operator": "간조 정각에 방향이 바뀌는 좁은 수로 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "간조 정각에 방향이 바뀌는 좁은 수로 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-132",
+      "title_operator": "폭우 유량이 밀어낸 강어귀 플룸 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "폭우 유량이 밀어낸 강어귀 플룸 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-133",
+      "title_operator": "방파제 양쪽의 상반된 조류 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "PUB",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "방파제 양쪽의 상반된 조류 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-134",
+      "title_operator": "해산 뒤쪽에 생긴 작은 와류 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "해산 뒤쪽에 생긴 작은 와류 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-135",
+      "title_operator": "산불 재가 바다에 닿은 하구 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "산불 재가 바다에 닿은 하구 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-136",
+      "title_operator": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-137",
+      "title_operator": "하수 월류 깃털이 해류를 가른 만 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "PRV",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "하수 월류 깃털이 해류를 가른 만 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-138",
+      "title_operator": "댐 방류 직후 떠내려간 센서 부표 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "댐 방류 직후 떠내려간 센서 부표 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-139",
+      "title_operator": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "PUB",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-140",
+      "title_operator": "염분 경계에 멈춘 부유 표식 — 구명뗏목에 일반 잔해 계수 적용",
+      "domain": "OPS",
+      "family_ref": "F62",
+      "pattern": "object_specific_windage",
+      "context": "염분 경계에 멈춘 부유 표식 — 구명뗏목에 일반 잔해 계수 적용",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-141",
+      "title_operator": "간조 정각에 방향이 바뀌는 좁은 수로 — 육지를 통과한 표류 입자",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "간조 정각에 방향이 바뀌는 좁은 수로 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-142",
+      "title_operator": "폭우 유량이 밀어낸 강어귀 플룸 — 육지를 통과한 표류 입자",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "폭우 유량이 밀어낸 강어귀 플룸 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-143",
+      "title_operator": "방파제 양쪽의 상반된 조류 — 육지를 통과한 표류 입자",
+      "domain": "PUB",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "방파제 양쪽의 상반된 조류 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-144",
+      "title_operator": "해산 뒤쪽에 생긴 작은 와류 — 육지를 통과한 표류 입자",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "해산 뒤쪽에 생긴 작은 와류 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-145",
+      "title_operator": "산불 재가 바다에 닿은 하구 — 육지를 통과한 표류 입자",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "산불 재가 바다에 닿은 하구 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-146",
+      "title_operator": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 육지를 통과한 표류 입자",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "유빙 사이에서 풍하중이 바뀐 구명뗏목 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-147",
+      "title_operator": "하수 월류 깃털이 해류를 가른 만 — 육지를 통과한 표류 입자",
+      "domain": "PRV",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "하수 월류 깃털이 해류를 가른 만 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-148",
+      "title_operator": "댐 방류 직후 떠내려간 센서 부표 — 육지를 통과한 표류 입자",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "댐 방류 직후 떠내려간 센서 부표 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-149",
+      "title_operator": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 육지를 통과한 표류 입자",
+      "domain": "PUB",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "경사 해변에서 파도에 갇힌 플라스틱 표류체 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-150",
+      "title_operator": "염분 경계에 멈춘 부유 표식 — 육지를 통과한 표류 입자",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "coastal_beaching_boundary",
+      "context": "염분 경계에 멈춘 부유 표식 — 육지를 통과한 표류 입자",
+      "research_basis": [
+        "R77"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261220-151",
+      "title_operator": "산불 연기가 두 계곡으로 갈라진 예보 — 평균이 지나가는 빈 계곡",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "산불 연기가 두 계곡으로 갈라진 예보 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-152",
+      "title_operator": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 평균이 지나가는 빈 계곡",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-153",
+      "title_operator": "풍력 단지 바람 예보의 두 봉우리 — 평균이 지나가는 빈 계곡",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "풍력 단지 바람 예보의 두 봉우리 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-154",
+      "title_operator": "도시 침수 예보가 고가도로에서 갈리는 밤 — 평균이 지나가는 빈 계곡",
+      "domain": "PUB",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "도시 침수 예보가 고가도로에서 갈리는 밤 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-155",
+      "title_operator": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 평균이 지나가는 빈 계곡",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-156",
+      "title_operator": "해류모델 세 개의 같은 편향 — 평균이 지나가는 빈 계곡",
+      "domain": "PUB",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "해류모델 세 개의 같은 편향 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-157",
+      "title_operator": "폭염 전력수요 예측의 꼬리위험 — 평균이 지나가는 빈 계곡",
+      "domain": "FIN",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "폭염 전력수요 예측의 꼬리위험 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-158",
+      "title_operator": "여객선 출항 기상 범위 — 평균이 지나가는 빈 계곡",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "여객선 출항 기상 범위 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-159",
+      "title_operator": "홍수 대피의 예상 도착 시간 — 평균이 지나가는 빈 계곡",
+      "domain": "PUB",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "홍수 대피의 예상 도착 시간 — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-160",
+      "title_operator": "마이크로버스트 위험 구간의 spread — 평균이 지나가는 빈 계곡",
+      "domain": "OPS",
+      "family_ref": "F63",
+      "pattern": "multimodal_forecast_preservation",
+      "context": "마이크로버스트 위험 구간의 spread — 평균이 지나가는 빈 계곡",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-161",
+      "title_operator": "산불 연기가 두 계곡으로 갈라진 예보 — 불확실성 폭의 검증",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "산불 연기가 두 계곡으로 갈라진 예보 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-162",
+      "title_operator": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 불확실성 폭의 검증",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-163",
+      "title_operator": "풍력 단지 바람 예보의 두 봉우리 — 불확실성 폭의 검증",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "풍력 단지 바람 예보의 두 봉우리 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-164",
+      "title_operator": "도시 침수 예보가 고가도로에서 갈리는 밤 — 불확실성 폭의 검증",
+      "domain": "PUB",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "도시 침수 예보가 고가도로에서 갈리는 밤 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-165",
+      "title_operator": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 불확실성 폭의 검증",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-166",
+      "title_operator": "해류모델 세 개의 같은 편향 — 불확실성 폭의 검증",
+      "domain": "PUB",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "해류모델 세 개의 같은 편향 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-167",
+      "title_operator": "폭염 전력수요 예측의 꼬리위험 — 불확실성 폭의 검증",
+      "domain": "FIN",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "폭염 전력수요 예측의 꼬리위험 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-168",
+      "title_operator": "여객선 출항 기상 범위 — 불확실성 폭의 검증",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "여객선 출항 기상 범위 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-169",
+      "title_operator": "홍수 대피의 예상 도착 시간 — 불확실성 폭의 검증",
+      "domain": "PUB",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "홍수 대피의 예상 도착 시간 — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-170",
+      "title_operator": "마이크로버스트 위험 구간의 spread — 불확실성 폭의 검증",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "spread_skill_verification",
+      "context": "마이크로버스트 위험 구간의 spread — 불확실성 폭의 검증",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-171",
+      "title_operator": "산불 연기가 두 계곡으로 갈라진 예보 — 세 모델이 공유한 한 가지 편향",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "산불 연기가 두 계곡으로 갈라진 예보 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-172",
+      "title_operator": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 세 모델이 공유한 한 가지 편향",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-173",
+      "title_operator": "풍력 단지 바람 예보의 두 봉우리 — 세 모델이 공유한 한 가지 편향",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "풍력 단지 바람 예보의 두 봉우리 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-174",
+      "title_operator": "도시 침수 예보가 고가도로에서 갈리는 밤 — 세 모델이 공유한 한 가지 편향",
+      "domain": "PUB",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "도시 침수 예보가 고가도로에서 갈리는 밤 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-175",
+      "title_operator": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 세 모델이 공유한 한 가지 편향",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-176",
+      "title_operator": "해류모델 세 개의 같은 편향 — 세 모델이 공유한 한 가지 편향",
+      "domain": "PUB",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "해류모델 세 개의 같은 편향 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-177",
+      "title_operator": "폭염 전력수요 예측의 꼬리위험 — 세 모델이 공유한 한 가지 편향",
+      "domain": "FIN",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "폭염 전력수요 예측의 꼬리위험 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-178",
+      "title_operator": "여객선 출항 기상 범위 — 세 모델이 공유한 한 가지 편향",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "여객선 출항 기상 범위 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-179",
+      "title_operator": "홍수 대피의 예상 도착 시간 — 세 모델이 공유한 한 가지 편향",
+      "domain": "PUB",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "홍수 대피의 예상 도착 시간 — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-180",
+      "title_operator": "마이크로버스트 위험 구간의 spread — 세 모델이 공유한 한 가지 편향",
+      "domain": "OPS",
+      "family_ref": "F64",
+      "pattern": "ensemble_source_dependence",
+      "context": "마이크로버스트 위험 구간의 spread — 세 모델이 공유한 한 가지 편향",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-181",
+      "title_operator": "산불 연기가 두 계곡으로 갈라진 예보 — 예보를 관측으로 표기",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "산불 연기가 두 계곡으로 갈라진 예보 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-182",
+      "title_operator": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 예보를 관측으로 표기",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-183",
+      "title_operator": "풍력 단지 바람 예보의 두 봉우리 — 예보를 관측으로 표기",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "풍력 단지 바람 예보의 두 봉우리 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-184",
+      "title_operator": "도시 침수 예보가 고가도로에서 갈리는 밤 — 예보를 관측으로 표기",
+      "domain": "PUB",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "도시 침수 예보가 고가도로에서 갈리는 밤 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-185",
+      "title_operator": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 예보를 관측으로 표기",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-186",
+      "title_operator": "해류모델 세 개의 같은 편향 — 예보를 관측으로 표기",
+      "domain": "PUB",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "해류모델 세 개의 같은 편향 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-187",
+      "title_operator": "폭염 전력수요 예측의 꼬리위험 — 예보를 관측으로 표기",
+      "domain": "FIN",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "폭염 전력수요 예측의 꼬리위험 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-188",
+      "title_operator": "여객선 출항 기상 범위 — 예보를 관측으로 표기",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "여객선 출항 기상 범위 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-189",
+      "title_operator": "홍수 대피의 예상 도착 시간 — 예보를 관측으로 표기",
+      "domain": "PUB",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "홍수 대피의 예상 도착 시간 — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-190",
+      "title_operator": "마이크로버스트 위험 구간의 spread — 예보를 관측으로 표기",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "ocean_analysis_observation_status",
+      "context": "마이크로버스트 위험 구간의 spread — 예보를 관측으로 표기",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-191",
+      "title_operator": "산불 연기가 두 계곡으로 갈라진 예보 — 가장 멀리 간 구성원 제거",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "산불 연기가 두 계곡으로 갈라진 예보 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-192",
+      "title_operator": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 가장 멀리 간 구성원 제거",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "태풍 경로가 섬의 양쪽으로 갈린 군집 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-193",
+      "title_operator": "풍력 단지 바람 예보의 두 봉우리 — 가장 멀리 간 구성원 제거",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "풍력 단지 바람 예보의 두 봉우리 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-194",
+      "title_operator": "도시 침수 예보가 고가도로에서 갈리는 밤 — 가장 멀리 간 구성원 제거",
+      "domain": "PUB",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "도시 침수 예보가 고가도로에서 갈리는 밤 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-195",
+      "title_operator": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 가장 멀리 간 구성원 제거",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "강설대가 산맥 양쪽으로 나뉜 앙상블 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-196",
+      "title_operator": "해류모델 세 개의 같은 편향 — 가장 멀리 간 구성원 제거",
+      "domain": "PUB",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "해류모델 세 개의 같은 편향 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-197",
+      "title_operator": "폭염 전력수요 예측의 꼬리위험 — 가장 멀리 간 구성원 제거",
+      "domain": "FIN",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "폭염 전력수요 예측의 꼬리위험 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-198",
+      "title_operator": "여객선 출항 기상 범위 — 가장 멀리 간 구성원 제거",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "여객선 출항 기상 범위 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-199",
+      "title_operator": "홍수 대피의 예상 도착 시간 — 가장 멀리 간 구성원 제거",
+      "domain": "PUB",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "홍수 대피의 예상 도착 시간 — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-200",
+      "title_operator": "마이크로버스트 위험 구간의 spread — 가장 멀리 간 구성원 제거",
+      "domain": "OPS",
+      "family_ref": "F65",
+      "pattern": "extreme_member_retention",
+      "context": "마이크로버스트 위험 구간의 spread — 가장 멀리 간 구성원 제거",
+      "research_basis": [
+        "R78"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261220-201",
+      "title_operator": "조위표는 현지시각, 레이더는 UTC — 자정이 두 번 지난 사건 기록",
+      "domain": "PUB",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "조위표는 현지시각, 레이더는 UTC — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-202",
+      "title_operator": "조위 격자와 육상 표고의 제로점 — 자정이 두 번 지난 사건 기록",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "조위 격자와 육상 표고의 제로점 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-203",
+      "title_operator": "항공사진 바닥 모자이크 좌표 변환 — 자정이 두 번 지난 사건 기록",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "항공사진 바닥 모자이크 좌표 변환 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-204",
+      "title_operator": "오래된 항로 차트의 수심 datum — 자정이 두 번 지난 사건 기록",
+      "domain": "PUB",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "오래된 항로 차트의 수심 datum — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-205",
+      "title_operator": "해저 케이블 지도에 20년 전 해안선 — 자정이 두 번 지난 사건 기록",
+      "domain": "PRC",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "해저 케이블 지도에 20년 전 해안선 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-206",
+      "title_operator": "사고 일지가 날짜변경선을 넘은 자정 — 자정이 두 번 지난 사건 기록",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "사고 일지가 날짜변경선을 넘은 자정 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-207",
+      "title_operator": "기상레이더 range-bin 경계 — 자정이 두 번 지난 사건 기록",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "기상레이더 range-bin 경계 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-208",
+      "title_operator": "센서 픽셀 중심·모서리 혼용 — 자정이 두 번 지난 사건 기록",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "센서 픽셀 중심·모서리 혼용 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-209",
+      "title_operator": "습지 수문이 계절마다 바뀌는 지형 — 자정이 두 번 지난 사건 기록",
+      "domain": "PUB",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "습지 수문이 계절마다 바뀌는 지형 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-210",
+      "title_operator": "위성 고도 보정의 지역 geoid 차이 — 자정이 두 번 지난 사건 기록",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "mixed_timezone_normalization",
+      "context": "위성 고도 보정의 지역 geoid 차이 — 자정이 두 번 지난 사건 기록",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-211",
+      "title_operator": "조위표는 현지시각, 레이더는 UTC — 옆 항구 기준면을 복사",
+      "domain": "PUB",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "조위표는 현지시각, 레이더는 UTC — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-212",
+      "title_operator": "조위 격자와 육상 표고의 제로점 — 옆 항구 기준면을 복사",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "조위 격자와 육상 표고의 제로점 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-213",
+      "title_operator": "항공사진 바닥 모자이크 좌표 변환 — 옆 항구 기준면을 복사",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "항공사진 바닥 모자이크 좌표 변환 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-214",
+      "title_operator": "오래된 항로 차트의 수심 datum — 옆 항구 기준면을 복사",
+      "domain": "PUB",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "오래된 항로 차트의 수심 datum — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-215",
+      "title_operator": "해저 케이블 지도에 20년 전 해안선 — 옆 항구 기준면을 복사",
+      "domain": "PRC",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "해저 케이블 지도에 20년 전 해안선 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-216",
+      "title_operator": "사고 일지가 날짜변경선을 넘은 자정 — 옆 항구 기준면을 복사",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "사고 일지가 날짜변경선을 넘은 자정 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-217",
+      "title_operator": "기상레이더 range-bin 경계 — 옆 항구 기준면을 복사",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "기상레이더 range-bin 경계 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-218",
+      "title_operator": "센서 픽셀 중심·모서리 혼용 — 옆 항구 기준면을 복사",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "센서 픽셀 중심·모서리 혼용 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-219",
+      "title_operator": "습지 수문이 계절마다 바뀌는 지형 — 옆 항구 기준면을 복사",
+      "domain": "PUB",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "습지 수문이 계절마다 바뀌는 지형 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-220",
+      "title_operator": "위성 고도 보정의 지역 geoid 차이 — 옆 항구 기준면을 복사",
+      "domain": "OPS",
+      "family_ref": "F66",
+      "pattern": "station_specific_tidal_datum",
+      "context": "위성 고도 보정의 지역 geoid 차이 — 옆 항구 기준면을 복사",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-221",
+      "title_operator": "조위표는 현지시각, 레이더는 UTC — 지도 오차보다 좁은 안전 간격",
+      "domain": "PUB",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "조위표는 현지시각, 레이더는 UTC — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-222",
+      "title_operator": "조위 격자와 육상 표고의 제로점 — 지도 오차보다 좁은 안전 간격",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "조위 격자와 육상 표고의 제로점 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-223",
+      "title_operator": "항공사진 바닥 모자이크 좌표 변환 — 지도 오차보다 좁은 안전 간격",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "항공사진 바닥 모자이크 좌표 변환 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-224",
+      "title_operator": "오래된 항로 차트의 수심 datum — 지도 오차보다 좁은 안전 간격",
+      "domain": "PUB",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "오래된 항로 차트의 수심 datum — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-225",
+      "title_operator": "해저 케이블 지도에 20년 전 해안선 — 지도 오차보다 좁은 안전 간격",
+      "domain": "PRC",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "해저 케이블 지도에 20년 전 해안선 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-226",
+      "title_operator": "사고 일지가 날짜변경선을 넘은 자정 — 지도 오차보다 좁은 안전 간격",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "사고 일지가 날짜변경선을 넘은 자정 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-227",
+      "title_operator": "기상레이더 range-bin 경계 — 지도 오차보다 좁은 안전 간격",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "기상레이더 range-bin 경계 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-228",
+      "title_operator": "센서 픽셀 중심·모서리 혼용 — 지도 오차보다 좁은 안전 간격",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "센서 픽셀 중심·모서리 혼용 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-229",
+      "title_operator": "습지 수문이 계절마다 바뀌는 지형 — 지도 오차보다 좁은 안전 간격",
+      "domain": "PUB",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "습지 수문이 계절마다 바뀌는 지형 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-230",
+      "title_operator": "위성 고도 보정의 지역 geoid 차이 — 지도 오차보다 좁은 안전 간격",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "image_map_registration_error",
+      "context": "위성 고도 보정의 지역 geoid 차이 — 지도 오차보다 좁은 안전 간격",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-231",
+      "title_operator": "조위표는 현지시각, 레이더는 UTC — 사라진 모래톱으로 향하는 경로",
+      "domain": "PUB",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "조위표는 현지시각, 레이더는 UTC — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-232",
+      "title_operator": "조위 격자와 육상 표고의 제로점 — 사라진 모래톱으로 향하는 경로",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "조위 격자와 육상 표고의 제로점 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-233",
+      "title_operator": "항공사진 바닥 모자이크 좌표 변환 — 사라진 모래톱으로 향하는 경로",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "항공사진 바닥 모자이크 좌표 변환 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-234",
+      "title_operator": "오래된 항로 차트의 수심 datum — 사라진 모래톱으로 향하는 경로",
+      "domain": "PUB",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "오래된 항로 차트의 수심 datum — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-235",
+      "title_operator": "해저 케이블 지도에 20년 전 해안선 — 사라진 모래톱으로 향하는 경로",
+      "domain": "PRC",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "해저 케이블 지도에 20년 전 해안선 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-236",
+      "title_operator": "사고 일지가 날짜변경선을 넘은 자정 — 사라진 모래톱으로 향하는 경로",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "사고 일지가 날짜변경선을 넘은 자정 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-237",
+      "title_operator": "기상레이더 range-bin 경계 — 사라진 모래톱으로 향하는 경로",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "기상레이더 range-bin 경계 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-238",
+      "title_operator": "센서 픽셀 중심·모서리 혼용 — 사라진 모래톱으로 향하는 경로",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "센서 픽셀 중심·모서리 혼용 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-239",
+      "title_operator": "습지 수문이 계절마다 바뀌는 지형 — 사라진 모래톱으로 향하는 경로",
+      "domain": "PUB",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "습지 수문이 계절마다 바뀌는 지형 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-240",
+      "title_operator": "위성 고도 보정의 지역 geoid 차이 — 사라진 모래톱으로 향하는 경로",
+      "domain": "OPS",
+      "family_ref": "F67",
+      "pattern": "shoreline_chart_epoch",
+      "context": "위성 고도 보정의 지역 geoid 차이 — 사라진 모래톱으로 향하는 경로",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-241",
+      "title_operator": "조위표는 현지시각, 레이더는 UTC — 육지 위로 이어진 해류 격자",
+      "domain": "PUB",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "조위표는 현지시각, 레이더는 UTC — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-242",
+      "title_operator": "조위 격자와 육상 표고의 제로점 — 육지 위로 이어진 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "조위 격자와 육상 표고의 제로점 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-243",
+      "title_operator": "항공사진 바닥 모자이크 좌표 변환 — 육지 위로 이어진 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "항공사진 바닥 모자이크 좌표 변환 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-244",
+      "title_operator": "오래된 항로 차트의 수심 datum — 육지 위로 이어진 해류 격자",
+      "domain": "PUB",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "오래된 항로 차트의 수심 datum — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-245",
+      "title_operator": "해저 케이블 지도에 20년 전 해안선 — 육지 위로 이어진 해류 격자",
+      "domain": "PRC",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "해저 케이블 지도에 20년 전 해안선 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-246",
+      "title_operator": "사고 일지가 날짜변경선을 넘은 자정 — 육지 위로 이어진 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "사고 일지가 날짜변경선을 넘은 자정 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-247",
+      "title_operator": "기상레이더 range-bin 경계 — 육지 위로 이어진 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "기상레이더 range-bin 경계 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-248",
+      "title_operator": "센서 픽셀 중심·모서리 혼용 — 육지 위로 이어진 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "센서 픽셀 중심·모서리 혼용 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-249",
+      "title_operator": "습지 수문이 계절마다 바뀌는 지형 — 육지 위로 이어진 해류 격자",
+      "domain": "PUB",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "습지 수문이 계절마다 바뀌는 지형 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-250",
+      "title_operator": "위성 고도 보정의 지역 geoid 차이 — 육지 위로 이어진 해류 격자",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "wet_dry_grid_edge_handling",
+      "context": "위성 고도 보정의 지역 geoid 차이 — 육지 위로 이어진 해류 격자",
+      "research_basis": [
+        "R79"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261220-251",
+      "title_operator": "달빛 물길에서 지워지는 형광조끼 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "달빛 물길에서 지워지는 형광조끼 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-252",
+      "title_operator": "흰 포말이 숨긴 흰 구명보드 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "흰 포말이 숨긴 흰 구명보드 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-253",
+      "title_operator": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-254",
+      "title_operator": "레이더 탐지폭을 최대거리로 오인 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "레이더 탐지폭을 최대거리로 오인 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-255",
+      "title_operator": "주황 표식이 석양과 겹친 시각 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "주황 표식이 석양과 겹친 시각 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-256",
+      "title_operator": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "PUB",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-257",
+      "title_operator": "카메라트랩 유인물에 편향된 한 종 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "PUB",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "카메라트랩 유인물에 편향된 한 종 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-258",
+      "title_operator": "현미경 검사에서 희귀 결함 거짓 양성 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "OPS",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "현미경 검사에서 희귀 결함 거짓 양성 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-259",
+      "title_operator": "숲 위성영상에서 그늘이 만든 미탐 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "PUB",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "숲 위성영상에서 그늘이 만든 미탐 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-260",
+      "title_operator": "고래 탐지에서 호흡수면과 파랑 혼동 — 보지 못한 것과 안 보인 것 구분",
+      "domain": "PUB",
+      "family_ref": "F68",
+      "pattern": "negative_search_coverage_proof",
+      "context": "고래 탐지에서 호흡수면과 파랑 혼동 — 보지 못한 것과 안 보인 것 구분",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-261",
+      "title_operator": "달빛 물길에서 지워지는 형광조끼 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "달빛 물길에서 지워지는 형광조끼 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-262",
+      "title_operator": "흰 포말이 숨긴 흰 구명보드 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "흰 포말이 숨긴 흰 구명보드 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-263",
+      "title_operator": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-264",
+      "title_operator": "레이더 탐지폭을 최대거리로 오인 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "레이더 탐지폭을 최대거리로 오인 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-265",
+      "title_operator": "주황 표식이 석양과 겹친 시각 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "주황 표식이 석양과 겹친 시각 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-266",
+      "title_operator": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-267",
+      "title_operator": "카메라트랩 유인물에 편향된 한 종 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "카메라트랩 유인물에 편향된 한 종 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-268",
+      "title_operator": "현미경 검사에서 희귀 결함 거짓 양성 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "현미경 검사에서 희귀 결함 거짓 양성 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-269",
+      "title_operator": "숲 위성영상에서 그늘이 만든 미탐 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "숲 위성영상에서 그늘이 만든 미탐 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-270",
+      "title_operator": "고래 탐지에서 호흡수면과 파랑 혼동 — 구명뗏목 탐지율로 사람 탐색",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "target_class_detection_model",
+      "context": "고래 탐지에서 호흡수면과 파랑 혼동 — 구명뗏목 탐지율로 사람 탐색",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-271",
+      "title_operator": "달빛 물길에서 지워지는 형광조끼 — 반사광이 가린 빈 바다",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "달빛 물길에서 지워지는 형광조끼 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-272",
+      "title_operator": "흰 포말이 숨긴 흰 구명보드 — 반사광이 가린 빈 바다",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "흰 포말이 숨긴 흰 구명보드 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-273",
+      "title_operator": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 반사광이 가린 빈 바다",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-274",
+      "title_operator": "레이더 탐지폭을 최대거리로 오인 — 반사광이 가린 빈 바다",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "레이더 탐지폭을 최대거리로 오인 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-275",
+      "title_operator": "주황 표식이 석양과 겹친 시각 — 반사광이 가린 빈 바다",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "주황 표식이 석양과 겹친 시각 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-276",
+      "title_operator": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 반사광이 가린 빈 바다",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-277",
+      "title_operator": "카메라트랩 유인물에 편향된 한 종 — 반사광이 가린 빈 바다",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "카메라트랩 유인물에 편향된 한 종 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-278",
+      "title_operator": "현미경 검사에서 희귀 결함 거짓 양성 — 반사광이 가린 빈 바다",
+      "domain": "OPS",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "현미경 검사에서 희귀 결함 거짓 양성 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-279",
+      "title_operator": "숲 위성영상에서 그늘이 만든 미탐 — 반사광이 가린 빈 바다",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "숲 위성영상에서 그늘이 만든 미탐 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-280",
+      "title_operator": "고래 탐지에서 호흡수면과 파랑 혼동 — 반사광이 가린 빈 바다",
+      "domain": "PUB",
+      "family_ref": "F69",
+      "pattern": "sun_glint_observation_geometry",
+      "context": "고래 탐지에서 호흡수면과 파랑 혼동 — 반사광이 가린 빈 바다",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-281",
+      "title_operator": "달빛 물길에서 지워지는 형광조끼 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "달빛 물길에서 지워지는 형광조끼 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-282",
+      "title_operator": "흰 포말이 숨긴 흰 구명보드 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "흰 포말이 숨긴 흰 구명보드 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-283",
+      "title_operator": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-284",
+      "title_operator": "레이더 탐지폭을 최대거리로 오인 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "레이더 탐지폭을 최대거리로 오인 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-285",
+      "title_operator": "주황 표식이 석양과 겹친 시각 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "주황 표식이 석양과 겹친 시각 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-286",
+      "title_operator": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-287",
+      "title_operator": "카메라트랩 유인물에 편향된 한 종 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "카메라트랩 유인물에 편향된 한 종 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-288",
+      "title_operator": "현미경 검사에서 희귀 결함 거짓 양성 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "현미경 검사에서 희귀 결함 거짓 양성 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-289",
+      "title_operator": "숲 위성영상에서 그늘이 만든 미탐 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "숲 위성영상에서 그늘이 만든 미탐 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-290",
+      "title_operator": "고래 탐지에서 호흡수면과 파랑 혼동 — 조종실 불빛으로 지워진 약한 반사",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "night_observer_adaptation",
+      "context": "고래 탐지에서 호흡수면과 파랑 혼동 — 조종실 불빛으로 지워진 약한 반사",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-291",
+      "title_operator": "달빛 물길에서 지워지는 형광조끼 — 엔진 소리에 가려진 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "달빛 물길에서 지워지는 형광조끼 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-292",
+      "title_operator": "흰 포말이 숨긴 흰 구명보드 — 엔진 소리에 가려진 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "흰 포말이 숨긴 흰 구명보드 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-293",
+      "title_operator": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 엔진 소리에 가려진 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "근거리 음향수색에 꺼지지 않은 보조 엔진 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-294",
+      "title_operator": "레이더 탐지폭을 최대거리로 오인 — 엔진 소리에 가려진 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "레이더 탐지폭을 최대거리로 오인 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-295",
+      "title_operator": "주황 표식이 석양과 겹친 시각 — 엔진 소리에 가려진 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "주황 표식이 석양과 겹친 시각 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-296",
+      "title_operator": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 엔진 소리에 가려진 구조 신호",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "오래된 수색 궤적에 새 센서 패턴 덮어쓰기 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-297",
+      "title_operator": "카메라트랩 유인물에 편향된 한 종 — 엔진 소리에 가려진 구조 신호",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "카메라트랩 유인물에 편향된 한 종 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-298",
+      "title_operator": "현미경 검사에서 희귀 결함 거짓 양성 — 엔진 소리에 가려진 구조 신호",
+      "domain": "OPS",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "현미경 검사에서 희귀 결함 거짓 양성 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-299",
+      "title_operator": "숲 위성영상에서 그늘이 만든 미탐 — 엔진 소리에 가려진 구조 신호",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "숲 위성영상에서 그늘이 만든 미탐 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-300",
+      "title_operator": "고래 탐지에서 호흡수면과 파랑 혼동 — 엔진 소리에 가려진 구조 신호",
+      "domain": "PUB",
+      "family_ref": "F70",
+      "pattern": "auditory_search_noise_control",
+      "context": "고래 탐지에서 호흡수면과 파랑 혼동 — 엔진 소리에 가려진 구조 신호",
+      "research_basis": [
+        "R80"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261220-301",
+      "title_operator": "폐기한 EPIRB가 쓰레기통에서 울림 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "폐기한 EPIRB가 쓰레기통에서 울림 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-302",
+      "title_operator": "주인이 바뀐 비콘의 옛 등록 정보 — 팔린 보트에 남은 옛 연락처",
+      "domain": "HRI",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "주인이 바뀐 비콘의 옛 등록 정보 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-303",
+      "title_operator": "위치 없는 첫 406MHz 경보 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "위치 없는 첫 406MHz 경보 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-304",
+      "title_operator": "DSC 조난과 위성 신호의 시간차 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "DSC 조난과 위성 신호의 시간차 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-305",
+      "title_operator": "EPIRB-AIS 시험 모드와 실제 경보 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "EPIRB-AIS 시험 모드와 실제 경보 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-306",
+      "title_operator": "안테나를 물 아래로 쥔 생존자 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "안테나를 물 아래로 쥔 생존자 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-307",
+      "title_operator": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-308",
+      "title_operator": "산악용 PLB가 바다에서 잡힌 상황 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "산악용 PLB가 바다에서 잡힌 상황 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-309",
+      "title_operator": "공장 lone-worker 버튼의 오작동 — 팔린 보트에 남은 옛 연락처",
+      "domain": "HRI",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "공장 lone-worker 버튼의 오작동 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-310",
+      "title_operator": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 팔린 보트에 남은 옛 연락처",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "beacon_registry_owner_match",
+      "context": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 팔린 보트에 남은 옛 연락처",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-311",
+      "title_operator": "폐기한 EPIRB가 쓰레기통에서 울림 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "폐기한 EPIRB가 쓰레기통에서 울림 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-312",
+      "title_operator": "주인이 바뀐 비콘의 옛 등록 정보 — 위치 없는 첫 경보의 좌표화",
+      "domain": "HRI",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "주인이 바뀐 비콘의 옛 등록 정보 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-313",
+      "title_operator": "위치 없는 첫 406MHz 경보 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "위치 없는 첫 406MHz 경보 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-314",
+      "title_operator": "DSC 조난과 위성 신호의 시간차 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "DSC 조난과 위성 신호의 시간차 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-315",
+      "title_operator": "EPIRB-AIS 시험 모드와 실제 경보 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "EPIRB-AIS 시험 모드와 실제 경보 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-316",
+      "title_operator": "안테나를 물 아래로 쥔 생존자 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "안테나를 물 아래로 쥔 생존자 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-317",
+      "title_operator": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-318",
+      "title_operator": "산악용 PLB가 바다에서 잡힌 상황 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "산악용 PLB가 바다에서 잡힌 상황 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-319",
+      "title_operator": "공장 lone-worker 버튼의 오작동 — 위치 없는 첫 경보의 좌표화",
+      "domain": "HRI",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "공장 lone-worker 버튼의 오작동 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-320",
+      "title_operator": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 위치 없는 첫 경보의 좌표화",
+      "domain": "OPS",
+      "family_ref": "F71",
+      "pattern": "first_alert_location_quality",
+      "context": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 위치 없는 첫 경보의 좌표화",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-321",
+      "title_operator": "폐기한 EPIRB가 쓰레기통에서 울림 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "폐기한 EPIRB가 쓰레기통에서 울림 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-322",
+      "title_operator": "주인이 바뀐 비콘의 옛 등록 정보 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "HRI",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "주인이 바뀐 비콘의 옛 등록 정보 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-323",
+      "title_operator": "위치 없는 첫 406MHz 경보 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "위치 없는 첫 406MHz 경보 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-324",
+      "title_operator": "DSC 조난과 위성 신호의 시간차 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "DSC 조난과 위성 신호의 시간차 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-325",
+      "title_operator": "EPIRB-AIS 시험 모드와 실제 경보 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "EPIRB-AIS 시험 모드와 실제 경보 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-326",
+      "title_operator": "안테나를 물 아래로 쥔 생존자 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "안테나를 물 아래로 쥔 생존자 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-327",
+      "title_operator": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-328",
+      "title_operator": "산악용 PLB가 바다에서 잡힌 상황 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "산악용 PLB가 바다에서 잡힌 상황 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-329",
+      "title_operator": "공장 lone-worker 버튼의 오작동 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "HRI",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "공장 lone-worker 버튼의 오작동 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-330",
+      "title_operator": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 확인 전화 전에 닫힌 조난 사건",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "false_alert_confirmation",
+      "context": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 확인 전화 전에 닫힌 조난 사건",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-331",
+      "title_operator": "폐기한 EPIRB가 쓰레기통에서 울림 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "폐기한 EPIRB가 쓰레기통에서 울림 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-332",
+      "title_operator": "주인이 바뀐 비콘의 옛 등록 정보 — 숫자 한 자리 다른 비콘",
+      "domain": "HRI",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "주인이 바뀐 비콘의 옛 등록 정보 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-333",
+      "title_operator": "위치 없는 첫 406MHz 경보 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "위치 없는 첫 406MHz 경보 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-334",
+      "title_operator": "DSC 조난과 위성 신호의 시간차 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "DSC 조난과 위성 신호의 시간차 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-335",
+      "title_operator": "EPIRB-AIS 시험 모드와 실제 경보 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "EPIRB-AIS 시험 모드와 실제 경보 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-336",
+      "title_operator": "안테나를 물 아래로 쥔 생존자 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "안테나를 물 아래로 쥔 생존자 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-337",
+      "title_operator": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-338",
+      "title_operator": "산악용 PLB가 바다에서 잡힌 상황 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "산악용 PLB가 바다에서 잡힌 상황 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-339",
+      "title_operator": "공장 lone-worker 버튼의 오작동 — 숫자 한 자리 다른 비콘",
+      "domain": "HRI",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "공장 lone-worker 버튼의 오작동 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-340",
+      "title_operator": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 숫자 한 자리 다른 비콘",
+      "domain": "OPS",
+      "family_ref": "F72",
+      "pattern": "beacon_unique_identifier_match",
+      "context": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 숫자 한 자리 다른 비콘",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-341",
+      "title_operator": "폐기한 EPIRB가 쓰레기통에서 울림 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "폐기한 EPIRB가 쓰레기통에서 울림 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-342",
+      "title_operator": "주인이 바뀐 비콘의 옛 등록 정보 — 시험 파형과 실제 조난 파형",
+      "domain": "HRI",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "주인이 바뀐 비콘의 옛 등록 정보 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-343",
+      "title_operator": "위치 없는 첫 406MHz 경보 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "위치 없는 첫 406MHz 경보 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-344",
+      "title_operator": "DSC 조난과 위성 신호의 시간차 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "DSC 조난과 위성 신호의 시간차 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-345",
+      "title_operator": "EPIRB-AIS 시험 모드와 실제 경보 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "EPIRB-AIS 시험 모드와 실제 경보 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-346",
+      "title_operator": "안테나를 물 아래로 쥔 생존자 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "안테나를 물 아래로 쥔 생존자 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-347",
+      "title_operator": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "위성전화 SOS 배터리 꺼진 뒤 남은 좌표 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-348",
+      "title_operator": "산악용 PLB가 바다에서 잡힌 상황 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "산악용 PLB가 바다에서 잡힌 상황 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-349",
+      "title_operator": "공장 lone-worker 버튼의 오작동 — 시험 파형과 실제 조난 파형",
+      "domain": "HRI",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "공장 lone-worker 버튼의 오작동 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-350",
+      "title_operator": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 시험 파형과 실제 조난 파형",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "beacon_test_mode_status",
+      "context": "잠수사 수면부표가 한 번 켜졌다 사라짐 — 시험 파형과 실제 조난 파형",
+      "research_basis": [
+        "R81"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261220-351",
+      "title_operator": "헬기 연료여유를 체공시간에 이중 계산 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "헬기 연료여유를 체공시간에 이중 계산 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-352",
+      "title_operator": "조수 간만으로 접안 수심을 놓친 구조정 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "조수 간만으로 접안 수심을 놓친 구조정 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-353",
+      "title_operator": "고온·고도·중량을 따로 계산한 구조헬기 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "고온·고도·중량을 따로 계산한 구조헬기 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-354",
+      "title_operator": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-355",
+      "title_operator": "파도 속 구난 크레인의 정격하중 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "파도 속 구난 크레인의 정격하중 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-356",
+      "title_operator": "대피소 이송버스의 배터리 충전 여정 — 비행 중 악화된 해상 환경",
+      "domain": "PUB",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "대피소 이송버스의 배터리 충전 여정 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-357",
+      "title_operator": "복귀·충전 시간을 빼먹은 드론 임무 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "복귀·충전 시간을 빼먹은 드론 임무 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-358",
+      "title_operator": "대체 착륙장이 닫힌 산불 출동 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "대체 착륙장이 닫힌 산불 출동 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-359",
+      "title_operator": "중계기 배터리와 구명장비의 전력 경쟁 — 비행 중 악화된 해상 환경",
+      "domain": "OPS",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "중계기 배터리와 구명장비의 전력 경쟁 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-360",
+      "title_operator": "병상 확인 전 출발한 의료이송 — 비행 중 악화된 해상 환경",
+      "domain": "HRI",
+      "family_ref": "F73",
+      "pattern": "mission_environment_envelope",
+      "context": "병상 확인 전 출발한 의료이송 — 비행 중 악화된 해상 환경",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-361",
+      "title_operator": "헬기 연료여유를 체공시간에 이중 계산 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "헬기 연료여유를 체공시간에 이중 계산 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-362",
+      "title_operator": "조수 간만으로 접안 수심을 놓친 구조정 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "조수 간만으로 접안 수심을 놓친 구조정 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-363",
+      "title_operator": "고온·고도·중량을 따로 계산한 구조헬기 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "고온·고도·중량을 따로 계산한 구조헬기 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-364",
+      "title_operator": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-365",
+      "title_operator": "파도 속 구난 크레인의 정격하중 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "파도 속 구난 크레인의 정격하중 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-366",
+      "title_operator": "대피소 이송버스의 배터리 충전 여정 — 현장 체공에 빠진 귀환 연료",
+      "domain": "PUB",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "대피소 이송버스의 배터리 충전 여정 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-367",
+      "title_operator": "복귀·충전 시간을 빼먹은 드론 임무 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "복귀·충전 시간을 빼먹은 드론 임무 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-368",
+      "title_operator": "대체 착륙장이 닫힌 산불 출동 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "대체 착륙장이 닫힌 산불 출동 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-369",
+      "title_operator": "중계기 배터리와 구명장비의 전력 경쟁 — 현장 체공에 빠진 귀환 연료",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "중계기 배터리와 구명장비의 전력 경쟁 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-370",
+      "title_operator": "병상 확인 전 출발한 의료이송 — 현장 체공에 빠진 귀환 연료",
+      "domain": "HRI",
+      "family_ref": "F74",
+      "pattern": "return_fuel_reserve_calculation",
+      "context": "병상 확인 전 출발한 의료이송 — 현장 체공에 빠진 귀환 연료",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-371",
+      "title_operator": "헬기 연료여유를 체공시간에 이중 계산 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "헬기 연료여유를 체공시간에 이중 계산 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-372",
+      "title_operator": "조수 간만으로 접안 수심을 놓친 구조정 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "조수 간만으로 접안 수심을 놓친 구조정 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-373",
+      "title_operator": "고온·고도·중량을 따로 계산한 구조헬기 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "고온·고도·중량을 따로 계산한 구조헬기 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-374",
+      "title_operator": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-375",
+      "title_operator": "파도 속 구난 크레인의 정격하중 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "파도 속 구난 크레인의 정격하중 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-376",
+      "title_operator": "대피소 이송버스의 배터리 충전 여정 — 물때를 놓친 얕은 구조정",
+      "domain": "PUB",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "대피소 이송버스의 배터리 충전 여정 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-377",
+      "title_operator": "복귀·충전 시간을 빼먹은 드론 임무 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "복귀·충전 시간을 빼먹은 드론 임무 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-378",
+      "title_operator": "대체 착륙장이 닫힌 산불 출동 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "대체 착륙장이 닫힌 산불 출동 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-379",
+      "title_operator": "중계기 배터리와 구명장비의 전력 경쟁 — 물때를 놓친 얕은 구조정",
+      "domain": "OPS",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "중계기 배터리와 구명장비의 전력 경쟁 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-380",
+      "title_operator": "병상 확인 전 출발한 의료이송 — 물때를 놓친 얕은 구조정",
+      "domain": "HRI",
+      "family_ref": "F74",
+      "pattern": "tide_access_window",
+      "context": "병상 확인 전 출발한 의료이송 — 물때를 놓친 얕은 구조정",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-381",
+      "title_operator": "헬기 연료여유를 체공시간에 이중 계산 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "헬기 연료여유를 체공시간에 이중 계산 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-382",
+      "title_operator": "조수 간만으로 접안 수심을 놓친 구조정 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "조수 간만으로 접안 수심을 놓친 구조정 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-383",
+      "title_operator": "고온·고도·중량을 따로 계산한 구조헬기 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "고온·고도·중량을 따로 계산한 구조헬기 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-384",
+      "title_operator": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-385",
+      "title_operator": "파도 속 구난 크레인의 정격하중 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "파도 속 구난 크레인의 정격하중 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-386",
+      "title_operator": "대피소 이송버스의 배터리 충전 여정 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "PUB",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "대피소 이송버스의 배터리 충전 여정 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-387",
+      "title_operator": "복귀·충전 시간을 빼먹은 드론 임무 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "복귀·충전 시간을 빼먹은 드론 임무 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-388",
+      "title_operator": "대체 착륙장이 닫힌 산불 출동 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "대체 착륙장이 닫힌 산불 출동 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-389",
+      "title_operator": "중계기 배터리와 구명장비의 전력 경쟁 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "중계기 배터리와 구명장비의 전력 경쟁 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-390",
+      "title_operator": "병상 확인 전 출발한 의료이송 — 뜨거운 날 높은 곳의 무거운 인양",
+      "domain": "HRI",
+      "family_ref": "F75",
+      "pattern": "aircraft_payload_performance",
+      "context": "병상 확인 전 출발한 의료이송 — 뜨거운 날 높은 곳의 무거운 인양",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-391",
+      "title_operator": "헬기 연료여유를 체공시간에 이중 계산 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "헬기 연료여유를 체공시간에 이중 계산 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-392",
+      "title_operator": "조수 간만으로 접안 수심을 놓친 구조정 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "조수 간만으로 접안 수심을 놓친 구조정 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-393",
+      "title_operator": "고온·고도·중량을 따로 계산한 구조헬기 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "고온·고도·중량을 따로 계산한 구조헬기 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-394",
+      "title_operator": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "달빛과 시야를 같은 값으로 취급한 야간 출동 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-395",
+      "title_operator": "파도 속 구난 크레인의 정격하중 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "파도 속 구난 크레인의 정격하중 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-396",
+      "title_operator": "대피소 이송버스의 배터리 충전 여정 — 출동 때와 달라진 현장 위험",
+      "domain": "PUB",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "대피소 이송버스의 배터리 충전 여정 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-397",
+      "title_operator": "복귀·충전 시간을 빼먹은 드론 임무 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "복귀·충전 시간을 빼먹은 드론 임무 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-398",
+      "title_operator": "대체 착륙장이 닫힌 산불 출동 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "대체 착륙장이 닫힌 산불 출동 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-399",
+      "title_operator": "중계기 배터리와 구명장비의 전력 경쟁 — 출동 때와 달라진 현장 위험",
+      "domain": "OPS",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "중계기 배터리와 구명장비의 전력 경쟁 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-400",
+      "title_operator": "병상 확인 전 출발한 의료이송 — 출동 때와 달라진 현장 위험",
+      "domain": "HRI",
+      "family_ref": "F75",
+      "pattern": "crew_operational_risk_brief",
+      "context": "병상 확인 전 출발한 의료이송 — 출동 때와 달라진 현장 위험",
+      "research_basis": [
+        "R82"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261220-401",
+      "title_operator": "수색함 조종실 계기 밝기와 암순응 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "수색함 조종실 계기 밝기와 암순응 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-402",
+      "title_operator": "가로등 배경의 역광 실루엣 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "가로등 배경의 역광 실루엣 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-403",
+      "title_operator": "눈부심 반사로 태양점을 잡은 카메라 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "눈부심 반사로 태양점을 잡은 카메라 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-404",
+      "title_operator": "물결소음·엔진을 줄인 뒤 들린 외침 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "물결소음·엔진을 줄인 뒤 들린 외침 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-405",
+      "title_operator": "주간 색상 구분을 야간에 적용 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "주간 색상 구분을 야간에 적용 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-406",
+      "title_operator": "지휘 교대 때 사라진 관찰자 피로도 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "HRI",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "지휘 교대 때 사라진 관찰자 피로도 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-407",
+      "title_operator": "배기구를 구명정으로 본 열화상 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "배기구를 구명정으로 본 열화상 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-408",
+      "title_operator": "염수막이 덮은 드론 열화상 렌즈 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "염수막이 덮은 드론 열화상 렌즈 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-409",
+      "title_operator": "폭염 경보 문구의 대비와 접근성 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "PUB",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "폭염 경보 문구의 대비와 접근성 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-410",
+      "title_operator": "경보가 너무 많아 묻힌 관제실 알림 — 밝은 화면이 먹어버린 야간 시야",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "ambient_light_mode_selection",
+      "context": "경보가 너무 많아 묻힌 관제실 알림 — 밝은 화면이 먹어버린 야간 시야",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-411",
+      "title_operator": "수색함 조종실 계기 밝기와 암순응 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "수색함 조종실 계기 밝기와 암순응 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-412",
+      "title_operator": "가로등 배경의 역광 실루엣 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "가로등 배경의 역광 실루엣 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-413",
+      "title_operator": "눈부심 반사로 태양점을 잡은 카메라 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "눈부심 반사로 태양점을 잡은 카메라 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-414",
+      "title_operator": "물결소음·엔진을 줄인 뒤 들린 외침 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "물결소음·엔진을 줄인 뒤 들린 외침 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-415",
+      "title_operator": "주간 색상 구분을 야간에 적용 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "주간 색상 구분을 야간에 적용 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-416",
+      "title_operator": "지휘 교대 때 사라진 관찰자 피로도 — 역광에 사라진 실루엣",
+      "domain": "HRI",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "지휘 교대 때 사라진 관찰자 피로도 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-417",
+      "title_operator": "배기구를 구명정으로 본 열화상 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "배기구를 구명정으로 본 열화상 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-418",
+      "title_operator": "염수막이 덮은 드론 열화상 렌즈 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "염수막이 덮은 드론 열화상 렌즈 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-419",
+      "title_operator": "폭염 경보 문구의 대비와 접근성 — 역광에 사라진 실루엣",
+      "domain": "PUB",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "폭염 경보 문구의 대비와 접근성 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-420",
+      "title_operator": "경보가 너무 많아 묻힌 관제실 알림 — 역광에 사라진 실루엣",
+      "domain": "OPS",
+      "family_ref": "F76",
+      "pattern": "observer_sun_angle_context",
+      "context": "경보가 너무 많아 묻힌 관제실 알림 — 역광에 사라진 실루엣",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-421",
+      "title_operator": "수색함 조종실 계기 밝기와 암순응 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "수색함 조종실 계기 밝기와 암순응 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-422",
+      "title_operator": "가로등 배경의 역광 실루엣 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "가로등 배경의 역광 실루엣 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-423",
+      "title_operator": "눈부심 반사로 태양점을 잡은 카메라 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "눈부심 반사로 태양점을 잡은 카메라 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-424",
+      "title_operator": "물결소음·엔진을 줄인 뒤 들린 외침 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "물결소음·엔진을 줄인 뒤 들린 외침 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-425",
+      "title_operator": "주간 색상 구분을 야간에 적용 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "주간 색상 구분을 야간에 적용 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-426",
+      "title_operator": "지휘 교대 때 사라진 관찰자 피로도 — 야간엔 회색이 된 주황 조끼",
+      "domain": "HRI",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "지휘 교대 때 사라진 관찰자 피로도 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-427",
+      "title_operator": "배기구를 구명정으로 본 열화상 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "배기구를 구명정으로 본 열화상 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-428",
+      "title_operator": "염수막이 덮은 드론 열화상 렌즈 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "염수막이 덮은 드론 열화상 렌즈 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-429",
+      "title_operator": "폭염 경보 문구의 대비와 접근성 — 야간엔 회색이 된 주황 조끼",
+      "domain": "PUB",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "폭염 경보 문구의 대비와 접근성 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-430",
+      "title_operator": "경보가 너무 많아 묻힌 관제실 알림 — 야간엔 회색이 된 주황 조끼",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "low_light_color_assumption",
+      "context": "경보가 너무 많아 묻힌 관제실 알림 — 야간엔 회색이 된 주황 조끼",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-431",
+      "title_operator": "수색함 조종실 계기 밝기와 암순응 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "수색함 조종실 계기 밝기와 암순응 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-432",
+      "title_operator": "가로등 배경의 역광 실루엣 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "가로등 배경의 역광 실루엣 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-433",
+      "title_operator": "눈부심 반사로 태양점을 잡은 카메라 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "눈부심 반사로 태양점을 잡은 카메라 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-434",
+      "title_operator": "물결소음·엔진을 줄인 뒤 들린 외침 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "물결소음·엔진을 줄인 뒤 들린 외침 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-435",
+      "title_operator": "주간 색상 구분을 야간에 적용 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "주간 색상 구분을 야간에 적용 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-436",
+      "title_operator": "지휘 교대 때 사라진 관찰자 피로도 — 염수막을 본 열화상 카메라",
+      "domain": "HRI",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "지휘 교대 때 사라진 관찰자 피로도 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-437",
+      "title_operator": "배기구를 구명정으로 본 열화상 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "배기구를 구명정으로 본 열화상 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-438",
+      "title_operator": "염수막이 덮은 드론 열화상 렌즈 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "염수막이 덮은 드론 열화상 렌즈 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-439",
+      "title_operator": "폭염 경보 문구의 대비와 접근성 — 염수막을 본 열화상 카메라",
+      "domain": "PUB",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "폭염 경보 문구의 대비와 접근성 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-440",
+      "title_operator": "경보가 너무 많아 묻힌 관제실 알림 — 염수막을 본 열화상 카메라",
+      "domain": "OPS",
+      "family_ref": "F77",
+      "pattern": "thermal_sensor_spray_obstruction",
+      "context": "경보가 너무 많아 묻힌 관제실 알림 — 염수막을 본 열화상 카메라",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-441",
+      "title_operator": "수색함 조종실 계기 밝기와 암순응 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "수색함 조종실 계기 밝기와 암순응 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-442",
+      "title_operator": "가로등 배경의 역광 실루엣 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "가로등 배경의 역광 실루엣 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-443",
+      "title_operator": "눈부심 반사로 태양점을 잡은 카메라 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "눈부심 반사로 태양점을 잡은 카메라 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-444",
+      "title_operator": "물결소음·엔진을 줄인 뒤 들린 외침 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "물결소음·엔진을 줄인 뒤 들린 외침 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-445",
+      "title_operator": "주간 색상 구분을 야간에 적용 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "주간 색상 구분을 야간에 적용 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-446",
+      "title_operator": "지휘 교대 때 사라진 관찰자 피로도 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "HRI",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "지휘 교대 때 사라진 관찰자 피로도 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-447",
+      "title_operator": "배기구를 구명정으로 본 열화상 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "배기구를 구명정으로 본 열화상 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-448",
+      "title_operator": "염수막이 덮은 드론 열화상 렌즈 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "염수막이 덮은 드론 열화상 렌즈 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-449",
+      "title_operator": "폭염 경보 문구의 대비와 접근성 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "PUB",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "폭염 경보 문구의 대비와 접근성 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-450",
+      "title_operator": "경보가 너무 많아 묻힌 관제실 알림 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "alarm_salience_budget",
+      "context": "경보가 너무 많아 묻힌 관제실 알림 — 수백 개 알림 밑에 묻힌 구조 경보",
+      "research_basis": [
+        "R83"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261220-451",
+      "title_operator": "열점 픽셀 하나에 겹친 세 마을 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "열점 픽셀 하나에 겹친 세 마을 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-452",
+      "title_operator": "구름 아래에서 시작해 끝난 산불 공백 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "PUB",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "구름 아래에서 시작해 끝난 산불 공백 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-453",
+      "title_operator": "유인물에 더 잘 반응한 카메라트랩 종 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "PUB",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "유인물에 더 잘 반응한 카메라트랩 종 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-454",
+      "title_operator": "해양 쓰레기 부표를 이동 생물로 분류 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "해양 쓰레기 부표를 이동 생물로 분류 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-455",
+      "title_operator": "연기 기둥 높이와 지표 열점을 혼동 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "연기 기둥 높이와 지표 열점을 혼동 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-456",
+      "title_operator": "벌목 그루터기를 화재 흔적으로 판정 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "PUB",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "벌목 그루터기를 화재 흔적으로 판정 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-457",
+      "title_operator": "조류 시민제보의 관찰 노력량 편차 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "PUB",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "조류 시민제보의 관찰 노력량 편차 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-458",
+      "title_operator": "겨울잠 개체가 센서에서 사라진 주간 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "PUB",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "겨울잠 개체가 센서에서 사라진 주간 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-459",
+      "title_operator": "연안 산호 색조 차이를 센서 교체와 혼동 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "PUB",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "연안 산호 색조 차이를 센서 교체와 혼동 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-460",
+      "title_operator": "여러 종 감지확률을 한 숫자로 합산 — 꺼진 카메라를 종 부재로 센 통계",
+      "domain": "OPS",
+      "family_ref": "F78",
+      "pattern": "camera_trap_effort_denominator",
+      "context": "여러 종 감지확률을 한 숫자로 합산 — 꺼진 카메라를 종 부재로 센 통계",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-461",
+      "title_operator": "열점 픽셀 하나에 겹친 세 마을 — 한 종만 더 끌어들인 미끼",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "열점 픽셀 하나에 겹친 세 마을 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-462",
+      "title_operator": "구름 아래에서 시작해 끝난 산불 공백 — 한 종만 더 끌어들인 미끼",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "구름 아래에서 시작해 끝난 산불 공백 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-463",
+      "title_operator": "유인물에 더 잘 반응한 카메라트랩 종 — 한 종만 더 끌어들인 미끼",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "유인물에 더 잘 반응한 카메라트랩 종 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-464",
+      "title_operator": "해양 쓰레기 부표를 이동 생물로 분류 — 한 종만 더 끌어들인 미끼",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "해양 쓰레기 부표를 이동 생물로 분류 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-465",
+      "title_operator": "연기 기둥 높이와 지표 열점을 혼동 — 한 종만 더 끌어들인 미끼",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "연기 기둥 높이와 지표 열점을 혼동 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-466",
+      "title_operator": "벌목 그루터기를 화재 흔적으로 판정 — 한 종만 더 끌어들인 미끼",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "벌목 그루터기를 화재 흔적으로 판정 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-467",
+      "title_operator": "조류 시민제보의 관찰 노력량 편차 — 한 종만 더 끌어들인 미끼",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "조류 시민제보의 관찰 노력량 편차 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-468",
+      "title_operator": "겨울잠 개체가 센서에서 사라진 주간 — 한 종만 더 끌어들인 미끼",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "겨울잠 개체가 센서에서 사라진 주간 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-469",
+      "title_operator": "연안 산호 색조 차이를 센서 교체와 혼동 — 한 종만 더 끌어들인 미끼",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "연안 산호 색조 차이를 센서 교체와 혼동 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-470",
+      "title_operator": "여러 종 감지확률을 한 숫자로 합산 — 한 종만 더 끌어들인 미끼",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "species_attractant_bias_review",
+      "context": "여러 종 감지확률을 한 숫자로 합산 — 한 종만 더 끌어들인 미끼",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-471",
+      "title_operator": "열점 픽셀 하나에 겹친 세 마을 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "열점 픽셀 하나에 겹친 세 마을 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-472",
+      "title_operator": "구름 아래에서 시작해 끝난 산불 공백 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "구름 아래에서 시작해 끝난 산불 공백 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-473",
+      "title_operator": "유인물에 더 잘 반응한 카메라트랩 종 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "유인물에 더 잘 반응한 카메라트랩 종 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-474",
+      "title_operator": "해양 쓰레기 부표를 이동 생물로 분류 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "해양 쓰레기 부표를 이동 생물로 분류 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-475",
+      "title_operator": "연기 기둥 높이와 지표 열점을 혼동 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "연기 기둥 높이와 지표 열점을 혼동 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-476",
+      "title_operator": "벌목 그루터기를 화재 흔적으로 판정 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "벌목 그루터기를 화재 흔적으로 판정 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-477",
+      "title_operator": "조류 시민제보의 관찰 노력량 편차 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "조류 시민제보의 관찰 노력량 편차 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-478",
+      "title_operator": "겨울잠 개체가 센서에서 사라진 주간 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "겨울잠 개체가 센서에서 사라진 주간 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-479",
+      "title_operator": "연안 산호 색조 차이를 센서 교체와 혼동 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "PUB",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "연안 산호 색조 차이를 센서 교체와 혼동 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-480",
+      "title_operator": "여러 종 감지확률을 한 숫자로 합산 — 한 픽셀 전체를 불탄 마을로 표시",
+      "domain": "OPS",
+      "family_ref": "F79",
+      "pattern": "hotspot_pixel_area_interpretation",
+      "context": "여러 종 감지확률을 한 숫자로 합산 — 한 픽셀 전체를 불탄 마을로 표시",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-481",
+      "title_operator": "열점 픽셀 하나에 겹친 세 마을 — 계획된 불을 새 산불로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "열점 픽셀 하나에 겹친 세 마을 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-482",
+      "title_operator": "구름 아래에서 시작해 끝난 산불 공백 — 계획된 불을 새 산불로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "구름 아래에서 시작해 끝난 산불 공백 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-483",
+      "title_operator": "유인물에 더 잘 반응한 카메라트랩 종 — 계획된 불을 새 산불로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "유인물에 더 잘 반응한 카메라트랩 종 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-484",
+      "title_operator": "해양 쓰레기 부표를 이동 생물로 분류 — 계획된 불을 새 산불로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "해양 쓰레기 부표를 이동 생물로 분류 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-485",
+      "title_operator": "연기 기둥 높이와 지표 열점을 혼동 — 계획된 불을 새 산불로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "연기 기둥 높이와 지표 열점을 혼동 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-486",
+      "title_operator": "벌목 그루터기를 화재 흔적으로 판정 — 계획된 불을 새 산불로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "벌목 그루터기를 화재 흔적으로 판정 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-487",
+      "title_operator": "조류 시민제보의 관찰 노력량 편차 — 계획된 불을 새 산불로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "조류 시민제보의 관찰 노력량 편차 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-488",
+      "title_operator": "겨울잠 개체가 센서에서 사라진 주간 — 계획된 불을 새 산불로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "겨울잠 개체가 센서에서 사라진 주간 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-489",
+      "title_operator": "연안 산호 색조 차이를 센서 교체와 혼동 — 계획된 불을 새 산불로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "연안 산호 색조 차이를 센서 교체와 혼동 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-490",
+      "title_operator": "여러 종 감지확률을 한 숫자로 합산 — 계획된 불을 새 산불로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "burned_area_management_context",
+      "context": "여러 종 감지확률을 한 숫자로 합산 — 계획된 불을 새 산불로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-491",
+      "title_operator": "열점 픽셀 하나에 겹친 세 마을 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "열점 픽셀 하나에 겹친 세 마을 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-492",
+      "title_operator": "구름 아래에서 시작해 끝난 산불 공백 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "구름 아래에서 시작해 끝난 산불 공백 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-493",
+      "title_operator": "유인물에 더 잘 반응한 카메라트랩 종 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "유인물에 더 잘 반응한 카메라트랩 종 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-494",
+      "title_operator": "해양 쓰레기 부표를 이동 생물로 분류 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "해양 쓰레기 부표를 이동 생물로 분류 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-495",
+      "title_operator": "연기 기둥 높이와 지표 열점을 혼동 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "연기 기둥 높이와 지표 열점을 혼동 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-496",
+      "title_operator": "벌목 그루터기를 화재 흔적으로 판정 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "벌목 그루터기를 화재 흔적으로 판정 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-497",
+      "title_operator": "조류 시민제보의 관찰 노력량 편차 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "조류 시민제보의 관찰 노력량 편차 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-498",
+      "title_operator": "겨울잠 개체가 센서에서 사라진 주간 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "겨울잠 개체가 센서에서 사라진 주간 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-499",
+      "title_operator": "연안 산호 색조 차이를 센서 교체와 혼동 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "PUB",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "연안 산호 색조 차이를 센서 교체와 혼동 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261220-500",
+      "title_operator": "여러 종 감지확률을 한 숫자로 합산 — 겨울잠의 침묵을 멸종으로 오인",
+      "domain": "OPS",
+      "family_ref": "F80",
+      "pattern": "species_seasonal_detection_window",
+      "context": "여러 종 감지확률을 한 숫자로 합산 — 겨울잠의 침묵을 멸종으로 오인",
+      "research_basis": [
+        "R84"
+      ],
+      "research_batch": 10
+    }
+  ]
+}

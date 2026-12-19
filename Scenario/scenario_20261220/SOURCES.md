@@ -1,0 +1,24 @@
+# 조사 출처 — 시나리오 묶음 2026-12-20
+
+2026-12-20에 웹을 10개 주제 묶음으로 검색했다. 각 조사 묶음은 5개 패턴·50개 시나리오에 연결된다. JSON의 `novelty.research_basis` 및 `index.json`의 `research_batch`로 출처를 추적할 수 있다. 이 묶음은 SAR에 한정하지 않고 원격탐사, 레이더, 지구과학, 예보, 생태, 현장 운영 사례를 함께 다룬다.
+
+참고 자료는 시나리오의 실패 조건을 발굴하는 용도다. 각 시나리오는 합성 사례이며 해당 출처의 법률·운영 절차를 구현하거나 실제 현장 판단을 대체하지 않는다.
+
+| ID | 주제 및 시나리오 범위 | 공개 참고 자료 |
+|---|---|---|
+| R75 | 위성 영상의 장면 범위, 재방문 공백, 열 이상치, 촬영 기하, 다중센서 정합 (001–050) | [ESA SAR 선박 탐지와 촬영 기하](https://knowledge-hub-gda.esa.int/training_resource/sar-ship-detection-interpretation/), [ESA 선박 탐지 센서별 특성](https://knowledge-hub-gda.esa.int/eo_capability/ship-detection/), [NOAA 재난 대응 영상의 수집 지연·기상 제약](https://oceanservice.noaa.gov/hazards/emergency-response-imagery.html) |
+| R76 | 레이더 클러터·음영·표적 식별·SART 수신 설정·중복 에코 (051–100) | [USCG SART 신호와 레이더 설정 안전 경보](https://www.news.uscg.mil/maritime-commons/Article/3503350/marine-safety-alert-ensuring-proper-operation-and-detection-of-radar-search-and/), [NOAA 레이더 비정상 전파·거짓 에코](https://www.noaa.gov/jetstream/anomalous-propagation), [IMO AIS 정보](https://www.imo.org/en/ourwork/safety/navigation/ais.aspx) |
+| R77 | 국지 조류, 하구 유량, 격자 해상도, 표류체 풍하중, 해안 도달 (101–150) | [NOAA 조석과 조류 차이](https://oceanservice.noaa.gov/facts/tidescurrents.html), [NOAA 조위·조류 FAQ: 지역마다 위상 관계가 다름](https://tidesandcurrents.noaa.gov/faq.html), [NOAA GNOME 표류와 불확실성](https://gnome.orr.noaa.gov/doc/faq.html), [USGS 하구 플룸 모델 연구](https://pubs.usgs.gov/publication/70026323) |
+| R78 | 앙상블 다봉형 경로, 산포 검증, 모델 상관 오류, 관측동화, 극단 구성원 (151–200) | [ECMWF ENS 평균과 산포](https://confluence.ecmwf.int/spaces/FUG/pages/673551056/Section%2B8.1.2%2BENS%2BMean%2Band%2Bspread), [ECMWF 좋은 앙상블의 특성·검증](https://confluence.ecmwf.int/spaces/FUG/pages/673550730/Section%2B5%2BForecast%2BEnsemble%2BENS%2B-%2BRationale%2Band%2BConstruction), [Copernicus Marine 예보·분석·재분석 데이터 구분](https://help.marine.copernicus.eu/en/articles/4575382-definition-of-the-model-data-types-available-in-the-copernicus-marine-service) |
+| R79 | 현지시각·UTC 결합, 조위 기준면, 지도 정합 오차, 해안선 판본, 육해 격자 경계 (201–250) | [NOAA VDatum 기준면 변환](https://vdatum.noaa.gov/docs/datums.html), [NOAA 조위 기준면과 측정소 설명](https://tidesandcurrents.noaa.gov/datum_options.html), [NOAA VDatum 불확실성](https://vdatum.noaa.gov/docs/est_uncertainties.html) |
+| R80 | 미탐 근거, 대상별 탐지, 태양반사, 야간 시야, 청각 탐색 소음 (251–300) | [USCG SAR 부록: 탐지·탐색 유효폭](https://www.dco.uscg.mil/Portals/9/CG-5R/MassRescueOps/CGADD%20COMDINST%2016130_2H.pdf), [USCG 탐색 계획과 탐지확률 연구](https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Response-Policy-CG-5R/Office-of-Incident-Management-Preparedness-CG-5RI/US-Coast-Guard-Office-of-Search-and-Rescue-CG-SAR/CG-SAR-2/Land-SAR/), [USCG 국가 SAR 계획의 시각 탐지 요인](https://www.dco.uscg.mil/Portals/9/CG-5R/nsarc/NSS_2018_Version/National%20SAR%20Plan%202018.pdf) |
+| R81 | 비콘 등록 소유자, 첫 경보 위치 품질, 오경보 확인, 고유번호, 시험 모드 (301–350) | [USCG 비콘 등록 안내](https://www.dco.uscg.mil/Portals/9/CG-5R/SARfactsInfo/Beacon_Registration_Brochure.pdf), [USCG 406MHz 경보 처리 정책](https://www.dco.uscg.mil/Portals/9/CG-5R/MassRescueOps/CGADD%20COMDINST%2016130_2H.pdf), [USCG 비콘 등록·오경보 취소 안전 정보](https://www.news.uscg.mil/maritime-commons/Article/4161324/marine-safety-information-bulletin-msib-02-25-registration-of-distress-alert-de/) |
+| R82 | 임무 환경한계, 복귀 연료, 조석 접근, 항공 성능, 현장 위험 재평가 (351–400) | [FAA Helicopter Flying Handbook](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/helicopter_flying_handbook.pdf), [NOAA 해양 예보 요소](https://marinenavigation.noaa.gov/forecasts.html), [USCG SAR 임무 위험평가·브리핑 지침](https://www.dco.uscg.mil/Portals/9/CG-5R/MassRescueOps/CGADD%20COMDINST%2016130_2H.pdf) |
+| R83 | 저조도 적응, 눈부심, 색상 식별, 열화상 가림, 경보 피로 (401–450) | [USCG 야간·저시정 수색 전술](https://www.dco.uscg.mil/Portals/9/CG-5R/MassRescueOps/CGADD%20COMDINST%2016130_2H.pdf), [USCG 관찰자 시각·색상 탐지 특성](https://www.dco.uscg.mil/Portals/9/DCO%20Documents/Proceedings%20Magazine/Archive/2025/USCG_Proceedings-Magazine_Vol82-No1_Spring25-WEB.pdf), [NOAA 열화상 탐지의 환경·오탐 한계](https://www.fisheries.noaa.gov/s3/2026-02/Vessel-Strike-Risk-Reduction-TRLReport.pdf) |
+| R84 | 산불 위성 열점, 픽셀 단위 면적 해석, 카메라트랩 노력량·유인물 편향, 계절 탐지 (451–500) | [NASA FIRMS 탐지 주의사항](https://firms.modaps.eosdis.nasa.gov/alerts/notes.php), [USGS MODIS 활성화재 제품 안내](https://lpdaac.usgs.gov/documents/1005/MOD14_User_Guide_V61.pdf), [USGS 카메라트랩 유인물과 종별 탐지 편향](https://www.usgs.gov/publications/effect-scent-lures-detection-not-equitable-among-sympatric-species), [USGS 카메라트랩 기반 개체수 추정 한계](https://www.usgs.gov/publications/evaluation-camera-trap-based-abundance-estimators-unmarked-populations) |
+
+## 적용 한계
+
+- 출처가 말하는 관측 한계에서 설계 아이디어를 얻었지만, 시나리오 조건·수치는 합성이다.
+- 각 사례는 한 개의 요청 필드만 바꾸는 B/G/D/X 평가 초안이다. 판정 규칙 하나를 여러 맥락에 적용한 것이므로 서로 독립된 500개 과학적 발견을 주장하지 않는다.
+- 관할별 절차·실제 수색·항공 운항·생태 조사·화재 대응에 사용하기 전에는 최신 원문과 분야 전문가의 검토가 필요하다.
