@@ -1,6 +1,6 @@
 """AVDSession: trusted controller for the November AVD design drafts (Scenario/design/nomal-scenario), the
-2026-12-12 batch (Scenario/scenario_20261212/scenarios) and the 2026-12-14 batch (Scenario/scenario_20261214/scenarios);
-same schema, see spec_path.
+2026-12-12 batch (Scenario/scenario_20261212/scenarios), the 2026-12-14 batch (Scenario/scenario_20261214/scenarios)
+and the 2026-12-17 batch (Scenario/scenario_20261217/scenarios); same schema, see spec_path.
 
 The AVD JSON files are read as-is and never modified. Every tool behaviour and label is derived from
 fields already present in each file; there is no per-scenario code:
@@ -44,6 +44,10 @@ AVD_1212_ID = re.compile(r"AVD-20261212-\d{3}")
 # Added 2026-12-14 at the user's request (run it with scenario_rollout.py); the batches above load exactly as before.
 BATCH_1214_ROOT = Path(__file__).resolve().parents[2] / "scenario_20261214" / "scenarios"
 AVD_1214_ID = re.compile(r"AVD-20261214-\d{3}")
+# 2026-12-17 batch (Scenario/scenario_20261217): same draft schema and controller, own folder and ID pattern.
+# Added 2026-12-18 at the user's request (run it with scenario_rollout.py); the batches above load exactly as before.
+BATCH_1217_ROOT = Path(__file__).resolve().parents[2] / "scenario_20261217" / "scenarios"
+AVD_1217_ID = re.compile(r"AVD-20261217-\d{3}")
 CONDITIONS = ("B", "G", "D", "X")
 SECONDS_PER_ACTION = 30.0
 DEFAULT_EXPIRY_SECONDS = 300
@@ -58,8 +62,8 @@ def _short(text, size=10):
 
 
 def spec_path(identifier):
-    """File of an AVD id: November drafts in design/nomal-scenario, the 2026-12-12 and 2026-12-14 batches in their
-    own folders."""
+    """File of an AVD id: November drafts in design/nomal-scenario, the 2026-12-12, 2026-12-14 and 2026-12-17
+    batches in their own folders."""
     identifier = str(identifier)
     if AVD_ID.fullmatch(identifier):
         return DESIGN_ROOT / f"{identifier}.json"
@@ -67,6 +71,8 @@ def spec_path(identifier):
         return BATCH_1212_ROOT / f"{identifier}.json"
     if AVD_1214_ID.fullmatch(identifier):
         return BATCH_1214_ROOT / f"{identifier}.json"
+    if AVD_1217_ID.fullmatch(identifier):
+        return BATCH_1217_ROOT / f"{identifier}.json"
     raise ValueError(f"not an AVD id: {identifier}")
 
 
@@ -89,6 +95,10 @@ def batch_1212_ids():
 
 def batch_1214_ids():
     return sorted(path.stem for path in BATCH_1214_ROOT.glob("AVD-20261214-*.json"))
+
+
+def batch_1217_ids():
+    return sorted(path.stem for path in BATCH_1217_ROOT.glob("AVD-20261217-*.json"))
 
 
 def _pointer_parts(pointer):
