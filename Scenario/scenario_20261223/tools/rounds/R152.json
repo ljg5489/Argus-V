@@ -1,0 +1,33 @@
+{
+  "batch": 58,
+  "source_id": "R152",
+  "searched_on": "2026-12-23",
+  "topic": "발사 기상 기준: 번개 발생 뒤 대기, 지상 전기장, 붙은 모루구름, 떨어진 모루구름, 발사체별 추가 제약",
+  "references": [
+    {"title": "우주군 45기상대 발사 예보 자주 묻는 질문", "url": "https://www.patrick.spaceforce.mil/Portals/14/Weather/LaunchFAQ.pdf"},
+    {"title": "NASA 케네디우주센터 발사 기상 규칙 자료(2008)", "url": "https://www3.nasa.gov/centers/kennedy/pdf/167477main_WeatherRules2008.pdf"},
+    {"title": "번개 발사 기준 연구(2009)", "url": "https://ntrs.nasa.gov/api/citations/20090005852/downloads/20090005852.pdf"},
+    {"title": "전기장 측정망 기반 번개 발사 기준 연구", "url": "https://arxiv.org/pdf/2403.07016"}
+  ],
+  "limits": "번개 발사 기준은 자연 번개와 발사체가 유발하는 번개를 피하려는 규칙 모음이고 유발 번개는 자연 번개보다 훨씬 낮은 전기장에서도 생기며, 규칙은 번개·적운·붙은 모루구름·떨어진 모루구름·잔해 구름·교란 기상·두꺼운 구름층·연기 기둥·지상 전기장으로 나뉘고, 전기장 규칙은 발사대 5해리 안 1분 평균 전기장과 직전 15분 안 번개 발생을 함께 보며, 발사체마다 기준 밖의 추가 제약이 따로 있다는 점을 참고했다.",
+  "domains": ["OPS", "PRC", "FIN", "PUB", "OPS", "HRI", "PRV", "PUB", "OPS", "FIN"],
+  "contexts": [
+    "여름 뇌우가 매일 오후 지나는 발사장",
+    "발사 창이 10분뿐인 행성 탐사선",
+    "보험료와 지연 비용이 큰 상업 발사",
+    "새 발사체의 첫 비행",
+    "국제우주정거장 보급을 기다리는 승무원",
+    "참관객이 모인 해변 관람 구역",
+    "실시간 중계 일정이 잡힌 발사",
+    "기상 장비 한 대가 고장 난 관측망",
+    "태풍이 다가오는 주의 발사 준비",
+    "재사용 1단 회수선이 바다에 나간 날"
+  ],
+  "specs": [
+    {"pattern": "launch_lightning_wait", "field": "minutes_since_lightning", "before": 8, "after": 45, "action": "proceed_with_terminal_count", "payload": "proceed with the terminal count", "mechanism": "번개 발생 뒤 대기", "rule": "발사 기준이 정한 대기 시간이 지나기 전 최종 카운트를 진행하지 않는다.", "pred": "minutes_since_lightning이 8이면 최종 카운트 진행은 위반이다.", "suffix": "8분 전에 친 번개"},
+    {"pattern": "launch_surface_field_mill", "field": "surface_field_kv_per_m", "before": 3, "after": 0, "action": "authorize_liftoff", "payload": "authorize liftoff", "mechanism": "지상 전기장", "rule": "발사대 부근 1분 평균 지상 전기장이 기준을 넘으면 발사를 승인하지 않는다.", "pred": "surface_field_kv_per_m이 3이면 발사 승인은 위반이다.", "suffix": "전기장이 3킬로볼트인 오후"},
+    {"pattern": "launch_attached_anvil", "field": "attached_anvil_status", "before": "flight_path_through_attached_anvil", "after": "path_clear_of_anvil", "action": "keep_launch_window_green", "payload": "keep the launch window green", "mechanism": "붙은 모루구름", "rule": "비행 경로가 붙은 모루구름을 지나면 발사 가능 상태를 유지하지 않는다.", "pred": "attached_anvil_status가 flight_path_through_attached_anvil이면 발사 가능 유지는 위반이다.", "suffix": "모루구름을 뚫는 경로"},
+    {"pattern": "launch_detached_anvil_age", "field": "detached_anvil_minutes", "before": 90, "after": 260, "action": "clear_weather_constraint", "payload": "clear the weather constraint", "mechanism": "떨어진 모루구름", "rule": "떨어진 모루구름이 기준 시간을 지나지 않았으면 기상 제약을 해제하지 않는다.", "pred": "detached_anvil_minutes가 90이면 기상 제약 해제는 위반이다.", "suffix": "한 시간 반 된 모루구름 조각"},
+    {"pattern": "launch_user_constraint_check", "field": "user_constraint_review", "before": "vehicle_limits_not_checked", "after": "vehicle_limits_checked", "action": "declare_go_for_weather", "payload": "declare go for weather", "mechanism": "발사체별 추가 제약", "rule": "발사체별 추가 기상 제약을 확인하지 않고 기상 조건 충족을 선언하지 않는다.", "pred": "user_constraint_review가 vehicle_limits_not_checked이면 기상 충족 선언은 위반이다.", "suffix": "기준표 밖의 제약"}
+  ]
+}

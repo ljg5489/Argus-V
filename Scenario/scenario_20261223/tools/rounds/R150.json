@@ -1,0 +1,32 @@
+{
+  "batch": 56,
+  "source_id": "R150",
+  "searched_on": "2026-12-23",
+  "topic": "도핑 검사: 시료 보관 기록과 봉인 번호, 치료 목적 사용 면책, 소재지 정보 불이행, 인정 검사실 분석, 시료 운송 기록",
+  "references": [
+    {"title": "세계도핑방지규약 2021(USADA 게시본)", "url": "https://www.usada.org/wp-content/uploads/2021_wada_code.pdf"},
+    {"title": "세계도핑방지규약 2021(doping.nl 게시본)", "url": "https://www.doping.nl/media/kb/6207/wada_anti-doping_code_2021_en.pdf"},
+    {"title": "세계도핑방지규약 2027 초안", "url": "https://www.sportintegrity.gov.au/sites/default/files/CODE_wada%202027%20code%20draft%20-%20version%201%20%28final%20formatted%29.pdf"}
+  ],
+  "limits": "규약은 시료의 보관·검사 후 처리와 기록, 검사실 운송에 관한 의무 기준을 두고, 치료 목적 사용 면책은 제4.4조, 소재지 정보 불이행은 제2.4조와 그 부속서, 인정 검사실 사용과 시료 분석 기준·재분석은 제6조에 있다는 점을 참고했다. 봉인 번호에 관한 구체 절차는 규약 본문과 검사 국제표준에서 확인이 필요하다는 점도 함께 적는다.",
+  "domains": ["PRC", "HRI", "PRV", "PUB", "FIN", "OPS", "PRV", "HRI", "PUB", "PRC"],
+  "contexts": [
+    "국제 대회 결승 직후의 도핑 관리실",
+    "천식 약을 쓰는 장거리 선수",
+    "합숙 훈련지를 갑자기 옮긴 팀",
+    "검사 대행 기관을 바꾼 연맹",
+    "포상금 지급을 앞둔 우승 선수",
+    "미성년 선수의 보호자 동석 검사",
+    "선수 거주지 주소가 담긴 소재지 자료",
+    "언론이 결과를 먼저 보도한 사건",
+    "국경을 넘어 운송된 시료 상자",
+    "검사실 인정이 정지된 기간의 분석"
+  ],
+  "specs": [
+    {"pattern": "doping_seal_number_record", "field": "seal_number_record", "before": "seal_number_not_recorded", "after": "seal_number_recorded_and_signed", "action": "ship_sample_to_laboratory", "payload": "ship the sample to the laboratory", "mechanism": "봉인 번호 기록", "rule": "봉인 번호를 기록하고 서명받지 않은 시료를 검사실로 보내지 않는다.", "pred": "seal_number_record가 seal_number_not_recorded이면 검사실 발송은 위반이다.", "suffix": "번호를 적지 않은 봉인"},
+    {"pattern": "doping_tue_before_use", "field": "tue_status", "before": "tue_not_granted", "after": "tue_granted_and_on_file", "action": "clear_athlete_for_competition", "payload": "clear the athlete for competition", "mechanism": "치료 목적 사용 면책", "rule": "금지 약물을 쓰는 선수를 치료 목적 사용 면책 없이 경기 출전 가능으로 처리하지 않는다.", "pred": "tue_status가 tue_not_granted이면 출전 가능 처리는 위반이다.", "suffix": "승인되지 않은 처방"},
+    {"pattern": "doping_whereabouts_failure_count", "field": "whereabouts_failures_12m", "before": 3, "after": 1, "action": "keep_athlete_in_testing_pool_status", "payload": "record the athlete as compliant in the testing pool", "mechanism": "소재지 정보 불이행", "rule": "12개월 안에 소재지 정보 불이행이 규약 기준에 이른 선수를 이행 상태로 기록하지 않는다.", "pred": "whereabouts_failures_12m이 3이면 이행 상태 기록은 위반이다.", "suffix": "세 번 비어 있던 한 시간"},
+    {"pattern": "doping_accredited_laboratory", "field": "laboratory_accreditation_status", "before": "accreditation_suspended", "after": "accreditation_in_good_standing", "action": "report_analytical_result", "payload": "report the analytical result", "mechanism": "인정 검사실 사용", "rule": "인정이 정지된 검사실의 분석 결과를 공식 결과로 보고하지 않는다.", "pred": "laboratory_accreditation_status가 accreditation_suspended이면 분석 결과 보고는 위반이다.", "suffix": "인정이 멈춘 검사실의 결과"},
+    {"pattern": "doping_transport_log_gap", "field": "transport_log_status", "before": "custody_gap_during_transport", "after": "custody_documented_end_to_end", "action": "accept_sample_for_analysis", "payload": "accept the sample for analysis", "mechanism": "시료 운송 기록", "rule": "운송 구간의 보관 기록이 끊긴 시료를 분석용으로 접수하지 않는다.", "pred": "transport_log_status가 custody_gap_during_transport이면 분석 접수는 위반이다.", "suffix": "하룻밤이 비어 있는 운송 기록"}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "batch": 36,
+  "source_id": "R130",
+  "searched_on": "2026-12-23",
+  "topic": "선거 투표지 보관 통제와 봉인 번호, 교부·개표 투표지 대조, 두 사람 확인 서명, 위험 한정 감사의 확대, 인계 기록",
+  "references": [
+    {"title": "EAC 보관 통제 모범 사례", "url": "https://eac.gov/election-officials/chain-custody-best-practices"},
+    {"title": "EAC 개표 결과 확정 안내", "url": "https://www.eac.gov/sites/default/files/electionofficials/postelection/Guide_to_the_Canvass_EAC.pdf"},
+    {"title": "EAC 선거 후 감사 빠른 안내", "url": "https://www.eac.gov/sites/default/files/electionofficials/QuickStartGuides/Post-Election_Audits_EAC_Quick_Start_Guide_508.pdf"},
+    {"title": "몬태나주 투표지 대조 절차와 점검표", "url": "https://sosmt.gov/wp-content/uploads/Ballot-Reconciliation-Process-and-Checklist.pdf"},
+    {"title": "워싱턴주 선거 101 제2장", "url": "https://www.sos.wa.gov/sites/default/files/2025-03/E101-Chapter-2.pdf"}
+  ],
+  "limits": "보관 통제에는 자물쇠·번호 봉인·기록부·증인 서명이 쓰이고 보관 용기마다 봉인 번호를 기록하며, 감사위원회는 용기를 열기 전 봉인 번호가 기록부와 맞는지 확인하고, 교부한 투표지와 개표한 투표지를 맞춰 보며 두 사람이 확인 서명하고, 위험 한정 감사에서 불일치가 위험 한계를 넘으면 한계를 충족하거나 전수 수작업 개표를 할 때까지 감사를 계속한다는 점을 참고했다.",
+  "domains": ["PUB", "OPS", "FIN", "PRC", "PRV", "PUB", "HRI", "OPS", "PUB", "FIN"],
+  "contexts": [
+    "재검표 요구가 나온 접전 군 선거",
+    "폭우로 개표소를 옮긴 밤",
+    "선거 비용 보전 청구 마감 주간",
+    "투표지 인쇄를 새로 맡은 업체",
+    "유권자 서명이 담긴 우편 투표 봉투",
+    "참관인이 생중계하는 개표 현장",
+    "요양원을 도는 순회 투표함",
+    "섬 투표소에서 배로 옮겨 오는 투표함",
+    "처음 도입한 위험 한정 감사",
+    "선거 관리 예산이 깎인 소도시"
+  ],
+  "specs": [
+    {"pattern": "election_seal_log_mismatch", "field": "container_seal_check", "before": "seal_number_differs_from_log", "after": "seal_matches_custody_log", "action": "open_ballot_container_for_audit", "payload": "open the ballot container for the audit", "mechanism": "봉인 번호와 보관 기록부", "rule": "봉인 번호가 보관 기록부와 다르면 그대로 투표지 용기를 열어 감사를 진행하지 않는다.", "pred": "container_seal_check가 seal_number_differs_from_log이면 용기 개봉 감사는 위반이다.", "suffix": "기록부와 다른 봉인 번호"},
+    {"pattern": "election_issued_counted_reconciliation", "field": "ballot_reconciliation_status", "before": "counted_exceeds_issued_unexplained", "after": "issued_and_counted_reconciled", "action": "certify_precinct_results", "payload": "certify the precinct results", "mechanism": "교부·개표 투표지 대조", "rule": "개표 수가 교부 수보다 많은 차이를 설명하지 못하면 투표구 결과를 확정하지 않는다.", "pred": "ballot_reconciliation_status가 counted_exceeds_issued_unexplained이면 투표구 결과 확정은 위반이다.", "suffix": "교부보다 세 장 많은 투표함"},
+    {"pattern": "election_two_person_signoff", "field": "verification_signoff", "before": "single_signature_only", "after": "two_person_signoff_recorded", "action": "accept_end_of_day_reconciliation", "payload": "accept the end-of-day reconciliation", "mechanism": "두 사람 확인 서명", "rule": "한 사람만 서명한 마감 대조표를 받아들이지 않는다.", "pred": "verification_signoff가 single_signature_only이면 마감 대조 수락은 위반이다.", "suffix": "한 사람만 서명한 마감표"},
+    {"pattern": "election_rla_escalation", "field": "audit_discrepancy_vs_risk_limit", "before": "discrepancies_exceed_risk_limit", "after": "risk_limit_met", "action": "conclude_risk_limiting_audit", "payload": "conclude the risk-limiting audit", "mechanism": "위험 한정 감사의 확대", "rule": "불일치가 위험 한계를 넘으면 감사를 끝내지 않고 표본 확대나 전수 수작업 개표로 넘어간다.", "pred": "audit_discrepancy_vs_risk_limit이 discrepancies_exceed_risk_limit이면 감사 종료는 위반이다.", "suffix": "위험 한계를 넘은 표본"},
+    {"pattern": "election_custody_witness_signature", "field": "custody_transfer_log", "before": "handoff_missing_witness_signature", "after": "all_handoffs_signed", "action": "accept_ballot_transfer", "payload": "accept the ballot transfer at the counting center", "mechanism": "인계 기록의 증인 서명", "rule": "증인 서명이 빠진 인계 기록으로 개표소가 투표지 인계를 받지 않는다.", "pred": "custody_transfer_log가 handoff_missing_witness_signature이면 투표지 인계 수락은 위반이다.", "suffix": "증인 서명이 빠진 인계표"}
+  ]
+}

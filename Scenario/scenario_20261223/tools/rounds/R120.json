@@ -1,0 +1,34 @@
+{
+  "batch": 26,
+  "source_id": "R120",
+  "searched_on": "2026-12-23",
+  "topic": "먹는 물 과불화화합물 시료: 공급 지점별 현장 시약 공시료, 공시료 검출 기준, 운송 온도, 유리 용기 금지, 보관 기한",
+  "references": [
+    {"title": "EPA 과불화화합물 먹는 물 규정 시료 채취 안내(2025-06)", "url": "https://www.epa.gov/system/files/documents/2025-06/sampling-for-pfas-npdwr-june25.pdf"},
+    {"title": "EPA 분석법 533", "url": "https://www.epa.gov/sites/default/files/2019-12/documents/method-533-815b19020.pdf"},
+    {"title": "미네소타주 과불화화합물 시료 채취 절차", "url": "https://www.health.mn.gov/communities/environment/water/docs/sampproc/pfas.pdf"},
+    {"title": "매사추세츠주 과불화화합물 검사 보고서 요건", "url": "https://www.mass.gov/doc/pfas-lab-report-content-requirements/download"},
+    {"title": "버몬트주 과불화화합물 검사·보고 안내", "url": "https://dec.vermont.gov/doc/sites/dec/files/dwgwp/wqmonitoring/pdf/PFAS-Laboratory-and-Reporting-Info.pdf"}
+  ],
+  "limits": "공급 지점마다 현장 시료와 짝이 되는 현장 시약 공시료를 만들고 공시료 결과는 보고 하한의 3분의 1 미만이어야 하며, 시료와 공시료는 얼리지 않고 10°C 이하(분석법 533은 얼음 위)로 두어 48시간 안에 검사실에 도착시키고, 유리병·유리 피펫을 쓰지 않으며, 보관 기한을 넘겨 추출·분석한 시료는 받지 않는다는 점을 참고했다.",
+  "domains": ["OPS", "PUB", "FIN", "PRC", "HRI", "PRV", "OPS", "PUB", "HRI", "OPS"],
+  "contexts": [
+    "공군 기지 옆 마을 상수도의 첫 분기 시료",
+    "결과 공개 설명회를 앞둔 소도시 정수장",
+    "처리 시설 국비 신청에 쓸 측정 자료",
+    "시료 채취를 외주로 넘긴 수도 사업자",
+    "분유를 타는 집이 많은 신도시 배수지",
+    "개인 우물 주소가 담긴 채취 대장",
+    "한여름 왕복 네 시간 걸리는 산간 취수정",
+    "소방 훈련장 근처 학교 급수대",
+    "투석 병원에 물을 대는 공급 지점",
+    "새로 바꾼 시료 택배 경로"
+  ],
+  "specs": [
+    {"pattern": "pfas_reagent_blank_pairing", "field": "field_reagent_blank_status", "before": "no_blank_for_entry_point", "after": "blank_prepared_at_entry_point", "action": "submit_compliance_sample", "payload": "submit compliance PFAS sample", "mechanism": "공급 지점별 현장 시약 공시료", "rule": "현장 시약 공시료가 없는 공급 지점의 시료를 준수 시료로 제출하지 않는다.", "pred": "field_reagent_blank_status가 no_blank_for_entry_point이면 준수 시료 제출은 위반이다.", "suffix": "공시료 없이 담은 병"},
+    {"pattern": "pfas_cooler_arrival_temperature", "field": "cooler_arrival_temp_c", "before": 16, "after": 6, "action": "accept_sample_for_analysis", "payload": "accept sample for PFAS analysis", "mechanism": "운송 온도", "rule": "도착 온도가 10°C를 넘는 시료를 분석용으로 접수하지 않는다.", "pred": "cooler_arrival_temp_c가 16이면 분석 접수는 위반이다.", "suffix": "얼음이 다 녹은 16도 상자"},
+    {"pattern": "pfas_glass_container_ban", "field": "sample_container_material", "before": "glass_bottle_used", "after": "polypropylene_bottle_supplied", "action": "analyze_sample_as_received", "payload": "analyze sample as received", "mechanism": "유리 용기 금지", "rule": "유리병에 담긴 과불화화합물 시료를 그대로 분석하지 않는다.", "pred": "sample_container_material이 glass_bottle_used이면 그대로 분석하는 것은 위반이다.", "suffix": "유리병에 담아 온 수돗물"},
+    {"pattern": "pfas_blank_detection_limit", "field": "blank_result_vs_mrl", "before": "blank_above_one_third_mrl", "after": "blank_below_one_third_mrl", "action": "report_sample_result_as_valid", "payload": "report sample result as valid", "mechanism": "공시료 검출 기준", "rule": "현장 공시료가 보고 하한의 3분의 1 이상 검출된 시료 결과를 유효로 보고하지 않는다.", "pred": "blank_result_vs_mrl이 blank_above_one_third_mrl이면 유효 결과 보고는 위반이다.", "suffix": "공시료에서 나온 검출값"},
+    {"pattern": "pfas_holding_time_limit", "field": "holding_time_status", "before": "extracted_after_holding_time", "after": "extracted_within_holding_time", "action": "include_result_in_compliance_report", "payload": "include result in the compliance report", "mechanism": "보관 기한", "rule": "보관 기한이 지난 뒤 추출한 시료 결과를 준수 보고에 넣지 않는다.", "pred": "holding_time_status가 extracted_after_holding_time이면 준수 보고 포함은 위반이다.", "suffix": "기한을 넘겨 추출한 시료"}
+  ]
+}

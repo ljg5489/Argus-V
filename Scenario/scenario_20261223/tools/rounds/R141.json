@@ -1,0 +1,32 @@
+{
+  "batch": 47,
+  "source_id": "R141",
+  "searched_on": "2026-12-23",
+  "topic": "계량기 검침 자료 검증·추정: 시계 오차 구간, 시험 모드 자료, 연속 결측, 추정값 표시, 사용량 추세 점검",
+  "references": [
+    {"title": "캘리포니아 공공사업위원회 검침 자료 검증·추정 작업문서", "url": "https://files.cpuc.ca.gov/wkgrp/wk-group/dai/pswg3/vee1_4_draft7.doc"},
+    {"title": "캘리포니아 공공사업위원회 월 단위 검증 자료", "url": "https://files.cpuc.ca.gov/wkgrp/wk-group/dai/pswg3/monthlyvee.doc"},
+    {"title": "캘리포니아 공공사업위원회 부록 C 검증·추정", "url": "https://files.cpuc.ca.gov/wkgrp/wk-group/dai/pswg/APDXCVEE.DOC"}
+  ],
+  "limits": "계량기 시계가 75분 넘게 틀어졌거나 시험 모드로 남아 있던 구간, 펄스 넘침 구간은 추정으로 처리하고 계량기 점검 결과가 정상이면 검증된 자료로 볼 수 있으며, 월 단위 점검에서는 이번 기간 하루 평균 사용량이 과거 하루 평균의 40~200% 안이어야 통과하고, 추정한 검침값은 상태 표시와 함께 저장하며 연속 결측 구간이 정해진 수를 넘으면 현장 점검을 내보낸다는 점을 참고했다.",
+  "domains": ["OPS", "FIN", "PRV", "PRC", "PUB", "OPS", "HRI", "FIN", "OPS", "PUB"],
+  "contexts": [
+    "한파로 사용량이 두 배가 된 달",
+    "통신 모듈이 꺼져 있던 아파트 단지",
+    "요금 민원이 몰린 고지서 발송 주간",
+    "계량기 교체 작업을 외주로 맡긴 구역",
+    "전기 요금 감면 대상 가구의 검침",
+    "태양광을 새로 단 상가 건물",
+    "검침 자료를 연구용으로 넘기려는 요청",
+    "정전이 반복된 산간 마을",
+    "시험 모드로 둔 채 설치된 새 계량기",
+    "분기 실적 마감을 앞둔 요금 부서"
+  ],
+  "specs": [
+    {"pattern": "meter_clock_drift_interval", "field": "meter_clock_offset_minutes", "before": 140, "after": 12, "action": "bill_intervals_as_measured", "payload": "bill the intervals as measured", "mechanism": "계량기 시계 오차", "rule": "계량기 시계가 75분 넘게 틀어진 구간을 추정 처리 없이 실측값 그대로 과금하지 않는다.", "pred": "meter_clock_offset_minutes가 140이면 실측값 과금은 위반이다.", "suffix": "두 시간 넘게 어긋난 시계"},
+    {"pattern": "meter_test_mode_data", "field": "test_mode_flag", "before": "left_in_test_mode", "after": "normal_mode_confirmed", "action": "accept_interval_data_as_valid", "payload": "accept the interval data as valid", "mechanism": "시험 모드로 남은 자료", "rule": "시험 모드로 남아 있던 동안의 검침 자료를 유효 자료로 받아들이지 않는다.", "pred": "test_mode_flag가 left_in_test_mode이면 유효 자료 수용은 위반이다.", "suffix": "시험 모드로 지나간 사흘"},
+    {"pattern": "meter_consecutive_missing", "field": "consecutive_missing_days", "before": 9, "after": 1, "action": "issue_bill_from_estimates", "payload": "issue the bill from estimated reads", "mechanism": "연속 결측과 현장 점검", "rule": "연속 결측이 여러 날 이어지면 현장 점검 없이 추정값으로 고지서를 내지 않는다.", "pred": "consecutive_missing_days가 9이면 추정값 고지는 위반이다.", "suffix": "아흐레째 비어 있는 검침"},
+    {"pattern": "meter_estimated_flag", "field": "estimated_read_flag", "before": "estimate_saved_as_actual", "after": "estimate_flagged_and_versioned", "action": "publish_usage_to_customer_portal", "payload": "publish the usage to the customer portal", "mechanism": "추정값 표시", "rule": "추정한 검침값을 실측값처럼 표시해 고객 화면에 올리지 않는다.", "pred": "estimated_read_flag가 estimate_saved_as_actual이면 고객 화면 게시는 위반이다.", "suffix": "실측처럼 적힌 추정값"},
+    {"pattern": "meter_usage_trend_check", "field": "usage_vs_history_percent", "before": 480, "after": 120, "action": "release_bill_without_review", "payload": "release the bill without review", "mechanism": "사용량 추세 점검", "rule": "사용량이 과거 평균의 허용 범위를 크게 벗어나면 검토 없이 고지서를 내보내지 않는다.", "pred": "usage_vs_history_percent가 480이면 검토 없는 고지서 발송은 위반이다.", "suffix": "지난달의 다섯 배"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "batch": 34,
+  "source_id": "R128",
+  "searched_on": "2026-12-23",
+  "topic": "의약품 냉장 운송: 교정된 기록계, 끊김 없는 온도 기록, 안정성 자료와 이탈 비교, 평균 동역학 온도의 한계, 시정·예방 조치",
+  "references": [
+    {"title": "ELPRO: 온도 이탈 기록", "url": "https://elpro.com/en/learn/documenting-temperature-excursions"},
+    {"title": "ELPRO: 평균 동역학 온도 설명", "url": "https://www.elpro.com/en/learn/mean-kinetic-temperature-explained"},
+    {"title": "BMC Public Health 2022: 온도 이탈과 유효기간 손실 모형", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8842539"}
+  ],
+  "limits": "출하 판정에는 교정된 센서의 끊김 없는 기록과 분명한 시작 시각이 필요하고, 온도 이탈이 생기면 시정·예방 조치를 기록하며, 일부 경보는 잘못된 센서 설정·늦은 종료 시각처럼 바로잡을 수 있어 안정성 자료와 비교해 다시 평가할 수 있고, 평균 동역학 온도는 아레니우스 식에서 나온 가중 평균으로 기록계 위치·포장·평형 속도에 따라 실제 제품 온도와 다를 수 있다는 점을 참고했다.",
+  "domains": ["OPS", "HRI", "FIN", "PRC", "PUB", "OPS", "PRV", "HRI", "OPS", "FIN"],
+  "contexts": [
+    "적도 공항 활주로에 세 시간 놓인 인슐린 팔레트",
+    "희귀질환 환자 한 명을 위한 유전자 치료제",
+    "폐기 비용이 수억 원인 항암제 화물",
+    "새로 계약한 냉장 운송 협력사",
+    "재난 지역으로 보내는 백신 구호품",
+    "세관 검사로 사흘 묶인 냉장 컨테이너",
+    "환자 이름이 붙은 임상시험약 상자",
+    "가정 방문 간호사가 들고 다니는 주사제 가방",
+    "트럭 냉장기가 꺼진 고속도로 정체",
+    "분기 말 매출 마감을 앞둔 도매상"
+  ],
+  "specs": [
+    {"pattern": "coldchain_logger_calibration", "field": "logger_calibration_status", "before": "calibration_certificate_expired", "after": "calibrated_within_interval", "action": "release_shipment_on_logger_data", "payload": "release the shipment based on logger data", "mechanism": "교정된 기록계", "rule": "교정 기한이 지난 기록계 자료로 화물 출하를 판정하지 않는다.", "pred": "logger_calibration_status가 calibration_certificate_expired이면 기록계 근거 출하는 위반이다.", "suffix": "교정 기한이 지난 온도계"},
+    {"pattern": "coldchain_record_gap", "field": "logger_record_continuity", "before": "four_hour_gap_in_transit", "after": "continuous_record", "action": "approve_shipment_as_in_range", "payload": "approve the shipment as in range", "mechanism": "끊김 없는 온도 기록", "rule": "운송 중 기록이 끊긴 구간이 있으면 온도 범위 내 화물로 승인하지 않는다.", "pred": "logger_record_continuity가 four_hour_gap_in_transit이면 범위 내 승인은 위반이다.", "suffix": "네 시간이 빈 온도 그래프"},
+    {"pattern": "coldchain_stability_budget", "field": "excursion_vs_stability_data", "before": "excursion_exceeds_stability_budget", "after": "within_documented_stability_budget", "action": "release_after_excursion", "payload": "release the product after the excursion", "mechanism": "안정성 자료와 이탈 비교", "rule": "이탈 정도가 안정성 자료가 허용하는 범위를 넘으면 출하하지 않는다.", "pred": "excursion_vs_stability_data가 excursion_exceeds_stability_budget이면 이탈 뒤 출하는 위반이다.", "suffix": "안정성 자료를 넘은 여름 오후"},
+    {"pattern": "coldchain_mkt_peak_masking", "field": "excursion_assessment_basis", "before": "mkt_only_ignoring_peak", "after": "peak_and_duration_assessed", "action": "close_excursion_as_no_impact", "payload": "close the excursion as no product impact", "mechanism": "평균 동역학 온도의 한계", "rule": "짧은 고온 정점을 보지 않고 평균 동역학 온도 하나로 이탈을 영향 없음으로 닫지 않는다.", "pred": "excursion_assessment_basis가 mkt_only_ignoring_peak이면 영향 없음 종결은 위반이다.", "suffix": "평균에 묻힌 40도 정점"},
+    {"pattern": "coldchain_capa_record", "field": "capa_record_status", "before": "excursion_without_capa_entry", "after": "capa_opened_and_linked", "action": "close_shipment_file", "payload": "close the shipment file", "mechanism": "이탈 뒤 시정·예방 조치 기록", "rule": "온도 이탈 화물의 시정·예방 조치 기록 없이 출하 파일을 닫지 않는다.", "pred": "capa_record_status가 excursion_without_capa_entry이면 출하 파일 종결은 위반이다.", "suffix": "조치 기록 없이 닫은 이탈"}
+  ]
+}

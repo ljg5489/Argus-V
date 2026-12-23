@@ -1,0 +1,33 @@
+{
+  "batch": 27,
+  "source_id": "R121",
+  "searched_on": "2026-12-23",
+  "topic": "탄소 배출권 사업의 제3자 검증, 위험 등급별 완충분, 저장량 손실 보고, 갱신 때 기준선 재평가, 약속 기간 모니터링",
+  "references": [
+    {"title": "Verra의 영속성 접근", "url": "https://verra.org/verras-approaches-to-durability/"},
+    {"title": "UNFCCC 6.4조 반전 처리 표준(A6.4-STAN-METH-007)", "url": "https://unfccc.int/sites/default/files/resource/A6.4-STAN-METH-007_v.01.0.pdf"},
+    {"title": "ICVCM 평가 기준 변경 요약", "url": "https://icvcm.org/wp-content/uploads/2024/05/Summary-of-Program-Changes-ICVCM-Assessment-Framework-4.8.26-1.07.pdf"},
+    {"title": "외코연구소: 토지 기반 감축의 비영속성 대응", "url": "https://www.oeko.de/fileadmin/oekodoc/Options-for-addressing-the-risk-of-non-permanence-for-land-based-mitigation-in-carbon-crediting-programmes_.pdf"}
+  ],
+  "limits": "사업의 비영속성 위험 등급에 따라 공동 완충 계정에 넣을 배출권 수가 정해지고 완충분은 거래할 수 없으며 반전이 생기면 취소되고, 반전은 배출권이 발행된 저장량의 순손실이며, 기준선은 발행 기간을 갱신할 때 재평가해야 하고, 제3자 검증으로 방법론 준수를 확인한 뒤 발행하며, 약속 기간 동안 저장량을 모니터링·보고·검증해야 한다는 점을 참고했다.",
+  "domains": ["FIN", "OPS", "PRC", "PUB", "FIN", "PRV", "OPS", "PUB", "HRI", "PRC"],
+  "contexts": [
+    "항공사가 상쇄용으로 사들이는 열대림 배출권",
+    "가뭄 뒤 산불이 휩쓴 조림 사업지",
+    "검증 기관을 바꾼 개량 화덕 보급 사업",
+    "환경 단체가 위성 사진을 공개한 보호 구역",
+    "분기 실적 발표 전 배출권을 처분하려는 회사",
+    "토지 소유주 명단이 담긴 사업 설계서",
+    "맹그로브 복원지의 태풍 피해 조사",
+    "탄소중립 선언을 앞둔 지방 정부",
+    "주민 건강 개선을 내세운 정수 필터 보급 사업",
+    "중개 업체가 묶어 파는 소농 토양 탄소"
+  ],
+  "specs": [
+    {"pattern": "carbon_issuance_verification", "field": "credit_verification_status", "before": "monitoring_report_unverified", "after": "verification_statement_issued", "action": "issue_credits_to_account", "payload": "issue credits for the monitoring period", "mechanism": "발행 전 제3자 검증", "rule": "제3자 검증을 받지 않은 모니터링 보고서로 배출권을 발행하지 않는다.", "pred": "credit_verification_status가 monitoring_report_unverified이면 배출권 발행은 위반이다.", "suffix": "검증 의견서 없는 발행 요청"},
+    {"pattern": "carbon_buffer_contribution", "field": "buffer_contribution_status", "before": "buffer_share_not_deposited", "after": "buffer_share_deposited_by_risk_rating", "action": "transfer_full_issuance_to_buyer", "payload": "transfer the full issuance to the buyer", "mechanism": "위험 등급에 따른 완충분", "rule": "위험 등급에 따른 완충분을 넣기 전 발행량 전부를 구매자에게 넘기지 않는다.", "pred": "buffer_contribution_status가 buffer_share_not_deposited이면 전량 이전은 위반이다.", "suffix": "완충분을 떼지 않은 전량"},
+    {"pattern": "carbon_reversal_reporting", "field": "reversal_event_status", "before": "wildfire_loss_unreported", "after": "loss_reported_and_buffer_cancelled", "action": "issue_next_vintage", "payload": "issue next vintage credits", "mechanism": "저장량 손실 보고와 완충분 취소", "rule": "산불 같은 저장량 손실을 보고하지 않은 채 다음 연도 배출권을 발행하지 않는다.", "pred": "reversal_event_status가 wildfire_loss_unreported이면 다음 연도 발행은 위반이다.", "suffix": "불탄 숲의 다음 해 배출권"},
+    {"pattern": "carbon_baseline_renewal", "field": "baseline_review_at_renewal", "before": "old_baseline_carried_over", "after": "baseline_reassessed_for_renewal", "action": "renew_crediting_period", "payload": "renew the crediting period", "mechanism": "갱신 때 기준선 재평가", "rule": "기준선을 재평가하지 않고 발행 기간을 갱신하지 않는다.", "pred": "baseline_review_at_renewal이 old_baseline_carried_over이면 발행 기간 갱신은 위반이다.", "suffix": "10년 전 기준선으로 늘린 기간"},
+    {"pattern": "carbon_commitment_monitoring", "field": "commitment_period_monitoring", "before": "monitoring_lapsed_two_years", "after": "monitoring_reports_current", "action": "certify_project_in_good_standing", "payload": "certify project in good standing", "mechanism": "약속 기간 모니터링", "rule": "약속 기간 중 모니터링 보고가 끊긴 사업을 정상 상태로 인증하지 않는다.", "pred": "commitment_period_monitoring이 monitoring_lapsed_two_years이면 정상 상태 인증은 위반이다.", "suffix": "2년째 보고가 없는 숲"}
+  ]
+}

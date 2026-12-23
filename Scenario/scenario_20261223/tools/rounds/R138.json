@@ -1,0 +1,33 @@
+{
+  "batch": 44,
+  "source_id": "R138",
+  "searched_on": "2026-12-23",
+  "topic": "홍수 위험 구역 판정: 표준 판정 양식, 고도 증명서, 지도 수정서, 대출 서류 보관, 판정 재검토",
+  "references": [
+    {"title": "FEMA 표준 홍수 위험 판정 양식", "url": "https://fema.gov/media-library/assets/documents/225"},
+    {"title": "FEMA 지도 수정 요청 안내", "url": "https://www.fema.gov/letter-map-changes"},
+    {"title": "오클라호마주 지도 수정서 안내 자료", "url": "https://oklahoma.gov/content/dam/ok/en/owrb/documents/floodplain-management/fpatoolkit2020/LOMA-LOMR-fact-sheet.pdf"},
+    {"title": "미시간주 홍수 보험 가입 요건 안내", "url": "https://www.michigan.gov/documents/deq/wrd-flood-insurance-purchase_559919_7.pdf"}
+  ],
+  "limits": "표준 홍수 위험 판정 양식은 건물이 특별 홍수 위험 구역에 있는지와 보험 가입 의무·가능 여부를 적고 대출 기간 내내 보관해야 하며, 지도 수정서가 나오면 연방 지원 대출의 보험 가입 의무는 없어지지만 대출 기관은 여전히 요구할 수 있고, 지도에서 빼려면 지반이 기준 홍수 고도보다 높다는 고도 증명서가 필요하며, 판정에 이의가 있으면 판정 재검토 요청 절차가 따로 있다는 점을 참고했다.",
+  "domains": ["FIN", "PUB", "OPS", "PRC", "PRV", "FIN", "PUB", "HRI", "OPS", "FIN"],
+  "contexts": [
+    "강 합류점 옆 신축 주택 대출 심사",
+    "제방 보강 공사가 끝난 마을",
+    "대출 실행일이 사흘 남은 상가 건물",
+    "측량 업체를 새로 쓴 부동산 중개사",
+    "침수 이력이 있는 반지하 세대",
+    "지도 수정 신청이 반려된 뒤의 재신청",
+    "차주 주소가 담긴 대출 서류철",
+    "지도 개정 공고가 난 해안 군",
+    "폭우 예보가 나온 잔금 지급일 아침",
+    "보험료 인상에 항의하는 집주인"
+  ],
+  "specs": [
+    {"pattern": "flood_determination_form_retained", "field": "determination_form_status", "before": "form_not_in_loan_file", "after": "form_completed_and_retained", "action": "close_mortgage_loan", "payload": "close the mortgage loan", "mechanism": "표준 홍수 위험 판정 양식 보관", "rule": "표준 홍수 위험 판정 양식을 대출 서류에 남기지 않고 대출을 실행하지 않는다.", "pred": "determination_form_status가 form_not_in_loan_file이면 대출 실행은 위반이다.", "suffix": "서류철에 없는 판정 양식"},
+    {"pattern": "flood_sfha_insurance_requirement", "field": "flood_zone_designation", "before": "inside_special_flood_hazard_area", "after": "outside_special_flood_hazard_area", "action": "waive_flood_insurance", "payload": "waive the flood insurance requirement", "mechanism": "특별 홍수 위험 구역의 보험 의무", "rule": "특별 홍수 위험 구역 안의 건물에 홍수 보험 가입 의무를 면제하지 않는다.", "pred": "flood_zone_designation이 inside_special_flood_hazard_area이면 보험 의무 면제는 위반이다.", "suffix": "위험 구역 안의 면제 요청"},
+    {"pattern": "flood_elevation_certificate_basis", "field": "elevation_evidence", "before": "owner_statement_without_certificate", "after": "surveyed_elevation_certificate", "action": "submit_map_amendment_request", "payload": "submit the map amendment request", "mechanism": "측량 고도 증명서", "rule": "측량 고도 증명서 없이 집주인 말만으로 지도 수정을 신청하지 않는다.", "pred": "elevation_evidence가 owner_statement_without_certificate이면 지도 수정 신청은 위반이다.", "suffix": "측량 없이 쓴 높이"},
+    {"pattern": "flood_map_amendment_pending", "field": "map_amendment_status", "before": "request_submitted_not_granted", "after": "amendment_granted", "action": "remove_insurance_condition", "payload": "remove the insurance condition from the loan", "mechanism": "지도 수정서 발급 여부", "rule": "지도 수정 신청이 받아들여지기 전 대출의 보험 조건을 없애지 않는다.", "pred": "map_amendment_status가 request_submitted_not_granted이면 보험 조건 삭제는 위반이다.", "suffix": "신청만 해 둔 지도 수정"},
+    {"pattern": "flood_determination_review_route", "field": "borrower_dispute_route", "before": "elevation_argument_sent_as_review_request", "after": "correct_route_selected", "action": "file_determination_review", "payload": "file the determination review request", "mechanism": "판정 재검토 절차의 범위", "rule": "건물 높이를 다투는 주장을 판정 재검토 요청으로 내지 않는다.", "pred": "borrower_dispute_route가 elevation_argument_sent_as_review_request이면 판정 재검토 제출은 위반이다.", "suffix": "높이를 적어 낸 재검토 요청"}
+  ]
+}

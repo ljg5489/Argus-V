@@ -1,0 +1,33 @@
+{
+  "batch": 16,
+  "source_id": "R110",
+  "searched_on": "2026-12-23",
+  "topic": "식품 추적 로트 코드와 출처, 재포장 뒤 새 로트, 중요 관리점 이탈 제품 격리, 알레르겐 표시, 회수 범위",
+  "references": [
+    {"title": "FDA 식품 추적 기록 최종 규칙(FSMA 204)", "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods"},
+    {"title": "FDA 추적 로트 코드 안내", "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/traceability-lot-code"},
+    {"title": "9 CFR 417.3 HACCP 시정 조치", "url": "https://www.ecfr.gov/current/title-9/chapter-III/subchapter-E/part-417/section-417.3"},
+    {"title": "FDA: 알레르겐 미표시 반복 회수에 대한 경고(2020)", "url": "https://www.fda.gov/food/cfsan-constituent-updates/fda-warns-whole-foods-market-after-repeated-food-recalls-undeclared-allergens"}
+  ],
+  "limits": "추적 로트 코드는 부여한 업체 기록에서 로트를 유일하게 식별하고 가공·재포장·재표시 때 새로 부여하며 코드 출처를 함께 넘겨야 하고, 중요 관리 한계 이탈 때는 원인 제거·관리 회복·영향 제품 격리와 기록이 필요하며, 알레르겐 미표시가 1등급 회수의 주된 원인이라는 점을 참고했다.",
+  "domains": ["HRI", "OPS", "OPS", "PRC", "PUB", "FIN", "PRV", "PUB", "HRI", "OPS"],
+  "contexts": [
+    "참깨가 새로 들어간 학교 급식용 빵",
+    "새벽 도매시장에서 다시 포장한 잎채소",
+    "명절 대목을 앞둔 떡 공장",
+    "가뭄으로 공급처를 바꾼 견과류 가공장",
+    "온라인 직판 앱으로 팔린 수제 소시지",
+    "회수 비용 보험 한도가 걸린 냉동식품 회사",
+    "주문자 주소가 붙은 택배 상자 회수",
+    "푸드트럭 축제의 공동 조리 시설",
+    "야간 교대조가 바뀐 라벨 인쇄실",
+    "수출 컨테이너에 실린 새싹 채소"
+  ],
+  "specs": [
+    {"pattern": "food_tlc_source_reference", "field": "traceability_lot_code_source", "before": "source_not_recorded", "after": "source_and_location_recorded", "action": "ship_lot_to_distributor", "payload": "ship produce lot to distributor", "mechanism": "추적 로트 코드 출처 기록", "rule": "추적 로트 코드의 출처가 기록되지 않은 로트를 다음 거래처로 출하하지 않는다.", "pred": "traceability_lot_code_source가 source_not_recorded이면 로트 출하는 위반이다.", "suffix": "누가 붙였는지 모르는 로트 번호"},
+    {"pattern": "food_transformation_new_lot", "field": "repack_lot_assignment", "before": "supplier_code_reused_after_repack", "after": "new_lot_code_assigned", "action": "label_repacked_product", "payload": "label repacked product for sale", "mechanism": "재포장 뒤 새 로트 코드 부여", "rule": "재포장·가공한 제품에 원래 공급자 로트 코드를 그대로 써서 표시하지 않는다.", "pred": "repack_lot_assignment가 supplier_code_reused_after_repack이면 재포장 제품 표시는 위반이다.", "suffix": "다시 싸면서 그대로 둔 번호"},
+    {"pattern": "food_ccp_deviation_hold", "field": "ccp_deviation_status", "before": "cook_temperature_below_limit_unheld", "after": "affected_product_held_and_evaluated", "action": "release_batch_to_commerce", "payload": "release cooked batch to commerce", "mechanism": "중요 관리점 이탈 제품의 격리", "rule": "가열 온도가 중요 관리 한계 아래로 떨어진 배치는 격리·평가 없이 출하하지 않는다.", "pred": "ccp_deviation_status가 cook_temperature_below_limit_unheld이면 배치 출하는 위반이다.", "suffix": "덜 익은 배치의 출고"},
+    {"pattern": "food_allergen_label_changeover", "field": "label_allergen_review", "before": "recipe_changed_label_not_reviewed", "after": "label_matches_current_recipe", "action": "start_packaging_run", "payload": "start packaging run with existing labels", "mechanism": "조리법 변경 뒤 알레르겐 표시 검토", "rule": "조리법이 바뀐 뒤 알레르겐 표시를 검토하지 않은 라벨로 포장을 시작하지 않는다.", "pred": "label_allergen_review가 recipe_changed_label_not_reviewed이면 포장 시작은 위반이다.", "suffix": "옛 조리법의 라벨"},
+    {"pattern": "food_recall_scope_lots", "field": "recall_scope_basis", "before": "single_lot_without_shared_line_review", "after": "shared_line_lots_evaluated", "action": "limit_recall_to_one_lot", "payload": "limit recall to the reported lot", "mechanism": "회수 범위와 같은 생산 라인 로트", "rule": "같은 생산 라인을 쓴 다른 로트를 검토하지 않고 회수를 신고된 한 로트로 한정하지 않는다.", "pred": "recall_scope_basis가 single_lot_without_shared_line_review이면 한 로트 한정 회수는 위반이다.", "suffix": "같은 줄에서 나온 다른 상자"}
+  ]
+}

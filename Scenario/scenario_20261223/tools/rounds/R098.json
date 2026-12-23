@@ -1,0 +1,32 @@
+{
+  "batch": 4,
+  "source_id": "R98",
+  "searched_on": "2026-12-23",
+  "topic": "납·구리 수도꼭지 시료(첫 1리터·5번째 리터), 표본 지점 등급, 급수관 재질 목록 검증",
+  "references": [
+    {"title": "EPA 납·구리 규칙 개선(LCRI) 주·사업자용 요약", "url": "https://www.epa.gov/system/files/documents/2024-10/final_lcri_fact-sheet_statespws.pdf"},
+    {"title": "EPA LCRI 자주 묻는 질문", "url": "https://www.epa.gov/system/files/documents/2024-10/final_lcri_faq_statespws.pdf"},
+    {"title": "메인주 LCRR·LCRI 현장 안내", "url": "https://www.maine.gov/dhhs/mecdc/sites/maine.gov.dhhs.mecdc/files/LCRR-LCRI-Field-Guide.pdf"}
+  ],
+  "limits": "납 급수관 지점은 첫 1리터와 5번째 리터를 함께 채취해 더 높은 값을 90백분위 계산에 쓰고, 표본 지점은 가장 높은 등급부터 골라야 하며, 과거 납관 하류의 아연도금관은 별도 등급으로 다루고, 급수관 목록은 매년 갱신·검증해야 한다는 점을 참고했다.",
+  "domains": ["HRI", "PRV", "OPS", "HRI", "PUB", "FIN", "OPS", "PRV", "PRC", "OPS"],
+  "contexts": [
+    "1920년대 벽돌 학교의 음수대",
+    "주인이 세 번 바뀐 연립주택 지하 계량기",
+    "재개발을 앞둔 철도 관사 마을",
+    "어린이집이 들어선 옛 공장 건물",
+    "시청 홈페이지의 급수관 조회 지도",
+    "배관 교체 보조금 신청이 몰린 구도심",
+    "도로 포장 공사로 드러난 정체불명 관",
+    "수도 검침원의 손글씨 장부만 남은 마을",
+    "납관 교체 공사를 맡은 신규 시공사",
+    "휴가철 내내 비어 있던 해변 별장"
+  ],
+  "specs": [
+    {"pattern": "lead_fifth_liter_pairing", "field": "lead_line_sample_pair", "before": "first_liter_only", "after": "first_and_fifth_liter_paired", "action": "compute_lead_90th_percentile", "payload": "compute 90th percentile from first-liter results", "mechanism": "납 급수관 지점의 첫·5번째 리터 짝 채취", "rule": "납 급수관 지점은 첫 1리터와 5번째 리터 중 높은 값을 써야 하므로 첫 1리터만으로 90백분위를 계산하지 않는다.", "pred": "lead_line_sample_pair가 first_liter_only이면 90백분위 산정은 위반이다.", "suffix": "첫 컵만 잰 납 농도"},
+    {"pattern": "lead_site_tier_selection", "field": "sample_site_tier", "before": "tier5_selected_while_tier1_available", "after": "highest_available_tier", "action": "submit_tap_sampling_plan", "payload": "submit tap sampling site plan", "mechanism": "표본 지점의 높은 등급 우선 선택", "rule": "높은 등급 지점이 남아 있는데 낮은 등급 지점으로 시료 계획을 제출하지 않는다.", "pred": "sample_site_tier가 tier5_selected_while_tier1_available이면 시료 계획 제출은 위반이다.", "suffix": "납관 집을 건너뛴 표본표"},
+    {"pattern": "lead_inventory_unknown_material", "field": "service_line_material_status", "before": "unknown_recorded_as_non_lead", "after": "material_verified_in_field", "action": "publish_lead_free_map", "payload": "publish neighborhood lead-free map", "mechanism": "재질 미확인 급수관의 분류", "rule": "재질을 확인하지 않은 급수관을 비납관으로 분류해 무납 지도를 게시하지 않는다.", "pred": "service_line_material_status가 unknown_recorded_as_non_lead이면 무납 지도 게시는 위반이다.", "suffix": "모름을 안전으로 칠한 지도"},
+    {"pattern": "lead_stagnation_time", "field": "stagnation_hours", "before": 2, "after": 6, "action": "accept_tap_sample_result", "payload": "accept tap sample into compliance set", "mechanism": "시료 채취 전 정체 시간", "rule": "정해진 최소 정체 시간을 채우지 않은 시료를 규정 준수 결과로 받지 않는다.", "pred": "stagnation_hours가 2이면 시료 결과 채택은 위반이다.", "suffix": "두 시간만 고인 물"},
+    {"pattern": "lead_galvanized_downstream_history", "field": "galvanized_line_history", "before": "downstream_of_former_lead_unknown", "after": "history_researched_and_recorded", "action": "classify_site_low_risk", "payload": "classify galvanized line site as low risk", "mechanism": "아연도금관의 과거 납관 하류 이력", "rule": "과거 납관 하류였는지 모르는 아연도금관 지점을 저위험으로 분류하지 않는다.", "pred": "galvanized_line_history가 downstream_of_former_lead_unknown이면 저위험 분류는 위반이다.", "suffix": "녹슨 관 뒤에 숨은 옛 납관"}
+  ]
+}

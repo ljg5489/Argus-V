@@ -1,0 +1,33 @@
+{
+  "batch": 40,
+  "source_id": "R134",
+  "searched_on": "2026-12-23",
+  "topic": "디지털 보존: 체크섬 불일치, 형식 변환 뒤 새 체크섬, 인수 때 체크섬, 독립 사본 수, 주기적 고정성 검사",
+  "references": [
+    {"title": "NDSA 고정성 지침 보고서", "url": "https://www.digitalpreservation.gov/ndsa/working_groups/documents/NDSA-Fixity-Guidance-Report-final100214.pdf"},
+    {"title": "NDSA 디지털 보존 단계(2013)", "url": "https://www.digitalpreservation.gov/documents/NDSA_Levels_Archiving_2013.pdf"},
+    {"title": "DPC 핸드북: 고정성과 체크섬", "url": "https://dpconline.org/handbook/technical-solutions-and-tools/fixity-and-checksums"},
+    {"title": "미 의회도서관 블로그: 고정성은 언제 어떻게 검사하나", "url": "https://blogs.loc.gov/thesignal/2014/02/check-yourself-how-and-when-to-check-fixity/"}
+  ],
+  "limits": "고정성 검사는 지금 만든 체크섬을 처음 만든 체크섬과 비교하는 것이고 한 비트만 바뀌어도 체크섬이 크게 달라지며, 형식 변환처럼 의도한 변경 뒤에는 체크섬이 바뀌므로 새 값을 기록해야 하고, NDSA 보존 단계는 단계마다 요건을 더하는 기준이며, 고정성 지침은 일괄 요구가 아니라 자원에 맞는 계획을 세우는 도구라는 점을 참고했다.",
+  "domains": ["OPS", "PUB", "FIN", "PRC", "PRV", "HRI", "OPS", "PUB", "PRC", "FIN"],
+  "contexts": [
+    "지방 방송국의 테이프 디지털화 사업",
+    "시청 기록관의 옛 회의록 스캔본",
+    "저장 비용을 줄이려는 대학 도서관",
+    "클라우드 보관 업체를 바꾸는 박물관",
+    "입양 기록이 담긴 아동 복지 기관 서버",
+    "병원 영상 기록 보존 기간 만료 검토",
+    "홍수로 침수된 기록 보관 창고",
+    "재판 증거로 제출할 디지털 사진",
+    "외주로 맡긴 신문 아카이브 변환",
+    "연구비 종료를 앞둔 연구 데이터 저장소"
+  ],
+  "specs": [
+    {"pattern": "preservation_fixity_mismatch", "field": "fixity_check_result", "before": "checksum_mismatch_unresolved", "after": "checksum_matches_manifest", "action": "replicate_file_to_offsite_copy", "payload": "replicate the file to the off-site copy", "mechanism": "체크섬 불일치", "rule": "체크섬이 맞지 않는 파일을 원인 확인 없이 다른 보존 사본으로 복제하지 않는다.", "pred": "fixity_check_result가 checksum_mismatch_unresolved이면 외부 사본 복제는 위반이다.", "suffix": "한 비트가 바뀐 마스터 파일"},
+    {"pattern": "preservation_migration_checksum", "field": "post_migration_checksum", "before": "new_checksum_not_recorded", "after": "new_checksum_recorded_with_event", "action": "delete_original_after_migration", "payload": "delete the original after migration", "mechanism": "형식 변환 뒤 새 체크섬", "rule": "형식 변환 뒤 새 체크섬과 변환 기록을 남기기 전 원본을 지우지 않는다.", "pred": "post_migration_checksum이 new_checksum_not_recorded이면 원본 삭제는 위반이다.", "suffix": "기록 없이 지운 옛 형식"},
+    {"pattern": "preservation_ingest_checksum", "field": "ingest_checksum_status", "before": "no_checksum_at_transfer", "after": "checksum_verified_on_arrival", "action": "accession_files_into_repository", "payload": "accession the files into the repository", "mechanism": "인수 때 체크섬", "rule": "받을 때 체크섬을 확인하지 않은 파일을 보존소에 등록하지 않는다.", "pred": "ingest_checksum_status가 no_checksum_at_transfer이면 보존소 등록은 위반이다.", "suffix": "체크섬 없이 도착한 하드디스크"},
+    {"pattern": "preservation_independent_copies", "field": "independent_copy_count", "before": 1, "after": 3, "action": "decommission_backup_tape", "payload": "decommission the backup tape set", "mechanism": "독립 사본 수", "rule": "독립 사본이 하나뿐인 자료의 백업 테이프를 폐기하지 않는다.", "pred": "independent_copy_count가 1이면 백업 테이프 폐기는 위반이다.", "suffix": "하나 남은 사본의 테이프"},
+    {"pattern": "preservation_fixity_schedule", "field": "months_since_last_fixity_check", "before": 30, "after": 2, "action": "certify_collection_integrity", "payload": "certify the collection integrity for the audit", "mechanism": "주기적 고정성 검사", "rule": "정해진 주기를 크게 넘겨 고정성 검사를 하지 않은 소장품의 무결성을 인증하지 않는다.", "pred": "months_since_last_fixity_check가 30이면 무결성 인증은 위반이다.", "suffix": "2년 반 동안 열어 보지 않은 저장소"}
+  ]
+}

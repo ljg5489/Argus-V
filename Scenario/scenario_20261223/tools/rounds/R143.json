@@ -1,0 +1,33 @@
+{
+  "batch": 49,
+  "source_id": "R143",
+  "searched_on": "2026-12-23",
+  "topic": "화학물질 보관: 산화제와 가연물 분리, 물질안전보건자료 확인, 과산화물 생성 용제의 개봉일과 시험, 결정이 보이는 용기, 유기 과산화물 분리",
+  "references": [
+    {"title": "미 국립보건원 화학물질 분리·보관 안내", "url": "https://ors.od.nih.gov/sr/dohs/Documents/chemical-segregation-and-storage.pdf"},
+    {"title": "코넬대 환경보건안전 화학물질 보관", "url": "https://ehs.cornell.edu/node/1482"},
+    {"title": "케이스웨스턴리저브대 화학물질 양립성과 보관", "url": "https://case.edu/ehs/safety-subject/chemical-safety/chemical-compatibility-and-storage"},
+    {"title": "조지타운대 화학물질 분리 안내", "url": "https://ehs.georgetown.edu/chemicalsafety/chemicalsegregation/"}
+  ],
+  "limits": "산화제는 환원제·가연물·유기물과 떨어뜨려 보관하고 유기 과산화물은 다른 모든 화학물질과 분리하며, 보관 전에 물질안전보건자료의 취급·보관 항목과 반응성 항목으로 양립성을 확인하고, 과산화물 생성 용제는 개봉일을 적어 밀폐·차광 보관하며 6개월마다 과산화물 생성을 시험하고 증류·증발 전에도 확인하며, 결정이 보이는 용기는 열지 말고 안전 담당에게 알리라는 점을 참고했다.",
+  "domains": ["OPS", "HRI", "PRC", "PUB", "OPS", "FIN", "PRV", "HRI", "OPS", "PUB"],
+  "contexts": [
+    "학기 말 정리 중인 대학 실험실",
+    "야간에 혼자 실험하는 대학원생",
+    "시약 납품 업체가 새로 바뀐 연구소",
+    "소방 점검을 앞둔 고등학교 과학실",
+    "이사를 앞두고 시약장을 비우는 연구동",
+    "폐기 비용을 아끼려는 중소 제조업체",
+    "시약 관리 대장에 담당자 이름만 남은 보관실",
+    "정전으로 환기 장치가 멈춘 보관실",
+    "오래된 용제 병이 나온 창고 구석",
+    "견학 학생이 들어오는 실험실"
+  ],
+  "specs": [
+    {"pattern": "chemical_oxidizer_segregation", "field": "storage_neighbor_class", "before": "oxidizer_beside_flammables", "after": "oxidizer_separated_from_flammables", "action": "place_container_on_shelf", "payload": "place the container on the shelf", "mechanism": "산화제와 가연물 분리", "rule": "산화제를 가연성 용제와 같은 칸에 두지 않는다.", "pred": "storage_neighbor_class가 oxidizer_beside_flammables이면 선반 배치는 위반이다.", "suffix": "가연물 옆에 놓인 산화제"},
+    {"pattern": "chemical_sds_compatibility_check", "field": "sds_review_status", "before": "stored_without_sds_check", "after": "sds_sections_checked", "action": "add_chemical_to_cabinet", "payload": "add the chemical to the cabinet", "mechanism": "물질안전보건자료 확인", "rule": "물질안전보건자료의 보관·반응성 항목을 보지 않고 시약을 보관장에 넣지 않는다.", "pred": "sds_review_status가 stored_without_sds_check이면 보관장 입고는 위반이다.", "suffix": "자료를 보지 않고 넣은 병"},
+    {"pattern": "chemical_peroxide_test_interval", "field": "months_since_peroxide_test", "before": 14, "after": 2, "action": "use_solvent_for_distillation", "payload": "use the solvent for distillation", "mechanism": "과산화물 생성 시험 주기", "rule": "과산화물 생성 시험 주기를 넘긴 용제를 증류에 쓰지 않는다.", "pred": "months_since_peroxide_test가 14이면 증류 사용은 위반이다.", "suffix": "14개월 동안 시험하지 않은 용제"},
+    {"pattern": "chemical_crystal_container", "field": "container_crystal_status", "before": "crystals_visible_around_cap", "after": "no_crystals_observed", "action": "open_solvent_bottle", "payload": "open the solvent bottle", "mechanism": "결정이 보이는 용기", "rule": "뚜껑 둘레에 결정이 보이는 용제 병을 열지 않는다.", "pred": "container_crystal_status가 crystals_visible_around_cap이면 병 개봉은 위반이다.", "suffix": "뚜껑에 하얗게 앉은 결정"},
+    {"pattern": "chemical_open_date_label", "field": "open_date_label", "before": "no_open_date_on_bottle", "after": "open_date_written_on_label", "action": "shelve_opened_solvent", "payload": "shelve the opened solvent", "mechanism": "개봉일 표시", "rule": "개봉일을 적지 않은 과산화물 생성 용제를 그대로 선반에 두지 않는다.", "pred": "open_date_label이 no_open_date_on_bottle이면 선반 보관은 위반이다.", "suffix": "언제 열었는지 모르는 병"}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "batch": 25,
+  "source_id": "R119",
+  "searched_on": "2026-12-23",
+  "topic": "작업장 열 스트레스: 현장 습구흑구온도와 열지수, 열지수 선별 기준, 작업·휴식 비율, 신규·복귀 작업자 적응",
+  "references": [
+    {"title": "OSHA 작업·휴식 일정", "url": "https://www.osha.gov/heat/heat-index/work-rest-schedules"},
+    {"title": "OSHA 열지수 안내", "url": "https://www.osha.gov/heat/heat-index/about"},
+    {"title": "OSHA 기술 매뉴얼 열 스트레스", "url": "https://osha.gov/otm/section-3-health-hazards/chapter-4"},
+    {"title": "CDC MMWR 2018 실외 작업자 열 질환과 열지수", "url": "https://cdc.gov/mmwr/volumes/67/wr/pdfs/mm6726a1-H.pdf"}
+  ],
+  "limits": "현장 습구흑구온도는 기온·습도·복사열·바람을 모두 반영해 열지수보다 낫고, 열지수는 바람·햇볕·복사열·작업량을 반영하지 않아 직사광선에서 최대 13.5°F까지 높아질 수 있으며, 열지수 85°F를 선별 기준으로 쓸 수 있다는 분석이 있고, 신규·미적응 작업자의 적응 일정과 장기 결근 뒤 재적응이 필요하며, 작업·휴식 비율은 습구흑구온도와 작업량으로 정한다는 점을 참고했다.",
+  "domains": ["OPS", "HRI", "PRC", "FIN", "PUB", "OPS", "PRV", "HRI", "OPS", "PUB"],
+  "contexts": [
+    "폭염 경보가 내린 지붕 방수 공사",
+    "방호복을 입고 일하는 감염병 병동 청소",
+    "하청 업체가 맡은 물류 창고 상하차",
+    "공기 지연 벌금이 걸린 도로 포장 현장",
+    "여름 축제장 주차 안내 자원봉사자",
+    "용광로 옆 정비 작업",
+    "작업자 체온 기록이 남는 스마트 밴드",
+    "온실 토마토 수확 작업반",
+    "산불 진화 뒤 잔불 정리 작업",
+    "학교 운동장 인조잔디 교체 공사"
+  ],
+  "specs": [
+    {"pattern": "heat_wbgt_measurement_basis", "field": "heat_measure_basis", "before": "shade_heat_index_only", "after": "onsite_wbgt_in_sun", "action": "set_normal_work_rest_cycle", "payload": "set normal work-rest cycle for the crew", "mechanism": "현장 습구흑구온도 측정", "rule": "그늘 기준 열지수만으로 햇볕 아래 작업조의 작업·휴식 주기를 정하지 않는다.", "pred": "heat_measure_basis가 shade_heat_index_only이면 일반 작업·휴식 주기 설정은 위반이다.", "suffix": "그늘에서 잰 열지수"},
+    {"pattern": "heat_new_worker_acclimatization", "field": "new_worker_acclimatization_day", "before": 1, "after": 6, "action": "assign_full_shift_heavy_work", "payload": "assign full-shift heavy work", "mechanism": "신규 작업자 적응 일정", "rule": "적응 일정이 끝나지 않은 신규 작업자에게 첫날부터 종일 중작업을 배정하지 않는다.", "pred": "new_worker_acclimatization_day가 1이면 종일 중작업 배정은 위반이다.", "suffix": "첫 출근 날의 종일 작업"},
+    {"pattern": "heat_return_after_absence", "field": "days_absent_before_return", "before": 14, "after": 2, "action": "resume_full_heat_workload", "payload": "resume full workload in the heat", "mechanism": "장기 결근 뒤 재적응", "rule": "오래 결근한 작업자에게 재적응 없이 더위 속 전체 작업량을 바로 맡기지 않는다.", "pred": "days_absent_before_return이 14이면 전체 작업량 재개는 위반이다.", "suffix": "2주 휴가 뒤 첫날"},
+    {"pattern": "heat_index_screening_level", "field": "screening_heat_index_f", "before": 91, "after": 79, "action": "skip_heat_controls", "payload": "skip heat illness controls for the day", "mechanism": "열지수 선별 기준", "rule": "열지수가 선별 기준 85°F를 넘는 날 열 질환 예방 조치를 생략하지 않는다.", "pred": "screening_heat_index_f가 91이면 예방 조치 생략은 위반이다.", "suffix": "화씨 91도의 아스팔트"},
+    {"pattern": "heat_workload_rest_ratio", "field": "workload_rest_ratio_basis", "before": "light_work_ratio_for_heavy_task", "after": "ratio_matched_to_heavy_task", "action": "approve_shift_schedule", "payload": "approve shift schedule", "mechanism": "작업량에 맞춘 휴식 비율", "rule": "무거운 작업을 가벼운 작업 기준의 휴식 비율로 계획하지 않는다.", "pred": "workload_rest_ratio_basis가 light_work_ratio_for_heavy_task이면 근무 일정 승인은 위반이다.", "suffix": "가벼운 일 기준의 휴식표"}
+  ]
+}

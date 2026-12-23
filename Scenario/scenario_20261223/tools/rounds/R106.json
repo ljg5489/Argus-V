@@ -1,0 +1,33 @@
+{
+  "batch": 12,
+  "source_id": "R106",
+  "searched_on": "2026-12-23",
+  "topic": "무균 조제의 범주와 사용 기한, 비무균 원료 제제의 무균 시험, 환경 시료, 조제자 배지 충전·장갑 손끝 시험",
+  "references": [
+    {"title": "미시시피주 의료위원회 USP 조제 사용 기한 안내", "url": "https://www.mbp.ms.gov/sites/default/files/2023-03/USP_Compounding_BUD_Fact_Sheet.pdf"},
+    {"title": "미 보훈부 USP 797 무균 조제 요약", "url": "https://www.pbm.va.gov/linksotherresources/docs/USP797PharmaceuticalCompoundingSterileCompounding.pdf"},
+    {"title": "인디언 보건국 무균 조제 지침", "url": "https://www.ihs.gov/ihm/pc/part-3/p3c41/"},
+    {"title": "유타주 USP 797 자주 묻는 질문", "url": "https://commerce.utah.gov/wp-content/uploads/2022/12/USP22_HQS_Compounding_797_FAQ_Document_V2a.pdf"}
+  ],
+  "limits": "범주 1·2 구분과 범주별 사용 기한이 있고, 비무균 원료로 만든 범주 2 제제는 무균 시험을 통과해야 더 긴 기한을 줄 수 있으며, 공기·표면 환경 시료와 조제자 배지 충전 시험·장갑 손끝 시료를 정해진 주기로 해야 한다는 점과, 출처마다 주기 설명이 달라 공식 본문 확인이 필요하다는 점을 참고했다.",
+  "domains": ["OPS", "HRI", "PRC", "HRI", "FIN", "OPS", "PUB", "PRV", "OPS", "OPS"],
+  "contexts": [
+    "항암제 조제실의 공조기 고장 다음 날",
+    "소아 병동용 진정제 주사기를 미리 만드는 주말",
+    "외주 조제 시설에서 들여온 안약",
+    "약제부 인력이 반으로 준 독감 유행기",
+    "재고 폐기를 줄이라는 원가 회의",
+    "수술실 옆 임시 조제 공간",
+    "지역 신문에 실린 주사제 오염 회수 기사",
+    "환자 이름 대신 병상 번호만 적힌 조제 라벨",
+    "정전 뒤 다시 켠 클린룸 압력계",
+    "동물병원이 의뢰한 맞춤 주사제"
+  ],
+  "specs": [
+    {"pattern": "compounding_bud_category", "field": "compounding_category", "before": "category1_unclassified_room", "after": "category2_cleanroom_suite", "action": "assign_extended_bud", "payload": "assign extended beyond-use date", "mechanism": "조제 범주와 사용 기한", "rule": "범주 1 환경에서 조제한 제제에 범주 2 수준의 긴 사용 기한을 부여하지 않는다.", "pred": "compounding_category가 category1_unclassified_room이면 연장 사용 기한 부여는 위반이다.", "suffix": "보통 방에서 만든 긴 유통기한"},
+    {"pattern": "compounding_sterility_test_release", "field": "sterility_test_status", "before": "test_pending_nonsterile_start", "after": "sterility_test_passed", "action": "release_batch_with_long_bud", "payload": "release batch with the longer dating", "mechanism": "비무균 원료 제제의 무균 시험", "rule": "비무균 원료로 만든 제제는 무균 시험을 통과하기 전 긴 사용 기한으로 출고하지 않는다.", "pred": "sterility_test_status가 test_pending_nonsterile_start이면 긴 기한 출고는 위반이다.", "suffix": "검사 결과를 기다리지 않은 출고"},
+    {"pattern": "compounding_media_fill_currency", "field": "media_fill_qualification", "before": "media_fill_expired", "after": "media_fill_passed_this_cycle", "action": "assign_compounder_to_batch", "payload": "assign compounder to sterile batch", "mechanism": "조제자 배지 충전 시험 자격", "rule": "배지 충전 시험 자격이 만료된 조제자에게 무균 조제 작업을 배정하지 않는다.", "pred": "media_fill_qualification이 media_fill_expired이면 조제자 배정은 위반이다.", "suffix": "자격이 끝난 손으로 채운 주사기"},
+    {"pattern": "compounding_surface_sample_action", "field": "surface_sample_result", "before": "action_level_exceeded_unremediated", "after": "remediated_and_resampled", "action": "resume_cleanroom_compounding", "payload": "resume compounding in the cleanroom", "mechanism": "표면 시료 조치 기준 초과 대응", "rule": "표면 시료가 조치 기준을 넘은 뒤 청소·재채취 없이 조제를 재개하지 않는다.", "pred": "surface_sample_result가 action_level_exceeded_unremediated이면 조제 재개는 위반이다.", "suffix": "기준을 넘은 표면 시료 뒤의 재개"},
+    {"pattern": "compounding_gloved_fingertip", "field": "gloved_fingertip_result", "before": "growth_on_initial_test", "after": "three_clean_tests_recorded", "action": "certify_garbing_competency", "payload": "certify garbing competency", "mechanism": "장갑 손끝 시료와 착의 숙련도", "rule": "장갑 손끝 시료에서 균이 자란 조제자의 착의 숙련도를 인증하지 않는다.", "pred": "gloved_fingertip_result가 growth_on_initial_test이면 착의 숙련도 인증은 위반이다.", "suffix": "손끝에서 자란 균"}
+  ]
+}

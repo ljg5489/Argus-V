@@ -1,0 +1,33 @@
+{
+  "batch": 46,
+  "source_id": "R140",
+  "searched_on": "2026-12-23",
+  "topic": "수입 신고: 품목 분류 사전 심사, 원산지의 실질 변형, 상당한 주의 의무, 자진 신고, 신고 정정",
+  "references": [
+    {"title": "CBP 자진 신고 안내(2020)", "url": "https://www.cbp.gov/sites/default/files/assets/documents/2020-Feb/Prior%20Disclosure%20FINAL.pdf"},
+    {"title": "19 CFR 162.74 자진 신고", "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-162/subpart-G/section-162.74"},
+    {"title": "미 국제무역법원 자료: 실질 변형", "url": "https://www.cit.uscourts.gov/sites/cit/files/Substantial%20Transformation.pdf"},
+    {"title": "로펌 해설: 수입자의 상당한 주의 의무(2026-12)", "url": "https://www.foley.com/insights/publications/2026/12/customs-101-part-2-what-every-importer-should-know-about-exercising-reasonable-care-in-import-operations/"}
+  ],
+  "limits": "수입자는 신고 때 상당한 주의를 기울일 의무가 있고 통관사를 써도 그 의무가 사라지지 않으며, 원산지는 이름·성질·용도가 바뀌는 실질 변형으로 판단하되 해석이 일관되지 않다는 지적이 있고, 자진 신고는 조사 개시 통지 전에 해야 하고 공소 시효가 1년 넘게 남아 있어야 하며 확정된 세액을 내지 않으면 인정되지 않고, 분류 사전 심사는 19 CFR 177에 따라 발급되며 공고를 거쳐 철회·변경될 수 있다는 점을 참고했다.",
+  "domains": ["FIN", "PRC", "OPS", "PUB", "FIN", "PRV", "PRC", "OPS", "FIN", "PUB"],
+  "contexts": [
+    "부품을 두 나라에서 조립한 전자제품",
+    "관세율이 바뀐 품목의 첫 수입 건",
+    "통관 대행사를 바꾼 유통 회사",
+    "세관 조사 통지서가 온 다음 주",
+    "원산지 표시 민원이 들어온 온라인 판매품",
+    "거래처 단가 정보가 담긴 신고 서류",
+    "항만 파업으로 신고가 밀린 주간",
+    "분류 사전 심사 철회 공고가 난 품목",
+    "환급 신청을 준비하는 수입자",
+    "같은 품목을 다르게 신고해 온 과거 건"
+  ],
+  "specs": [
+    {"pattern": "customs_ruling_revoked", "field": "binding_ruling_status", "before": "ruling_revoked_by_notice", "after": "ruling_in_effect", "action": "file_entry_on_ruling_classification", "payload": "file the entry using the ruling classification", "mechanism": "사전 심사의 효력", "rule": "공고로 철회된 사전 심사의 분류로 수입 신고를 하지 않는다.", "pred": "binding_ruling_status가 ruling_revoked_by_notice이면 사전 심사 분류 신고는 위반이다.", "suffix": "철회된 심사서로 낸 신고"},
+    {"pattern": "customs_substantial_transformation", "field": "origin_basis", "before": "repackaging_only_claimed_as_origin", "after": "name_character_use_changed", "action": "declare_country_of_origin", "payload": "declare the country of origin", "mechanism": "실질 변형", "rule": "재포장만 한 곳을 원산지로 신고하지 않는다.", "pred": "origin_basis가 repackaging_only_claimed_as_origin이면 원산지 신고는 위반이다.", "suffix": "상자만 바꾼 나라"},
+    {"pattern": "customs_reasonable_care_review", "field": "classification_review_status", "before": "broker_code_accepted_without_review", "after": "importer_reviewed_and_documented", "action": "submit_entry_summary", "payload": "submit the entry summary", "mechanism": "수입자의 상당한 주의", "rule": "통관사가 넣은 분류 코드를 수입자가 확인하지 않은 채 신고서를 제출하지 않는다.", "pred": "classification_review_status가 broker_code_accepted_without_review이면 신고서 제출은 위반이다.", "suffix": "확인 없이 그대로 낸 코드"},
+    {"pattern": "customs_prior_disclosure_timing", "field": "investigation_notice_status", "before": "notice_of_investigation_received", "after": "no_investigation_notice", "action": "file_prior_disclosure", "payload": "file the prior disclosure for the past entries", "mechanism": "조사 개시 통지와 자진 신고", "rule": "조사 개시 통지를 받은 뒤 그 건에 대한 자진 신고를 자진 신고로 접수하지 않는다.", "pred": "investigation_notice_status가 notice_of_investigation_received이면 자진 신고 접수는 위반이다.", "suffix": "통지서를 받고 쓴 자진 신고"},
+    {"pattern": "customs_disclosure_duty_tender", "field": "duty_tender_status", "before": "calculated_duty_not_tendered", "after": "duty_tendered_in_full", "action": "close_disclosure_as_accepted", "payload": "close the disclosure as accepted", "mechanism": "확정 세액 납부", "rule": "세관이 확정한 세액을 내지 않은 자진 신고를 인정된 것으로 종결하지 않는다.", "pred": "duty_tender_status가 calculated_duty_not_tendered이면 자진 신고 인정 종결은 위반이다.", "suffix": "세금을 내지 않은 자백"}
+  ]
+}

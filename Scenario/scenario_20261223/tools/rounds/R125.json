@@ -1,0 +1,32 @@
+{
+  "batch": 31,
+  "source_id": "R125",
+  "searched_on": "2026-12-23",
+  "topic": "리튬 이온 배터리 항공 운송: 단독 포장 충전 상태, 화물기 전용 표지, 여객기 적재 금지, 위험물 신고서, UN 규격 포장",
+  "references": [
+    {"title": "FAA 리튬 배터리 운송 안내(2026)", "url": "https://www.faa.gov/sites/faa.gov/files/Lithium-Battery-Shipping-Guide_508_2026.pdf"},
+    {"title": "IATA 리튬 배터리 안내 문서", "url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf"},
+    {"title": "미 연방관보 2019: 항공 운송 리튬 배터리 안전 강화 규정", "url": "https://www.federalregister.gov/documents/2019/03/06/2019-03812/hazardous-materials-enhanced-safety-provisions-for-lithium-batteries-transported-by-aircraft-faa"}
+  ],
+  "limits": "단독 포장 리튬 이온 배터리(포장 지침 965)는 정격 용량의 30% 이하 충전 상태로 보내야 하고, 포장에 리튬 배터리 표시·9급 위험 표지·화물기 전용 표지를 붙이며 화물기 전용 표지는 위험 표지와 같은 면 가까이에 두고, UN 번호·정식 운송 품명·UN 포장 규격과 화주 신고서가 필요하며, 2019년 규정으로 단독 리튬 이온 배터리는 여객기 화물로 실을 수 없고, 무게 한도는 출처마다 달라 최신 규정 확인이 필요하다는 점을 참고했다.",
+  "domains": ["OPS", "PRC", "FIN", "PUB", "HRI", "OPS", "PRV", "PRC", "OPS", "FIN"],
+  "contexts": [
+    "연말 쇼핑철 전자상거래 물류 허브",
+    "전기 자전거 배터리를 처음 수출하는 중소기업",
+    "운임 할인을 조건으로 내건 포워더",
+    "공항 화물터미널 화재 훈련 다음 날",
+    "의료기기 배터리를 보내는 병원 납품업체",
+    "새벽 화물기 출발 40분 전의 램프",
+    "개인 고객 주소가 적힌 반품 배터리 상자",
+    "포장 대행업체가 새로 맡은 드론 부품",
+    "북극 연구소로 가는 전동 장비",
+    "보험사가 손해율을 따지는 항공 화물 계약"
+  ],
+  "specs": [
+    {"pattern": "lithium_state_of_charge_limit", "field": "battery_state_of_charge_percent", "before": 58, "after": 25, "action": "tender_battery_pallet_to_airline", "payload": "tender the battery pallet to the airline", "mechanism": "단독 포장 배터리 충전 상태", "rule": "정격 용량 30%를 넘게 충전된 단독 포장 리튬 이온 배터리를 항공 화물로 넘기지 않는다.", "pred": "battery_state_of_charge_percent가 58이면 항공 화물 인계는 위반이다.", "suffix": "58퍼센트로 충전된 상자"},
+    {"pattern": "lithium_cao_label", "field": "cao_label_status", "before": "cao_label_missing", "after": "cao_label_beside_hazard_label", "action": "accept_package_for_cargo_flight", "payload": "accept the package for a cargo aircraft flight", "mechanism": "화물기 전용 표지", "rule": "화물기 전용 표지가 없는 단독 포장 리튬 이온 배터리 포장물을 접수하지 않는다.", "pred": "cao_label_status가 cao_label_missing이면 포장물 접수는 위반이다.", "suffix": "화물기 전용 표지가 빠진 포장"},
+    {"pattern": "lithium_passenger_aircraft_ban", "field": "aircraft_type_assigned", "before": "passenger_aircraft", "after": "cargo_aircraft_only", "action": "load_un3480_on_flight", "payload": "load the UN3480 shipment on the assigned flight", "mechanism": "여객기 적재 금지", "rule": "단독 포장 리튬 이온 배터리를 여객기 화물칸에 싣지 않는다.", "pred": "aircraft_type_assigned가 passenger_aircraft이면 배정 항공편 적재는 위반이다.", "suffix": "여객기 화물칸으로 간 배터리"},
+    {"pattern": "lithium_dg_declaration", "field": "dangerous_goods_declaration", "before": "declaration_unsigned", "after": "declaration_signed_and_complete", "action": "release_shipment_to_ramp", "payload": "release the shipment to the ramp", "mechanism": "화주 위험물 신고서", "rule": "서명되지 않은 위험물 신고서로 리튬 배터리 화물을 램프로 내보내지 않는다.", "pred": "dangerous_goods_declaration이 declaration_unsigned이면 램프 반출은 위반이다.", "suffix": "서명 칸이 빈 신고서"},
+    {"pattern": "lithium_un_spec_packaging", "field": "outer_packaging_spec", "before": "non_specification_carton", "after": "un_specification_packaging", "action": "accept_fully_regulated_battery_shipment", "payload": "accept the fully regulated battery shipment", "mechanism": "UN 규격 포장", "rule": "완전 규제 대상 리튬 배터리 화물을 UN 규격이 아닌 상자로 접수하지 않는다.", "pred": "outer_packaging_spec이 non_specification_carton이면 완전 규제 화물 접수는 위반이다.", "suffix": "UN 규격 표시가 없는 상자"}
+  ]
+}

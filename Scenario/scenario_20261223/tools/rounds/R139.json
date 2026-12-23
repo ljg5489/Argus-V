@@ -1,0 +1,33 @@
+{
+  "batch": 45,
+  "source_id": "R139",
+  "searched_on": "2026-12-23",
+  "topic": "기업 행위 처리: 기준일과 배당락일, 기준일 뒤 매매의 배당 청구 증서, 시장별 다른 배당락일, 결제일과 명부 등재",
+  "references": [
+    {"title": "DTCC: T+1 전환 주말 안내", "url": "https://dtcc.com/-/media/Files/PDFs/T2/T1-Conversion-Weekend-Statement.pdf"},
+    {"title": "DTCC/SIFMA: T+1 배당 처리 자주 묻는 질문", "url": "https://www.dtcc.com/-/media/Files/PDFs/T2/T1-Dividend-Processing-FAQ.pdf"},
+    {"title": "FINRA 규칙 11630 배당 청구 증서", "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11630"},
+    {"title": "클리어스트림 미국 시장 권리 보상 규칙", "url": "https://clearstream.com/clearstream-en/res-library/market-coverage/entitlement-compensation-rules-u-s-a--1281244"}
+  ],
+  "limits": "미국은 T+1 전환 뒤 배당락일이 기준일과 같아져 기준일 전날까지 사면 배당을 받고, 큰 특별 배당 등에서는 배당락일이 기준일 뒤에 와 그 사이 매도분에 배당 청구 증서가 붙으며, 기준일 전에 팔았어도 기준일까지 명의개서가 안 되면 청구 증서를 함께 넘겨야 하고, 같은 종목이라도 현지 시장이 T+2면 배당락일이 둘로 갈릴 수 있다는 점을 참고했다.",
+  "domains": ["FIN", "OPS", "PRC", "FIN", "PRV", "PUB", "OPS", "FIN", "HRI", "PRC"],
+  "contexts": [
+    "특별 배당 공시가 난 다음 날 아침",
+    "해외 상장 주식을 함께 보관하는 수탁 부서",
+    "분기 결산을 앞둔 운용사 백오피스",
+    "시스템을 새로 바꾼 증권사 결제팀",
+    "고객 계좌번호가 담긴 배당 내역서",
+    "주주총회 의결권 명부를 준비하는 발행사",
+    "휴장일이 낀 연말 결제 주간",
+    "합병 비율이 바뀐 교환 청약",
+    "상속으로 명의가 바뀌는 중인 계좌",
+    "소액주주 민원이 몰린 배당 지급일"
+  ],
+  "specs": [
+    {"pattern": "corpact_record_date_entitlement", "field": "trade_date_vs_record_date", "before": "bought_on_record_date", "after": "bought_before_record_date", "action": "credit_dividend_to_buyer", "payload": "credit the dividend to the buyer", "mechanism": "기준일과 배당 권리", "rule": "배당락일이 기준일과 같은 종목에서 기준일 당일에 산 계좌에 배당을 넣지 않는다.", "pred": "trade_date_vs_record_date가 bought_on_record_date이면 매수자 배당 입금은 위반이다.", "suffix": "기준일 당일에 산 주식"},
+    {"pattern": "corpact_due_bill_attachment", "field": "due_bill_status", "before": "sold_in_due_bill_period_without_due_bill", "after": "due_bill_attached", "action": "settle_delivery_without_due_bill", "payload": "settle the delivery without a due bill", "mechanism": "배당 청구 증서", "rule": "기준일과 배당락일 사이에 판 주식을 배당 청구 증서 없이 인도 결제하지 않는다.", "pred": "due_bill_status가 sold_in_due_bill_period_without_due_bill이면 증서 없는 인도 결제는 위반이다.", "suffix": "증서 없이 넘긴 주식"},
+    {"pattern": "corpact_cross_market_ex_date", "field": "ex_date_basis", "before": "us_ex_date_applied_to_home_market", "after": "market_specific_ex_dates_applied", "action": "post_entitlements_to_accounts", "payload": "post entitlements to client accounts", "mechanism": "시장별 배당락일", "rule": "결제 주기가 다른 현지 시장 보유분에 미국 배당락일을 그대로 적용해 권리를 배정하지 않는다.", "pred": "ex_date_basis가 us_ex_date_applied_to_home_market이면 계좌 권리 배정은 위반이다.", "suffix": "두 시장에 하나뿐인 날짜"},
+    {"pattern": "corpact_settlement_before_record", "field": "settlement_vs_record_date", "before": "settles_after_record_date", "after": "settles_before_record_date", "action": "list_buyer_on_holder_record", "payload": "list the buyer on the holder record", "mechanism": "결제일과 명부 등재", "rule": "기준일 뒤에 결제되는 매수분을 기준일 명부의 보유자로 올리지 않는다.", "pred": "settlement_vs_record_date가 settles_after_record_date이면 명부 등재는 위반이다.", "suffix": "기준일을 넘겨 결제된 매수"},
+    {"pattern": "corpact_election_cutoff", "field": "election_submission_time", "before": "submitted_after_cutoff", "after": "submitted_before_cutoff", "action": "forward_client_election", "payload": "forward the client election to the agent", "mechanism": "선택권 행사 마감 시각", "rule": "마감 시각이 지난 뒤 들어온 고객 선택을 대행 기관에 전달해 접수시키지 않는다.", "pred": "election_submission_time이 submitted_after_cutoff이면 고객 선택 전달은 위반이다.", "suffix": "마감 20분 뒤의 청약"}
+  ]
+}

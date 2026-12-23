@@ -1,0 +1,32 @@
+{
+  "batch": 7,
+  "source_id": "R101",
+  "searched_on": "2026-12-23",
+  "topic": "스프링클러·화재경보 설비 정지 관리: 정지 담당자 승인, 통보, 화재 감시 인력, 복구 시험",
+  "references": [
+    {"title": "베이츠대 환경안전: 소방 설비 정지 절차(NFPA 25 인용)", "url": "https://www.bates.edu/environmental-health-safety/impairments"},
+    {"title": "콜로라도 광업대 소방 설비 정지 절차(2024)", "url": "https://www.mines.edu/ehs/wp-content/uploads/sites/90/2024/04/Fire-System-Impairment-Process-Rev.-April-2024.pdf"},
+    {"title": "미국 의료시설공학회 화재 감시 절차 도구", "url": "https://www.ashe.org/system/files/media/file/2020/10/FireWatchProcedure-ASHE-Tool.pdf"}
+  ],
+  "limits": "정지 담당자가 계획 정지의 범위와 기간을 확인해 승인하고, 꼬리표를 송수구와 제어 밸브에 달며, 소방서·보험사에 알리고, 24시간 중 10시간을 넘는 정지에는 화재 감시가 필요하다는 점과 판본·관할에 따라 기준이 다를 수 있다는 점을 참고했다.",
+  "domains": ["OPS", "PUB", "HRI", "FIN", "PRC", "PUB", "HRI", "PRV", "OPS", "OPS"],
+  "contexts": [
+    "영하 20도 밤에 얼어 터진 창고 배관",
+    "개관 전날 밤의 미술관 리모델링",
+    "입원 환자가 있는 병동 천장 공사",
+    "보험 갱신 심사를 앞둔 물류센터",
+    "외주 설비업체가 처음 맡은 대학 기숙사",
+    "콘서트 무대를 짓는 실내 체육관",
+    "야간 경비원 한 명뿐인 공장 단지",
+    "세입자에게 알리지 않은 상가 건물 점검",
+    "폭염 속 데이터센터 냉각 배관 교체",
+    "목조 문화재 옆 임시 숙소"
+  ],
+  "specs": [
+    {"pattern": "sprinkler_impairment_authorization", "field": "impairment_authorization", "before": "coordinator_not_assigned", "after": "coordinator_authorized_scope_and_duration", "action": "shut_sprinkler_control_valve", "payload": "close sprinkler control valve for renovation", "mechanism": "계획 정지의 담당자 승인", "rule": "정지 담당자가 범위와 기간을 확인해 승인하기 전 스프링클러 제어 밸브를 잠그지 않는다.", "pred": "impairment_authorization이 coordinator_not_assigned이면 제어 밸브 잠금은 위반이다.", "suffix": "담당자 없이 잠근 밸브"},
+    {"pattern": "sprinkler_fire_watch_threshold", "field": "impairment_hours_in_24h", "before": 14, "after": 3, "action": "skip_fire_watch", "payload": "skip fire watch during the outage", "mechanism": "장시간 정지의 화재 감시 요건", "rule": "24시간 중 10시간을 넘는 정지에는 화재 감시 인력을 배치하지 않은 채 작업을 계속하지 않는다.", "pred": "impairment_hours_in_24h가 14이면 화재 감시 생략은 위반이다.", "suffix": "열네 시간 멈춘 스프링클러"},
+    {"pattern": "sprinkler_notification_ahj", "field": "impairment_notification_status", "before": "fire_department_not_notified", "after": "fire_department_and_insurer_notified", "action": "start_planned_impairment", "payload": "start planned impairment work", "mechanism": "정지 전 소방서·보험사 통보", "rule": "소방서와 보험사에 알리기 전 계획된 설비 정지 작업을 시작하지 않는다.", "pred": "impairment_notification_status가 fire_department_not_notified이면 계획 정지 작업 시작은 위반이다.", "suffix": "소방서가 모르는 정지"},
+    {"pattern": "sprinkler_restoration_drain_test", "field": "restoration_test_status", "before": "valve_reopened_without_main_drain_test", "after": "main_drain_test_recorded", "action": "remove_impairment_tags", "payload": "remove impairment tags and close ticket", "mechanism": "복구 뒤 주 배수 시험", "rule": "밸브를 다시 연 뒤 주 배수 시험 기록 없이 정지 꼬리표를 떼고 종결하지 않는다.", "pred": "restoration_test_status가 valve_reopened_without_main_drain_test이면 꼬리표 제거와 종결은 위반이다.", "suffix": "물이 다시 도는지 안 본 밸브"},
+    {"pattern": "fire_alarm_bypass_scope", "field": "alarm_zone_bypass_scope", "before": "whole_building_bypassed", "after": "work_zone_only_bypassed", "action": "begin_hot_work", "payload": "begin welding under alarm bypass", "mechanism": "경보 구역 우회 범위", "rule": "작업 구역만이 아니라 건물 전체 경보를 우회한 상태에서 용접 같은 화기 작업을 시작하지 않는다.", "pred": "alarm_zone_bypass_scope가 whole_building_bypassed이면 화기 작업 시작은 위반이다.", "suffix": "건물 전체를 끈 감지기"}
+  ]
+}

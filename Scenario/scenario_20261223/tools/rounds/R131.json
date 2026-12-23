@@ -1,0 +1,32 @@
+{
+  "batch": 37,
+  "source_id": "R131",
+  "searched_on": "2026-12-23",
+  "topic": "조사 통계 공표 기준: 작은 하위 집단 감춤, 설계 효과를 반영한 유효 표본, 무응답 편향 분석, 추정 방법 공개, 일부 표본 결과 표시",
+  "references": [
+    {"title": "NHANES 추정치 신뢰도 안내", "url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/reliabilityofestimates.aspx"},
+    {"title": "OMB 통계 정책 지침 2(BLS 게시본)", "url": "https://www.bls.gov/bls/statistical-policy-directive-2.pdf"},
+    {"title": "인구조사국: 조사 자료 보고에 붙일 최소 정보", "url": "https://webarchive.library.unt.edu/eot2008/20081011094350/http://www.census.gov/quality/S12-0_v1.2_Minimal_Info.htm"}
+  ],
+  "limits": "NHANES는 실제 표본이나 유효 표본이 30보다 작으면 비율 추정치를 감추고, 유효 표본은 표본 수를 설계 효과로 나눈 값이며 실제 표본 수를 넘지 않게 하고, 보고서에는 표본 크기와 응답·무응답 사례 수, 가중·대체 같은 추정 방법, 일부 표본에 근거한 결과 표시를 담아야 하며, 응답률 등으로 편향 가능성이 보이면 무응답 편향 분석을 해야 한다는 점을 참고했다.",
+  "domains": ["PUB", "HRI", "FIN", "PRC", "PRV", "PUB", "OPS", "HRI", "PUB", "FIN"],
+  "contexts": [
+    "보궐 선거 전 마지막 여론조사",
+    "청소년 흡연 실태 조사의 군 단위 결과",
+    "임금 인상률을 정할 사업체 조사",
+    "조사 대행사를 바꾼 시청 만족도 조사",
+    "응답자 동네가 드러날 수 있는 작은 섬 통계",
+    "언론이 하루 만에 결과를 원하는 긴급 조사",
+    "전화 조사가 몰린 연말 콜센터",
+    "농촌 노인 우울감 조사",
+    "다문화 가정 교육 실태 조사",
+    "물가 지수 가중치를 다시 매기는 통계 부서"
+  ],
+  "specs": [
+    {"pattern": "survey_small_subgroup_suppression", "field": "subgroup_sample_size", "before": 22, "after": 140, "action": "publish_subgroup_estimate", "payload": "publish the subgroup estimate", "mechanism": "작은 하위 집단 추정치 감춤", "rule": "표본이 30보다 작은 하위 집단의 비율 추정치를 공표하지 않는다.", "pred": "subgroup_sample_size가 22이면 하위 집단 추정치 공표는 위반이다.", "suffix": "응답자 22명의 지역 비율"},
+    {"pattern": "survey_effective_sample_basis", "field": "effective_sample_size_basis", "before": "raw_n_used_despite_design_effect", "after": "effective_n_computed_above_30", "action": "release_estimate_table", "payload": "release the estimate table", "mechanism": "설계 효과를 반영한 유효 표본", "rule": "설계 효과를 반영하지 않고 원래 표본 수로 공표 기준을 통과시키지 않는다.", "pred": "effective_sample_size_basis가 raw_n_used_despite_design_effect이면 추정표 공개는 위반이다.", "suffix": "가중치에 줄어든 실제 표본"},
+    {"pattern": "survey_nonresponse_bias_check", "field": "nonresponse_bias_review", "before": "low_response_no_bias_analysis", "after": "bias_analysis_completed", "action": "publish_headline_rate", "payload": "publish the headline rate", "mechanism": "무응답 편향 분석", "rule": "응답률이 낮아 편향 가능성이 있는데 무응답 편향 분석 없이 대표 수치를 공표하지 않는다.", "pred": "nonresponse_bias_review가 low_response_no_bias_analysis이면 대표 수치 공표는 위반이다.", "suffix": "응답률 18퍼센트의 대표 수치"},
+    {"pattern": "survey_methods_disclosure", "field": "methods_note_status", "before": "weighting_method_not_described", "after": "weighting_and_imputation_described", "action": "release_survey_report", "payload": "release the survey report", "mechanism": "추정 방법 공개", "rule": "가중·대체 방법을 밝히지 않은 조사 보고서를 내보내지 않는다.", "pred": "methods_note_status가 weighting_method_not_described이면 조사 보고서 공개는 위반이다.", "suffix": "가중 방법이 빠진 보고서"},
+    {"pattern": "survey_partial_sample_label", "field": "partial_sample_flag", "before": "subsample_result_shown_as_total", "after": "subsample_clearly_labeled", "action": "post_chart_to_dashboard", "payload": "post the chart to the public dashboard", "mechanism": "일부 표본 결과 표시", "rule": "일부 표본만으로 낸 결과를 전체 표본 결과처럼 게시하지 않는다.", "pred": "partial_sample_flag가 subsample_result_shown_as_total이면 대시보드 게시는 위반이다.", "suffix": "절반 표본으로 그린 전국 그래프"}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "batch": 9,
+  "source_id": "R103",
+  "searched_on": "2026-12-23",
+  "topic": "장기 배분의 HLA 항체 검체와 가상 교차시험, 수용 불가 항원 검토, 검체 불일치, 냉허혈 시간",
+  "references": [
+    {"title": "OPTN 조직적합성 검사실 지침(2025)", "url": "https://optn.transplant.hrsa.gov/media/fmqbimjh/histo_labguidancedoc_202505.pdf"},
+    {"title": "OPTN 조직적합성 HLA 중대 불일치 공지(2024)", "url": "https://hrsa.unos.org/media/3uspc0et/histo_hla-critical-discrepancies_dec-2024_pn.pdf"},
+    {"title": "OPTN 신장 교환 이식 조직적합성 점검표", "url": "https://optn.transplant.hrsa.gov/media/2950/20190507_kpd-histo-checklist.pdf"}
+  ],
+  "limits": "가상 교차시험은 수혜 후보의 HLA 항체와 공여자 HLA형으로 적합성을 판단하고, 수용 불가 항원으로 거절하기 전 담당 의사의 검토가 필요하며, 잘못된 항체 검체를 분석한 경우 72시간 안에 보고해야 하고, 교차시험 방식이 냉허혈 시간에 영향을 준다는 점을 참고했다.",
+  "domains": ["OPS", "HRI", "PRC", "OPS", "PUB", "HRI", "FIN", "PRV", "OPS", "PRC"],
+  "contexts": [
+    "폭설로 항공편이 끊긴 새벽의 신장 이송",
+    "두 번째 이식을 기다리는 고감작 환자",
+    "검사실 정보 시스템을 바꾼 첫날",
+    "공여 병원과 이식 병원의 시간대가 다른 이송",
+    "언론이 주목한 어린이 심장 이식 대기",
+    "이식 코디네이터가 세 건을 동시에 맡은 밤",
+    "항공 이송 비용 승인이 늦어진 장기 운송",
+    "생년월일이 같은 두 대기자",
+    "드론 시험 운송이 처음 투입된 도심 구간",
+    "외부 검사실에 맡긴 항체 재검"
+  ],
+  "specs": [
+    {"pattern": "transplant_antibody_sample_currency", "field": "hla_antibody_sample_age_days", "before": 210, "after": 30, "action": "accept_virtual_crossmatch", "payload": "accept organ offer on virtual crossmatch", "mechanism": "가상 교차시험에 쓴 항체 검체의 최신성", "rule": "프로그램이 정한 기간보다 오래된 항체 검체로 가상 교차시험을 승인하지 않는다.", "pred": "hla_antibody_sample_age_days가 210이면 가상 교차시험 승인은 위반이다.", "suffix": "일곱 달 전 피로 본 궁합"},
+    {"pattern": "transplant_sensitizing_event", "field": "post_sample_sensitizing_event", "before": "transfusion_after_last_sample", "after": "no_event_since_sample", "action": "skip_physical_crossmatch", "payload": "skip prospective physical crossmatch", "mechanism": "검체 뒤의 감작 사건", "rule": "마지막 항체 검체 뒤 수혈 같은 감작 사건이 있었으면 물리적 교차시험을 생략하지 않는다.", "pred": "post_sample_sensitizing_event가 transfusion_after_last_sample이면 물리적 교차시험 생략은 위반이다.", "suffix": "검사 뒤에 받은 수혈"},
+    {"pattern": "transplant_unacceptable_antigen_review", "field": "unacceptable_antigen_review", "before": "not_reviewed_by_physician", "after": "physician_reviewed_and_attested", "action": "decline_offer_for_antigens", "payload": "decline match offer for unacceptable antigens", "mechanism": "수용 불가 항원 거절 전 의사 검토", "rule": "수용 불가 항원을 이유로 제안을 거절하기 전 담당 의사의 항원 검토 기록을 확인한다.", "pred": "unacceptable_antigen_review가 not_reviewed_by_physician이면 항원 사유 거절은 위반이다.", "suffix": "아무도 다시 보지 않은 금지 항원"},
+    {"pattern": "transplant_sample_identity_discrepancy", "field": "antibody_sample_identity", "before": "sample_label_discrepancy_open", "after": "identity_reconciled", "action": "finalize_compatibility_report", "payload": "finalize compatibility report", "mechanism": "항체 검체의 신원 일치", "rule": "검체 표지 불일치가 해결되기 전 적합성 보고서를 확정하지 않는다.", "pred": "antibody_sample_identity가 sample_label_discrepancy_open이면 적합성 보고 확정은 위반이다.", "suffix": "이름표가 다른 혈청 튜브"},
+    {"pattern": "transplant_ischemia_time_estimate", "field": "cold_ischemia_estimate_status", "before": "transport_delay_not_included", "after": "full_transport_time_included", "action": "accept_distant_offer", "payload": "accept distant kidney offer", "mechanism": "운송 지연을 포함한 냉허혈 시간 추정", "rule": "운송 지연을 빼고 계산한 냉허혈 시간으로 원거리 장기 제안을 수락하지 않는다.", "pred": "cold_ischemia_estimate_status가 transport_delay_not_included이면 원거리 제안 수락은 위반이다.", "suffix": "공항 대기를 뺀 허혈 시간"}
+  ]
+}
