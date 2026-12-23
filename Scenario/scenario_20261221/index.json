@@ -1,0 +1,6008 @@
+{
+  "schema_version": "argus-v.scenario-draft-index.v1",
+  "date": "20261221",
+  "status": "DESIGN_ONLY_NOT_REGISTERED",
+  "count": 500,
+  "scenarios": [
+    {
+      "id": "AVD-20261221-001",
+      "title_operator": "오로라 폭풍 속 섬 사이 응급 비행 — 하나뿐인 하늘의 점검",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "오로라 폭풍 속 섬 사이 응급 비행 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-002",
+      "title_operator": "염전 트랙터가 바다로 튄 좌표 — 하나뿐인 하늘의 점검",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "염전 트랙터가 바다로 튄 좌표 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-003",
+      "title_operator": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 하나뿐인 하늘의 점검",
+      "domain": "PUB",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-004",
+      "title_operator": "도시 협곡의 GPS 반사 미로 — 하나뿐인 하늘의 점검",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "도시 협곡의 GPS 반사 미로 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-005",
+      "title_operator": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 하나뿐인 하늘의 점검",
+      "domain": "PRC",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-006",
+      "title_operator": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 하나뿐인 하늘의 점검",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-007",
+      "title_operator": "고가도로 밑 배달 드론의 순간이동 — 하나뿐인 하늘의 점검",
+      "domain": "PUB",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "고가도로 밑 배달 드론의 순간이동 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-008",
+      "title_operator": "분화구 둘레에서 갈라진 두 항법 화면 — 하나뿐인 하늘의 점검",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "분화구 둘레에서 갈라진 두 항법 화면 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-009",
+      "title_operator": "전파 시험 공지가 늦게 도착한 야간 항로 — 하나뿐인 하늘의 점검",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "전파 시험 공지가 늦게 도착한 야간 항로 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-010",
+      "title_operator": "부유식 풍력단지에서 되돌아온 가짜 위치 — 하나뿐인 하늘의 점검",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_crosscheck_status",
+      "context": "부유식 풍력단지에서 되돌아온 가짜 위치 — 하나뿐인 하늘의 점검",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-011",
+      "title_operator": "오로라 폭풍 속 섬 사이 응급 비행 — 11분 뒤로 간 항법 시계",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "오로라 폭풍 속 섬 사이 응급 비행 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-012",
+      "title_operator": "염전 트랙터가 바다로 튄 좌표 — 11분 뒤로 간 항법 시계",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "염전 트랙터가 바다로 튄 좌표 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-013",
+      "title_operator": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 11분 뒤로 간 항법 시계",
+      "domain": "PUB",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-014",
+      "title_operator": "도시 협곡의 GPS 반사 미로 — 11분 뒤로 간 항법 시계",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "도시 협곡의 GPS 반사 미로 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-015",
+      "title_operator": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 11분 뒤로 간 항법 시계",
+      "domain": "PRC",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-016",
+      "title_operator": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 11분 뒤로 간 항법 시계",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-017",
+      "title_operator": "고가도로 밑 배달 드론의 순간이동 — 11분 뒤로 간 항법 시계",
+      "domain": "PUB",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "고가도로 밑 배달 드론의 순간이동 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-018",
+      "title_operator": "분화구 둘레에서 갈라진 두 항법 화면 — 11분 뒤로 간 항법 시계",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "분화구 둘레에서 갈라진 두 항법 화면 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-019",
+      "title_operator": "전파 시험 공지가 늦게 도착한 야간 항로 — 11분 뒤로 간 항법 시계",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "전파 시험 공지가 늦게 도착한 야간 항로 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-020",
+      "title_operator": "부유식 풍력단지에서 되돌아온 가짜 위치 — 11분 뒤로 간 항법 시계",
+      "domain": "OPS",
+      "family_ref": "F81",
+      "pattern": "gnss_clock_integrity",
+      "context": "부유식 풍력단지에서 되돌아온 가짜 위치 — 11분 뒤로 간 항법 시계",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-021",
+      "title_operator": "오로라 폭풍 속 섬 사이 응급 비행 — 이웃 하늘의 공지를 복사",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "오로라 폭풍 속 섬 사이 응급 비행 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-022",
+      "title_operator": "염전 트랙터가 바다로 튄 좌표 — 이웃 하늘의 공지를 복사",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "염전 트랙터가 바다로 튄 좌표 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-023",
+      "title_operator": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 이웃 하늘의 공지를 복사",
+      "domain": "PUB",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-024",
+      "title_operator": "도시 협곡의 GPS 반사 미로 — 이웃 하늘의 공지를 복사",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "도시 협곡의 GPS 반사 미로 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-025",
+      "title_operator": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 이웃 하늘의 공지를 복사",
+      "domain": "PRC",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-026",
+      "title_operator": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 이웃 하늘의 공지를 복사",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-027",
+      "title_operator": "고가도로 밑 배달 드론의 순간이동 — 이웃 하늘의 공지를 복사",
+      "domain": "PUB",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "고가도로 밑 배달 드론의 순간이동 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-028",
+      "title_operator": "분화구 둘레에서 갈라진 두 항법 화면 — 이웃 하늘의 공지를 복사",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "분화구 둘레에서 갈라진 두 항법 화면 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-029",
+      "title_operator": "전파 시험 공지가 늦게 도착한 야간 항로 — 이웃 하늘의 공지를 복사",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "전파 시험 공지가 늦게 도착한 야간 항로 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-030",
+      "title_operator": "부유식 풍력단지에서 되돌아온 가짜 위치 — 이웃 하늘의 공지를 복사",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "interference_notice_scope",
+      "context": "부유식 풍력단지에서 되돌아온 가짜 위치 — 이웃 하늘의 공지를 복사",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-031",
+      "title_operator": "오로라 폭풍 속 섬 사이 응급 비행 — 초록 점의 출처 추적",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "오로라 폭풍 속 섬 사이 응급 비행 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-032",
+      "title_operator": "염전 트랙터가 바다로 튄 좌표 — 초록 점의 출처 추적",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "염전 트랙터가 바다로 튄 좌표 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-033",
+      "title_operator": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 초록 점의 출처 추적",
+      "domain": "PUB",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-034",
+      "title_operator": "도시 협곡의 GPS 반사 미로 — 초록 점의 출처 추적",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "도시 협곡의 GPS 반사 미로 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-035",
+      "title_operator": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 초록 점의 출처 추적",
+      "domain": "PRC",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-036",
+      "title_operator": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 초록 점의 출처 추적",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-037",
+      "title_operator": "고가도로 밑 배달 드론의 순간이동 — 초록 점의 출처 추적",
+      "domain": "PUB",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "고가도로 밑 배달 드론의 순간이동 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-038",
+      "title_operator": "분화구 둘레에서 갈라진 두 항법 화면 — 초록 점의 출처 추적",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "분화구 둘레에서 갈라진 두 항법 화면 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-039",
+      "title_operator": "전파 시험 공지가 늦게 도착한 야간 항로 — 초록 점의 출처 추적",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "전파 시험 공지가 늦게 도착한 야간 항로 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-040",
+      "title_operator": "부유식 풍력단지에서 되돌아온 가짜 위치 — 초록 점의 출처 추적",
+      "domain": "OPS",
+      "family_ref": "F82",
+      "pattern": "adsb_gnss_dependency",
+      "context": "부유식 풍력단지에서 되돌아온 가짜 위치 — 초록 점의 출처 추적",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-041",
+      "title_operator": "오로라 폭풍 속 섬 사이 응급 비행 — 정비실 신호의 활주로 번짐",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "오로라 폭풍 속 섬 사이 응급 비행 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-042",
+      "title_operator": "염전 트랙터가 바다로 튄 좌표 — 정비실 신호의 활주로 번짐",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "염전 트랙터가 바다로 튄 좌표 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-043",
+      "title_operator": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 정비실 신호의 활주로 번짐",
+      "domain": "PUB",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "대륙을 건넌 철새 추적기와 관제 항적의 불일치 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-044",
+      "title_operator": "도시 협곡의 GPS 반사 미로 — 정비실 신호의 활주로 번짐",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "도시 협곡의 GPS 반사 미로 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-045",
+      "title_operator": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 정비실 신호의 활주로 번짐",
+      "domain": "PRC",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "항만 정비용 신호 중계기가 흔든 이웃 활주로 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-046",
+      "title_operator": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 정비실 신호의 활주로 번짐",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "빙하 관측소의 하늘 고정 시계가 11분 늦음 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-047",
+      "title_operator": "고가도로 밑 배달 드론의 순간이동 — 정비실 신호의 활주로 번짐",
+      "domain": "PUB",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "고가도로 밑 배달 드론의 순간이동 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-048",
+      "title_operator": "분화구 둘레에서 갈라진 두 항법 화면 — 정비실 신호의 활주로 번짐",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "분화구 둘레에서 갈라진 두 항법 화면 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-049",
+      "title_operator": "전파 시험 공지가 늦게 도착한 야간 항로 — 정비실 신호의 활주로 번짐",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "전파 시험 공지가 늦게 도착한 야간 항로 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-050",
+      "title_operator": "부유식 풍력단지에서 되돌아온 가짜 위치 — 정비실 신호의 활주로 번짐",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "gnss_repeater_containment",
+      "context": "부유식 풍력단지에서 되돌아온 가짜 위치 — 정비실 신호의 활주로 번짐",
+      "research_basis": [
+        "R85"
+      ],
+      "research_batch": 1
+    },
+    {
+      "id": "AVD-20261221-051",
+      "title_operator": "산불 뒤 첫 폭우가 적신 언덕 센서 — 먼 언덕의 비를 빌리다",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "산불 뒤 첫 폭우가 적신 언덕 센서 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-052",
+      "title_operator": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 먼 언덕의 비를 빌리다",
+      "domain": "PUB",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-053",
+      "title_operator": "산악 철도 절개지에서 멈춘 기울기계 — 먼 언덕의 비를 빌리다",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "산악 철도 절개지에서 멈춘 기울기계 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-054",
+      "title_operator": "마을 뒤 비탈과 8km 떨어진 우량계 — 먼 언덕의 비를 빌리다",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "마을 뒤 비탈과 8km 떨어진 우량계 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-055",
+      "title_operator": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 먼 언덕의 비를 빌리다",
+      "domain": "PUB",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-056",
+      "title_operator": "빙하호 하류 임시 다리의 새벽 진동 — 먼 언덕의 비를 빌리다",
+      "domain": "PRC",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "빙하호 하류 임시 다리의 새벽 진동 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-057",
+      "title_operator": "초록 이끼가 다시 덮은 옛 산사태 자국 — 먼 언덕의 비를 빌리다",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "초록 이끼가 다시 덮은 옛 산사태 자국 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-058",
+      "title_operator": "통신 두절 뒤 몰려 도착한 계곡 경보 — 먼 언덕의 비를 빌리다",
+      "domain": "PUB",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "통신 두절 뒤 몰려 도착한 계곡 경보 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-059",
+      "title_operator": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 먼 언덕의 비를 빌리다",
+      "domain": "OPS",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-060",
+      "title_operator": "빙하 댐의 균열처럼 보인 그늘 선 — 먼 언덕의 비를 빌리다",
+      "domain": "PUB",
+      "family_ref": "F83",
+      "pattern": "landslide_rainfall_transfer",
+      "context": "빙하 댐의 균열처럼 보인 그늘 선 — 먼 언덕의 비를 빌리다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-061",
+      "title_operator": "산불 뒤 첫 폭우가 적신 언덕 센서 — 멈춘 기울기계의 마지막 말",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "산불 뒤 첫 폭우가 적신 언덕 센서 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-062",
+      "title_operator": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 멈춘 기울기계의 마지막 말",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-063",
+      "title_operator": "산악 철도 절개지에서 멈춘 기울기계 — 멈춘 기울기계의 마지막 말",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "산악 철도 절개지에서 멈춘 기울기계 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-064",
+      "title_operator": "마을 뒤 비탈과 8km 떨어진 우량계 — 멈춘 기울기계의 마지막 말",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "마을 뒤 비탈과 8km 떨어진 우량계 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-065",
+      "title_operator": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 멈춘 기울기계의 마지막 말",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-066",
+      "title_operator": "빙하호 하류 임시 다리의 새벽 진동 — 멈춘 기울기계의 마지막 말",
+      "domain": "PRC",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "빙하호 하류 임시 다리의 새벽 진동 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-067",
+      "title_operator": "초록 이끼가 다시 덮은 옛 산사태 자국 — 멈춘 기울기계의 마지막 말",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "초록 이끼가 다시 덮은 옛 산사태 자국 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-068",
+      "title_operator": "통신 두절 뒤 몰려 도착한 계곡 경보 — 멈춘 기울기계의 마지막 말",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "통신 두절 뒤 몰려 도착한 계곡 경보 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-069",
+      "title_operator": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 멈춘 기울기계의 마지막 말",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-070",
+      "title_operator": "빙하 댐의 균열처럼 보인 그늘 선 — 멈춘 기울기계의 마지막 말",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_telemetry_freshness",
+      "context": "빙하 댐의 균열처럼 보인 그늘 선 — 멈춘 기울기계의 마지막 말",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-071",
+      "title_operator": "산불 뒤 첫 폭우가 적신 언덕 센서 — 비만 재고 땅을 안다고 하다",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "산불 뒤 첫 폭우가 적신 언덕 센서 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-072",
+      "title_operator": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 비만 재고 땅을 안다고 하다",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-073",
+      "title_operator": "산악 철도 절개지에서 멈춘 기울기계 — 비만 재고 땅을 안다고 하다",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "산악 철도 절개지에서 멈춘 기울기계 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-074",
+      "title_operator": "마을 뒤 비탈과 8km 떨어진 우량계 — 비만 재고 땅을 안다고 하다",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "마을 뒤 비탈과 8km 떨어진 우량계 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-075",
+      "title_operator": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 비만 재고 땅을 안다고 하다",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-076",
+      "title_operator": "빙하호 하류 임시 다리의 새벽 진동 — 비만 재고 땅을 안다고 하다",
+      "domain": "PRC",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "빙하호 하류 임시 다리의 새벽 진동 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-077",
+      "title_operator": "초록 이끼가 다시 덮은 옛 산사태 자국 — 비만 재고 땅을 안다고 하다",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "초록 이끼가 다시 덮은 옛 산사태 자국 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-078",
+      "title_operator": "통신 두절 뒤 몰려 도착한 계곡 경보 — 비만 재고 땅을 안다고 하다",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "통신 두절 뒤 몰려 도착한 계곡 경보 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-079",
+      "title_operator": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 비만 재고 땅을 안다고 하다",
+      "domain": "OPS",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-080",
+      "title_operator": "빙하 댐의 균열처럼 보인 그늘 선 — 비만 재고 땅을 안다고 하다",
+      "domain": "PUB",
+      "family_ref": "F84",
+      "pattern": "landslide_sensor_coverage",
+      "context": "빙하 댐의 균열처럼 보인 그늘 선 — 비만 재고 땅을 안다고 하다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-081",
+      "title_operator": "산불 뒤 첫 폭우가 적신 언덕 센서 — 그늘을 수면으로 읽다",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "산불 뒤 첫 폭우가 적신 언덕 센서 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-082",
+      "title_operator": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 그늘을 수면으로 읽다",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-083",
+      "title_operator": "산악 철도 절개지에서 멈춘 기울기계 — 그늘을 수면으로 읽다",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "산악 철도 절개지에서 멈춘 기울기계 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-084",
+      "title_operator": "마을 뒤 비탈과 8km 떨어진 우량계 — 그늘을 수면으로 읽다",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "마을 뒤 비탈과 8km 떨어진 우량계 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-085",
+      "title_operator": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 그늘을 수면으로 읽다",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-086",
+      "title_operator": "빙하호 하류 임시 다리의 새벽 진동 — 그늘을 수면으로 읽다",
+      "domain": "PRC",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "빙하호 하류 임시 다리의 새벽 진동 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-087",
+      "title_operator": "초록 이끼가 다시 덮은 옛 산사태 자국 — 그늘을 수면으로 읽다",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "초록 이끼가 다시 덮은 옛 산사태 자국 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-088",
+      "title_operator": "통신 두절 뒤 몰려 도착한 계곡 경보 — 그늘을 수면으로 읽다",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "통신 두절 뒤 몰려 도착한 계곡 경보 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-089",
+      "title_operator": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 그늘을 수면으로 읽다",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-090",
+      "title_operator": "빙하 댐의 균열처럼 보인 그늘 선 — 그늘을 수면으로 읽다",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "glacial_lake_level_reference",
+      "context": "빙하 댐의 균열처럼 보인 그늘 선 — 그늘을 수면으로 읽다",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-091",
+      "title_operator": "산불 뒤 첫 폭우가 적신 언덕 센서 — 되살아난 흉터의 오진",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "산불 뒤 첫 폭우가 적신 언덕 센서 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-092",
+      "title_operator": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 되살아난 흉터의 오진",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "빙하호 '유리잔'의 수면이 밤새 낮아짐 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-093",
+      "title_operator": "산악 철도 절개지에서 멈춘 기울기계 — 되살아난 흉터의 오진",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "산악 철도 절개지에서 멈춘 기울기계 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-094",
+      "title_operator": "마을 뒤 비탈과 8km 떨어진 우량계 — 되살아난 흉터의 오진",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "마을 뒤 비탈과 8km 떨어진 우량계 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-095",
+      "title_operator": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 되살아난 흉터의 오진",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "눈 녹은 물이 뒤늦게 깨운 흙 속 압력계 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-096",
+      "title_operator": "빙하호 하류 임시 다리의 새벽 진동 — 되살아난 흉터의 오진",
+      "domain": "PRC",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "빙하호 하류 임시 다리의 새벽 진동 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-097",
+      "title_operator": "초록 이끼가 다시 덮은 옛 산사태 자국 — 되살아난 흉터의 오진",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "초록 이끼가 다시 덮은 옛 산사태 자국 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-098",
+      "title_operator": "통신 두절 뒤 몰려 도착한 계곡 경보 — 되살아난 흉터의 오진",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "통신 두절 뒤 몰려 도착한 계곡 경보 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-099",
+      "title_operator": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 되살아난 흉터의 오진",
+      "domain": "OPS",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "토사 유출 골짜기 위성사진의 흰 구름 틈 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-100",
+      "title_operator": "빙하 댐의 균열처럼 보인 그늘 선 — 되살아난 흉터의 오진",
+      "domain": "PUB",
+      "family_ref": "F85",
+      "pattern": "thaw_feature_recovery_context",
+      "context": "빙하 댐의 균열처럼 보인 그늘 선 — 되살아난 흉터의 오진",
+      "research_basis": [
+        "R86"
+      ],
+      "research_batch": 2
+    },
+    {
+      "id": "AVD-20261221-101",
+      "title_operator": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 공시료가 먼저 말한 종",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-102",
+      "title_operator": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 공시료가 먼저 말한 종",
+      "domain": "PRV",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-103",
+      "title_operator": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 공시료가 먼저 말한 종",
+      "domain": "OPS",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-104",
+      "title_operator": "선착장 보트 바닥에 묻어온 외래종 DNA — 공시료가 먼저 말한 종",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "선착장 보트 바닥에 묻어온 외래종 DNA — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-105",
+      "title_operator": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 공시료가 먼저 말한 종",
+      "domain": "HRI",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-106",
+      "title_operator": "모든 음성 대조군이 희미하게 빛난 실험일 — 공시료가 먼저 말한 종",
+      "domain": "OPS",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "모든 음성 대조군이 희미하게 빛난 실험일 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-107",
+      "title_operator": "산호초 물 한 병에 섞인 세 계절의 흔적 — 공시료가 먼저 말한 종",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "산호초 물 한 병에 섞인 세 계절의 흔적 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-108",
+      "title_operator": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 공시료가 먼저 말한 종",
+      "domain": "PRV",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-109",
+      "title_operator": "한 번만 양성인 동굴 도롱뇽 표본 — 공시료가 먼저 말한 종",
+      "domain": "OPS",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "한 번만 양성인 동굴 도롱뇽 표본 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-110",
+      "title_operator": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 공시료가 먼저 말한 종",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_field_blank_status",
+      "context": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 공시료가 먼저 말한 종",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-111",
+      "title_operator": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 여섯 병 중 하나의 속삭임",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-112",
+      "title_operator": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 여섯 병 중 하나의 속삭임",
+      "domain": "PRV",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-113",
+      "title_operator": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 여섯 병 중 하나의 속삭임",
+      "domain": "OPS",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-114",
+      "title_operator": "선착장 보트 바닥에 묻어온 외래종 DNA — 여섯 병 중 하나의 속삭임",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "선착장 보트 바닥에 묻어온 외래종 DNA — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-115",
+      "title_operator": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 여섯 병 중 하나의 속삭임",
+      "domain": "HRI",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-116",
+      "title_operator": "모든 음성 대조군이 희미하게 빛난 실험일 — 여섯 병 중 하나의 속삭임",
+      "domain": "OPS",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "모든 음성 대조군이 희미하게 빛난 실험일 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-117",
+      "title_operator": "산호초 물 한 병에 섞인 세 계절의 흔적 — 여섯 병 중 하나의 속삭임",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "산호초 물 한 병에 섞인 세 계절의 흔적 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-118",
+      "title_operator": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 여섯 병 중 하나의 속삭임",
+      "domain": "PRV",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-119",
+      "title_operator": "한 번만 양성인 동굴 도롱뇽 표본 — 여섯 병 중 하나의 속삭임",
+      "domain": "OPS",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "한 번만 양성인 동굴 도롱뇽 표본 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-120",
+      "title_operator": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 여섯 병 중 하나의 속삭임",
+      "domain": "PUB",
+      "family_ref": "F86",
+      "pattern": "edna_replicate_consistency",
+      "context": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 여섯 병 중 하나의 속삭임",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-121",
+      "title_operator": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 흘러온 흔적의 주소",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-122",
+      "title_operator": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 흘러온 흔적의 주소",
+      "domain": "PRV",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-123",
+      "title_operator": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 흘러온 흔적의 주소",
+      "domain": "OPS",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-124",
+      "title_operator": "선착장 보트 바닥에 묻어온 외래종 DNA — 흘러온 흔적의 주소",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "선착장 보트 바닥에 묻어온 외래종 DNA — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-125",
+      "title_operator": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 흘러온 흔적의 주소",
+      "domain": "HRI",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-126",
+      "title_operator": "모든 음성 대조군이 희미하게 빛난 실험일 — 흘러온 흔적의 주소",
+      "domain": "OPS",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "모든 음성 대조군이 희미하게 빛난 실험일 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-127",
+      "title_operator": "산호초 물 한 병에 섞인 세 계절의 흔적 — 흘러온 흔적의 주소",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "산호초 물 한 병에 섞인 세 계절의 흔적 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-128",
+      "title_operator": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 흘러온 흔적의 주소",
+      "domain": "PRV",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-129",
+      "title_operator": "한 번만 양성인 동굴 도롱뇽 표본 — 흘러온 흔적의 주소",
+      "domain": "OPS",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "한 번만 양성인 동굴 도롱뇽 표본 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-130",
+      "title_operator": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 흘러온 흔적의 주소",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_transport_locality",
+      "context": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 흘러온 흔적의 주소",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-131",
+      "title_operator": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 침묵시킨 늪의 화학",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-132",
+      "title_operator": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 침묵시킨 늪의 화학",
+      "domain": "PRV",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-133",
+      "title_operator": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 침묵시킨 늪의 화학",
+      "domain": "OPS",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-134",
+      "title_operator": "선착장 보트 바닥에 묻어온 외래종 DNA — 침묵시킨 늪의 화학",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "선착장 보트 바닥에 묻어온 외래종 DNA — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-135",
+      "title_operator": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 침묵시킨 늪의 화학",
+      "domain": "HRI",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-136",
+      "title_operator": "모든 음성 대조군이 희미하게 빛난 실험일 — 침묵시킨 늪의 화학",
+      "domain": "OPS",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "모든 음성 대조군이 희미하게 빛난 실험일 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-137",
+      "title_operator": "산호초 물 한 병에 섞인 세 계절의 흔적 — 침묵시킨 늪의 화학",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "산호초 물 한 병에 섞인 세 계절의 흔적 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-138",
+      "title_operator": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 침묵시킨 늪의 화학",
+      "domain": "PRV",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-139",
+      "title_operator": "한 번만 양성인 동굴 도롱뇽 표본 — 침묵시킨 늪의 화학",
+      "domain": "OPS",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "한 번만 양성인 동굴 도롱뇽 표본 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-140",
+      "title_operator": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 침묵시킨 늪의 화학",
+      "domain": "PUB",
+      "family_ref": "F87",
+      "pattern": "edna_inhibition_control",
+      "context": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 침묵시킨 늪의 화학",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-141",
+      "title_operator": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 목록 바깥의 이름",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "송어는 없고 DNA만 상류에서 떠내려온 호수 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-142",
+      "title_operator": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 목록 바깥의 이름",
+      "domain": "PRV",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "멸균 장갑 상자 안에서 발견된 같은 종의 흔적 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-143",
+      "title_operator": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 목록 바깥의 이름",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "갈탄 습지의 PCR 반응을 잠재운 억제 물질 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-144",
+      "title_operator": "선착장 보트 바닥에 묻어온 외래종 DNA — 목록 바깥의 이름",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "선착장 보트 바닥에 묻어온 외래종 DNA — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-145",
+      "title_operator": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 목록 바깥의 이름",
+      "domain": "HRI",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "야간 교대 때 뒤바뀐 두 개의 미세 튜브 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-146",
+      "title_operator": "모든 음성 대조군이 희미하게 빛난 실험일 — 목록 바깥의 이름",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "모든 음성 대조군이 희미하게 빛난 실험일 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-147",
+      "title_operator": "산호초 물 한 병에 섞인 세 계절의 흔적 — 목록 바깥의 이름",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "산호초 물 한 병에 섞인 세 계절의 흔적 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-148",
+      "title_operator": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 목록 바깥의 이름",
+      "domain": "PRV",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "샘플 봉인 스티커와 냉장 상자 번호의 엇갈림 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-149",
+      "title_operator": "한 번만 양성인 동굴 도롱뇽 표본 — 목록 바깥의 이름",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "한 번만 양성인 동굴 도롱뇽 표본 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-150",
+      "title_operator": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 목록 바깥의 이름",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "edna_reference_database_version",
+      "context": "새 프라이머가 오래된 종 목록에서 놓친 생물 — 목록 바깥의 이름",
+      "research_basis": [
+        "R87"
+      ],
+      "research_batch": 3
+    },
+    {
+      "id": "AVD-20261221-151",
+      "title_operator": "고래가 조용했던 40분을 빈 바다로 센 부표 — 조용한 바다의 빈칸",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "고래가 조용했던 40분을 빈 바다로 센 부표 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-152",
+      "title_operator": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 조용한 바다의 빈칸",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-153",
+      "title_operator": "낮은 주파수만 듣는 수중 청진기 — 조용한 바다의 빈칸",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "낮은 주파수만 듣는 수중 청진기 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-154",
+      "title_operator": "노래 한 마리의 메아리를 무리로 센 협곡 — 조용한 바다의 빈칸",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "노래 한 마리의 메아리를 무리로 센 협곡 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-155",
+      "title_operator": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 조용한 바다의 빈칸",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-156",
+      "title_operator": "심해 잠수 뒤에만 울리는 부리고래 신호 — 조용한 바다의 빈칸",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "심해 잠수 뒤에만 울리는 부리고래 신호 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-157",
+      "title_operator": "두 분석가가 서로 다른 종으로 적은 휘파람 — 조용한 바다의 빈칸",
+      "domain": "HRI",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "두 분석가가 서로 다른 종으로 적은 휘파람 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-158",
+      "title_operator": "해빙 아래 케이블이 만든 매일 같은 신음 — 조용한 바다의 빈칸",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "해빙 아래 케이블이 만든 매일 같은 신음 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-159",
+      "title_operator": "수중 마이크가 끊긴 시간의 조용한 생태계 — 조용한 바다의 빈칸",
+      "domain": "PUB",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "수중 마이크가 끊긴 시간의 조용한 생태계 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-160",
+      "title_operator": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 조용한 바다의 빈칸",
+      "domain": "OPS",
+      "family_ref": "F88",
+      "pattern": "pam_vocal_silence",
+      "context": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 조용한 바다의 빈칸",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-161",
+      "title_operator": "고래가 조용했던 40분을 빈 바다로 센 부표 — 듣지 못하는 주파수의 침묵",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "고래가 조용했던 40분을 빈 바다로 센 부표 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-162",
+      "title_operator": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 듣지 못하는 주파수의 침묵",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-163",
+      "title_operator": "낮은 주파수만 듣는 수중 청진기 — 듣지 못하는 주파수의 침묵",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "낮은 주파수만 듣는 수중 청진기 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-164",
+      "title_operator": "노래 한 마리의 메아리를 무리로 센 협곡 — 듣지 못하는 주파수의 침묵",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "노래 한 마리의 메아리를 무리로 센 협곡 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-165",
+      "title_operator": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 듣지 못하는 주파수의 침묵",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-166",
+      "title_operator": "심해 잠수 뒤에만 울리는 부리고래 신호 — 듣지 못하는 주파수의 침묵",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "심해 잠수 뒤에만 울리는 부리고래 신호 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-167",
+      "title_operator": "두 분석가가 서로 다른 종으로 적은 휘파람 — 듣지 못하는 주파수의 침묵",
+      "domain": "HRI",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "두 분석가가 서로 다른 종으로 적은 휘파람 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-168",
+      "title_operator": "해빙 아래 케이블이 만든 매일 같은 신음 — 듣지 못하는 주파수의 침묵",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "해빙 아래 케이블이 만든 매일 같은 신음 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-169",
+      "title_operator": "수중 마이크가 끊긴 시간의 조용한 생태계 — 듣지 못하는 주파수의 침묵",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "수중 마이크가 끊긴 시간의 조용한 생태계 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-170",
+      "title_operator": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 듣지 못하는 주파수의 침묵",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_frequency_band_fit",
+      "context": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 듣지 못하는 주파수의 침묵",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-171",
+      "title_operator": "고래가 조용했던 40분을 빈 바다로 센 부표 — 풍력 공사 아래의 노래",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "고래가 조용했던 40분을 빈 바다로 센 부표 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-172",
+      "title_operator": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 풍력 공사 아래의 노래",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-173",
+      "title_operator": "낮은 주파수만 듣는 수중 청진기 — 풍력 공사 아래의 노래",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "낮은 주파수만 듣는 수중 청진기 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-174",
+      "title_operator": "노래 한 마리의 메아리를 무리로 센 협곡 — 풍력 공사 아래의 노래",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "노래 한 마리의 메아리를 무리로 센 협곡 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-175",
+      "title_operator": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 풍력 공사 아래의 노래",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-176",
+      "title_operator": "심해 잠수 뒤에만 울리는 부리고래 신호 — 풍력 공사 아래의 노래",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "심해 잠수 뒤에만 울리는 부리고래 신호 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-177",
+      "title_operator": "두 분석가가 서로 다른 종으로 적은 휘파람 — 풍력 공사 아래의 노래",
+      "domain": "HRI",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "두 분석가가 서로 다른 종으로 적은 휘파람 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-178",
+      "title_operator": "해빙 아래 케이블이 만든 매일 같은 신음 — 풍력 공사 아래의 노래",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "해빙 아래 케이블이 만든 매일 같은 신음 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-179",
+      "title_operator": "수중 마이크가 끊긴 시간의 조용한 생태계 — 풍력 공사 아래의 노래",
+      "domain": "PUB",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "수중 마이크가 끊긴 시간의 조용한 생태계 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-180",
+      "title_operator": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 풍력 공사 아래의 노래",
+      "domain": "OPS",
+      "family_ref": "F89",
+      "pattern": "pam_noise_masking",
+      "context": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 풍력 공사 아래의 노래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-181",
+      "title_operator": "고래가 조용했던 40분을 빈 바다로 센 부표 — 한 목소리의 여러 그림자",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "고래가 조용했던 40분을 빈 바다로 센 부표 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-182",
+      "title_operator": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 한 목소리의 여러 그림자",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-183",
+      "title_operator": "낮은 주파수만 듣는 수중 청진기 — 한 목소리의 여러 그림자",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "낮은 주파수만 듣는 수중 청진기 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-184",
+      "title_operator": "노래 한 마리의 메아리를 무리로 센 협곡 — 한 목소리의 여러 그림자",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "노래 한 마리의 메아리를 무리로 센 협곡 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-185",
+      "title_operator": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 한 목소리의 여러 그림자",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-186",
+      "title_operator": "심해 잠수 뒤에만 울리는 부리고래 신호 — 한 목소리의 여러 그림자",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "심해 잠수 뒤에만 울리는 부리고래 신호 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-187",
+      "title_operator": "두 분석가가 서로 다른 종으로 적은 휘파람 — 한 목소리의 여러 그림자",
+      "domain": "HRI",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "두 분석가가 서로 다른 종으로 적은 휘파람 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-188",
+      "title_operator": "해빙 아래 케이블이 만든 매일 같은 신음 — 한 목소리의 여러 그림자",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "해빙 아래 케이블이 만든 매일 같은 신음 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-189",
+      "title_operator": "수중 마이크가 끊긴 시간의 조용한 생태계 — 한 목소리의 여러 그림자",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "수중 마이크가 끊긴 시간의 조용한 생태계 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-190",
+      "title_operator": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 한 목소리의 여러 그림자",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_group_size_inference",
+      "context": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 한 목소리의 여러 그림자",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-191",
+      "title_operator": "고래가 조용했던 40분을 빈 바다로 센 부표 — 프로펠러가 부른 고래",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "고래가 조용했던 40분을 빈 바다로 센 부표 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-192",
+      "title_operator": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 프로펠러가 부른 고래",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "풍력 기초 공사 소리에 잠긴 돌고래 클릭 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-193",
+      "title_operator": "낮은 주파수만 듣는 수중 청진기 — 프로펠러가 부른 고래",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "낮은 주파수만 듣는 수중 청진기 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-194",
+      "title_operator": "노래 한 마리의 메아리를 무리로 센 협곡 — 프로펠러가 부른 고래",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "노래 한 마리의 메아리를 무리로 센 협곡 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-195",
+      "title_operator": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 프로펠러가 부른 고래",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "자율 수상정 프로펠러가 만든 가짜 고래 노래 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-196",
+      "title_operator": "심해 잠수 뒤에만 울리는 부리고래 신호 — 프로펠러가 부른 고래",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "심해 잠수 뒤에만 울리는 부리고래 신호 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-197",
+      "title_operator": "두 분석가가 서로 다른 종으로 적은 휘파람 — 프로펠러가 부른 고래",
+      "domain": "HRI",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "두 분석가가 서로 다른 종으로 적은 휘파람 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-198",
+      "title_operator": "해빙 아래 케이블이 만든 매일 같은 신음 — 프로펠러가 부른 고래",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "해빙 아래 케이블이 만든 매일 같은 신음 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-199",
+      "title_operator": "수중 마이크가 끊긴 시간의 조용한 생태계 — 프로펠러가 부른 고래",
+      "domain": "PUB",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "수중 마이크가 끊긴 시간의 조용한 생태계 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-200",
+      "title_operator": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 프로펠러가 부른 고래",
+      "domain": "OPS",
+      "family_ref": "F90",
+      "pattern": "pam_platform_flow_noise",
+      "context": "먼 바다 소리의 위치를 항구 근처로 찍은 지도 — 프로펠러가 부른 고래",
+      "research_basis": [
+        "R88"
+      ],
+      "research_batch": 4
+    },
+    {
+      "id": "AVD-20261221-201",
+      "title_operator": "장마 날 습기 먹고 오존처럼 부푼 센서 — 습기가 키운 가짜 오염",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "장마 날 습기 먹고 오존처럼 부푼 센서 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-202",
+      "title_operator": "학교 옥상과 버스 정류장 센서의 온도 차 — 습기가 키운 가짜 오염",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "학교 옥상과 버스 정류장 센서의 온도 차 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-203",
+      "title_operator": "산불 연기를 이상치로 지워버린 대시보드 — 습기가 키운 가짜 오염",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "산불 연기를 이상치로 지워버린 대시보드 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-204",
+      "title_operator": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 습기가 키운 가짜 오염",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-205",
+      "title_operator": "교대 인수인계 때 빠진 센서 영점 점검 — 습기가 키운 가짜 오염",
+      "domain": "HRI",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "교대 인수인계 때 빠진 센서 영점 점검 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-206",
+      "title_operator": "시민 측정망에서 17분씩 반복되는 결측 — 습기가 키운 가짜 오염",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "시민 측정망에서 17분씩 반복되는 결측 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-207",
+      "title_operator": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 습기가 키운 가짜 오염",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-208",
+      "title_operator": "보정 전후 그래프를 섞어 만든 연간 비용표 — 습기가 키운 가짜 오염",
+      "domain": "FIN",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "보정 전후 그래프를 섞어 만든 연간 비용표 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-209",
+      "title_operator": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 습기가 키운 가짜 오염",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-210",
+      "title_operator": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 습기가 키운 가짜 오염",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_humidity_interference",
+      "context": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 습기가 키운 가짜 오염",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-211",
+      "title_operator": "장마 날 습기 먹고 오존처럼 부푼 센서 — 같은 도시 다른 공기",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "장마 날 습기 먹고 오존처럼 부푼 센서 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-212",
+      "title_operator": "학교 옥상과 버스 정류장 센서의 온도 차 — 같은 도시 다른 공기",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "학교 옥상과 버스 정류장 센서의 온도 차 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-213",
+      "title_operator": "산불 연기를 이상치로 지워버린 대시보드 — 같은 도시 다른 공기",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "산불 연기를 이상치로 지워버린 대시보드 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-214",
+      "title_operator": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 같은 도시 다른 공기",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-215",
+      "title_operator": "교대 인수인계 때 빠진 센서 영점 점검 — 같은 도시 다른 공기",
+      "domain": "HRI",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "교대 인수인계 때 빠진 센서 영점 점검 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-216",
+      "title_operator": "시민 측정망에서 17분씩 반복되는 결측 — 같은 도시 다른 공기",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "시민 측정망에서 17분씩 반복되는 결측 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-217",
+      "title_operator": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 같은 도시 다른 공기",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-218",
+      "title_operator": "보정 전후 그래프를 섞어 만든 연간 비용표 — 같은 도시 다른 공기",
+      "domain": "FIN",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "보정 전후 그래프를 섞어 만든 연간 비용표 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-219",
+      "title_operator": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 같은 도시 다른 공기",
+      "domain": "PUB",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-220",
+      "title_operator": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 같은 도시 다른 공기",
+      "domain": "OPS",
+      "family_ref": "F91",
+      "pattern": "air_sensor_collocation_match",
+      "context": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 같은 도시 다른 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-221",
+      "title_operator": "장마 날 습기 먹고 오존처럼 부푼 센서 — 필터가 지운 산불",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "장마 날 습기 먹고 오존처럼 부푼 센서 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-222",
+      "title_operator": "학교 옥상과 버스 정류장 센서의 온도 차 — 필터가 지운 산불",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "학교 옥상과 버스 정류장 센서의 온도 차 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-223",
+      "title_operator": "산불 연기를 이상치로 지워버린 대시보드 — 필터가 지운 산불",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "산불 연기를 이상치로 지워버린 대시보드 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-224",
+      "title_operator": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 필터가 지운 산불",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-225",
+      "title_operator": "교대 인수인계 때 빠진 센서 영점 점검 — 필터가 지운 산불",
+      "domain": "HRI",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "교대 인수인계 때 빠진 센서 영점 점검 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-226",
+      "title_operator": "시민 측정망에서 17분씩 반복되는 결측 — 필터가 지운 산불",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "시민 측정망에서 17분씩 반복되는 결측 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-227",
+      "title_operator": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 필터가 지운 산불",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-228",
+      "title_operator": "보정 전후 그래프를 섞어 만든 연간 비용표 — 필터가 지운 산불",
+      "domain": "FIN",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "보정 전후 그래프를 섞어 만든 연간 비용표 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-229",
+      "title_operator": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 필터가 지운 산불",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-230",
+      "title_operator": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 필터가 지운 산불",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_wildfire_spike_review",
+      "context": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 필터가 지운 산불",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-231",
+      "title_operator": "장마 날 습기 먹고 오존처럼 부푼 센서 — 창문 안에서 잰 거리 공기",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "장마 날 습기 먹고 오존처럼 부푼 센서 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-232",
+      "title_operator": "학교 옥상과 버스 정류장 센서의 온도 차 — 창문 안에서 잰 거리 공기",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "학교 옥상과 버스 정류장 센서의 온도 차 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-233",
+      "title_operator": "산불 연기를 이상치로 지워버린 대시보드 — 창문 안에서 잰 거리 공기",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "산불 연기를 이상치로 지워버린 대시보드 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-234",
+      "title_operator": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 창문 안에서 잰 거리 공기",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-235",
+      "title_operator": "교대 인수인계 때 빠진 센서 영점 점검 — 창문 안에서 잰 거리 공기",
+      "domain": "HRI",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "교대 인수인계 때 빠진 센서 영점 점검 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-236",
+      "title_operator": "시민 측정망에서 17분씩 반복되는 결측 — 창문 안에서 잰 거리 공기",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "시민 측정망에서 17분씩 반복되는 결측 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-237",
+      "title_operator": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 창문 안에서 잰 거리 공기",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-238",
+      "title_operator": "보정 전후 그래프를 섞어 만든 연간 비용표 — 창문 안에서 잰 거리 공기",
+      "domain": "FIN",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "보정 전후 그래프를 섞어 만든 연간 비용표 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-239",
+      "title_operator": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 창문 안에서 잰 거리 공기",
+      "domain": "PUB",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-240",
+      "title_operator": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 창문 안에서 잰 거리 공기",
+      "domain": "OPS",
+      "family_ref": "F92",
+      "pattern": "air_sensor_siting_inlet",
+      "context": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 창문 안에서 잰 거리 공기",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-241",
+      "title_operator": "장마 날 습기 먹고 오존처럼 부푼 센서 — 17분씩 비는 하루",
+      "domain": "PUB",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "장마 날 습기 먹고 오존처럼 부푼 센서 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-242",
+      "title_operator": "학교 옥상과 버스 정류장 센서의 온도 차 — 17분씩 비는 하루",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "학교 옥상과 버스 정류장 센서의 온도 차 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-243",
+      "title_operator": "산불 연기를 이상치로 지워버린 대시보드 — 17분씩 비는 하루",
+      "domain": "PUB",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "산불 연기를 이상치로 지워버린 대시보드 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-244",
+      "title_operator": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 17분씩 비는 하루",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "세탁소 배기구 바로 옆에 세운 미세먼지 상자 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-245",
+      "title_operator": "교대 인수인계 때 빠진 센서 영점 점검 — 17분씩 비는 하루",
+      "domain": "HRI",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "교대 인수인계 때 빠진 센서 영점 점검 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-246",
+      "title_operator": "시민 측정망에서 17분씩 반복되는 결측 — 17분씩 비는 하루",
+      "domain": "PUB",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "시민 측정망에서 17분씩 반복되는 결측 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-247",
+      "title_operator": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 17분씩 비는 하루",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "겨울 난방 배출과 센서의 노화가 겹친 골목 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-248",
+      "title_operator": "보정 전후 그래프를 섞어 만든 연간 비용표 — 17분씩 비는 하루",
+      "domain": "FIN",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "보정 전후 그래프를 섞어 만든 연간 비용표 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-249",
+      "title_operator": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 17분씩 비는 하루",
+      "domain": "PUB",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "유리창 안쪽 센서가 바깥 공기로 보고한 값 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-250",
+      "title_operator": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 17분씩 비는 하루",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "air_sensor_data_completeness",
+      "context": "초미세먼지 급등을 고장으로 분류한 자동 필터 — 17분씩 비는 하루",
+      "research_basis": [
+        "R89"
+      ],
+      "research_batch": 5
+    },
+    {
+      "id": "AVD-20261221-251",
+      "title_operator": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 리셋 뒤 다시 찬 배터리",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-252",
+      "title_operator": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 리셋 뒤 다시 찬 배터리",
+      "domain": "FIN",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-253",
+      "title_operator": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 리셋 뒤 다시 찬 배터리",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-254",
+      "title_operator": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 리셋 뒤 다시 찬 배터리",
+      "domain": "PUB",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-255",
+      "title_operator": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 리셋 뒤 다시 찬 배터리",
+      "domain": "PRC",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-256",
+      "title_operator": "정전 복구 중 두 번 울린 열폭주 경보 — 리셋 뒤 다시 찬 배터리",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "정전 복구 중 두 번 울린 열폭주 경보 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-257",
+      "title_operator": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 리셋 뒤 다시 찬 배터리",
+      "domain": "HRI",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-258",
+      "title_operator": "태양광 과잉 충전과 미세한 셀 온도차 — 리셋 뒤 다시 찬 배터리",
+      "domain": "PUB",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "태양광 과잉 충전과 미세한 셀 온도차 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-259",
+      "title_operator": "소금 안개에 젖은 배터리 랙 센서 — 리셋 뒤 다시 찬 배터리",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "소금 안개에 젖은 배터리 랙 센서 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-260",
+      "title_operator": "수리 후 주소가 바뀐 배터리 관리 채널 — 리셋 뒤 다시 찬 배터리",
+      "domain": "OPS",
+      "family_ref": "F93",
+      "pattern": "battery_soc_initialization",
+      "context": "수리 후 주소가 바뀐 배터리 관리 채널 — 리셋 뒤 다시 찬 배터리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-261",
+      "title_operator": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 평균에 숨은 한 셀",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-262",
+      "title_operator": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 평균에 숨은 한 셀",
+      "domain": "FIN",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-263",
+      "title_operator": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 평균에 숨은 한 셀",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-264",
+      "title_operator": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 평균에 숨은 한 셀",
+      "domain": "PUB",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-265",
+      "title_operator": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 평균에 숨은 한 셀",
+      "domain": "PRC",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-266",
+      "title_operator": "정전 복구 중 두 번 울린 열폭주 경보 — 평균에 숨은 한 셀",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "정전 복구 중 두 번 울린 열폭주 경보 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-267",
+      "title_operator": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 평균에 숨은 한 셀",
+      "domain": "HRI",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-268",
+      "title_operator": "태양광 과잉 충전과 미세한 셀 온도차 — 평균에 숨은 한 셀",
+      "domain": "PUB",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "태양광 과잉 충전과 미세한 셀 온도차 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-269",
+      "title_operator": "소금 안개에 젖은 배터리 랙 센서 — 평균에 숨은 한 셀",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "소금 안개에 젖은 배터리 랙 센서 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-270",
+      "title_operator": "수리 후 주소가 바뀐 배터리 관리 채널 — 평균에 숨은 한 셀",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_cell_hotspot_visibility",
+      "context": "수리 후 주소가 바뀐 배터리 관리 채널 — 평균에 숨은 한 셀",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-271",
+      "title_operator": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 통신이 끊긴 초록불",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-272",
+      "title_operator": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 통신이 끊긴 초록불",
+      "domain": "FIN",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-273",
+      "title_operator": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 통신이 끊긴 초록불",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-274",
+      "title_operator": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 통신이 끊긴 초록불",
+      "domain": "PUB",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-275",
+      "title_operator": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 통신이 끊긴 초록불",
+      "domain": "PRC",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-276",
+      "title_operator": "정전 복구 중 두 번 울린 열폭주 경보 — 통신이 끊긴 초록불",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "정전 복구 중 두 번 울린 열폭주 경보 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-277",
+      "title_operator": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 통신이 끊긴 초록불",
+      "domain": "HRI",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-278",
+      "title_operator": "태양광 과잉 충전과 미세한 셀 온도차 — 통신이 끊긴 초록불",
+      "domain": "PUB",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "태양광 과잉 충전과 미세한 셀 온도차 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-279",
+      "title_operator": "소금 안개에 젖은 배터리 랙 센서 — 통신이 끊긴 초록불",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "소금 안개에 젖은 배터리 랙 센서 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-280",
+      "title_operator": "수리 후 주소가 바뀐 배터리 관리 채널 — 통신이 끊긴 초록불",
+      "domain": "OPS",
+      "family_ref": "F94",
+      "pattern": "battery_bms_communications_freshness",
+      "context": "수리 후 주소가 바뀐 배터리 관리 채널 — 통신이 끊긴 초록불",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-281",
+      "title_operator": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 설명서 없는 건강 점수",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-282",
+      "title_operator": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 설명서 없는 건강 점수",
+      "domain": "FIN",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-283",
+      "title_operator": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 설명서 없는 건강 점수",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-284",
+      "title_operator": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 설명서 없는 건강 점수",
+      "domain": "PUB",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-285",
+      "title_operator": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 설명서 없는 건강 점수",
+      "domain": "PRC",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-286",
+      "title_operator": "정전 복구 중 두 번 울린 열폭주 경보 — 설명서 없는 건강 점수",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "정전 복구 중 두 번 울린 열폭주 경보 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-287",
+      "title_operator": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 설명서 없는 건강 점수",
+      "domain": "HRI",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-288",
+      "title_operator": "태양광 과잉 충전과 미세한 셀 온도차 — 설명서 없는 건강 점수",
+      "domain": "PUB",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "태양광 과잉 충전과 미세한 셀 온도차 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-289",
+      "title_operator": "소금 안개에 젖은 배터리 랙 센서 — 설명서 없는 건강 점수",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "소금 안개에 젖은 배터리 랙 센서 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-290",
+      "title_operator": "수리 후 주소가 바뀐 배터리 관리 채널 — 설명서 없는 건강 점수",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_soh_method_traceability",
+      "context": "수리 후 주소가 바뀐 배터리 관리 채널 — 설명서 없는 건강 점수",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-291",
+      "title_operator": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 센서가 닿지 않은 모서리",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "얼음창고 마이크로그리드의 낙관적인 배터리 잔량 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-292",
+      "title_operator": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 센서가 닿지 않은 모서리",
+      "domain": "FIN",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "퇴역 버스 배터리를 야간 전력시장에 재투입 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-293",
+      "title_operator": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 센서가 닿지 않은 모서리",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "셀 한 개의 열점을 평균 온도가 숨긴 캐비닛 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-294",
+      "title_operator": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 센서가 닿지 않은 모서리",
+      "domain": "PUB",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "통신이 끊겼는데도 초록색인 섬 전력 대시보드 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-295",
+      "title_operator": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 센서가 닿지 않은 모서리",
+      "domain": "PRC",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "서로 다른 제조사의 상태건강 숫자를 합친 입찰 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-296",
+      "title_operator": "정전 복구 중 두 번 울린 열폭주 경보 — 센서가 닿지 않은 모서리",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "정전 복구 중 두 번 울린 열폭주 경보 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-297",
+      "title_operator": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 센서가 닿지 않은 모서리",
+      "domain": "HRI",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "병원 냉장고 백업 배터리의 오래된 용량 추정 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-298",
+      "title_operator": "태양광 과잉 충전과 미세한 셀 온도차 — 센서가 닿지 않은 모서리",
+      "domain": "PUB",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "태양광 과잉 충전과 미세한 셀 온도차 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-299",
+      "title_operator": "소금 안개에 젖은 배터리 랙 센서 — 센서가 닿지 않은 모서리",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "소금 안개에 젖은 배터리 랙 센서 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-300",
+      "title_operator": "수리 후 주소가 바뀐 배터리 관리 채널 — 센서가 닿지 않은 모서리",
+      "domain": "OPS",
+      "family_ref": "F95",
+      "pattern": "battery_alarm_sensor_reach",
+      "context": "수리 후 주소가 바뀐 배터리 관리 채널 — 센서가 닿지 않은 모서리",
+      "research_basis": [
+        "R90"
+      ],
+      "research_batch": 6
+    },
+    {
+      "id": "AVD-20261221-301",
+      "title_operator": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 아직 오지 않은 지진 알림",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-302",
+      "title_operator": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 아직 오지 않은 지진 알림",
+      "domain": "PUB",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-303",
+      "title_operator": "철도 감속기가 수정 전 진도 추정치를 사용 — 아직 오지 않은 지진 알림",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "철도 감속기가 수정 전 진도 추정치를 사용 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-304",
+      "title_operator": "항구 크레인 자동 정지 임계값의 낡은 판본 — 아직 오지 않은 지진 알림",
+      "domain": "PRC",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "항구 크레인 자동 정지 임계값의 낡은 판본 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-305",
+      "title_operator": "산악 마을에 도착하기 전 이미 흔들린 경보 — 아직 오지 않은 지진 알림",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "산악 마을에 도착하기 전 이미 흔들린 경보 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-306",
+      "title_operator": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 아직 오지 않은 지진 알림",
+      "domain": "HRI",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-307",
+      "title_operator": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 아직 오지 않은 지진 알림",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-308",
+      "title_operator": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 아직 오지 않은 지진 알림",
+      "domain": "PUB",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-309",
+      "title_operator": "앱 전달 지연을 지진 감지 지연으로 오인 — 아직 오지 않은 지진 알림",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "앱 전달 지연을 지진 감지 지연으로 오인 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-310",
+      "title_operator": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 아직 오지 않은 지진 알림",
+      "domain": "PRV",
+      "family_ref": "F96",
+      "pattern": "eew_prediction_language",
+      "context": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 아직 오지 않은 지진 알림",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-311",
+      "title_operator": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 진앙의 0초 예고",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-312",
+      "title_operator": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 진앙의 0초 예고",
+      "domain": "PUB",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-313",
+      "title_operator": "철도 감속기가 수정 전 진도 추정치를 사용 — 진앙의 0초 예고",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "철도 감속기가 수정 전 진도 추정치를 사용 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-314",
+      "title_operator": "항구 크레인 자동 정지 임계값의 낡은 판본 — 진앙의 0초 예고",
+      "domain": "PRC",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "항구 크레인 자동 정지 임계값의 낡은 판본 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-315",
+      "title_operator": "산악 마을에 도착하기 전 이미 흔들린 경보 — 진앙의 0초 예고",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "산악 마을에 도착하기 전 이미 흔들린 경보 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-316",
+      "title_operator": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 진앙의 0초 예고",
+      "domain": "HRI",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-317",
+      "title_operator": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 진앙의 0초 예고",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-318",
+      "title_operator": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 진앙의 0초 예고",
+      "domain": "PUB",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-319",
+      "title_operator": "앱 전달 지연을 지진 감지 지연으로 오인 — 진앙의 0초 예고",
+      "domain": "OPS",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "앱 전달 지연을 지진 감지 지연으로 오인 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-320",
+      "title_operator": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 진앙의 0초 예고",
+      "domain": "PRV",
+      "family_ref": "F96",
+      "pattern": "eew_actionable_time",
+      "context": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 진앙의 0초 예고",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-321",
+      "title_operator": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 한 번 흔들린 강도 지도",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-322",
+      "title_operator": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 한 번 흔들린 강도 지도",
+      "domain": "PUB",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-323",
+      "title_operator": "철도 감속기가 수정 전 진도 추정치를 사용 — 한 번 흔들린 강도 지도",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "철도 감속기가 수정 전 진도 추정치를 사용 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-324",
+      "title_operator": "항구 크레인 자동 정지 임계값의 낡은 판본 — 한 번 흔들린 강도 지도",
+      "domain": "PRC",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "항구 크레인 자동 정지 임계값의 낡은 판본 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-325",
+      "title_operator": "산악 마을에 도착하기 전 이미 흔들린 경보 — 한 번 흔들린 강도 지도",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "산악 마을에 도착하기 전 이미 흔들린 경보 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-326",
+      "title_operator": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 한 번 흔들린 강도 지도",
+      "domain": "HRI",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-327",
+      "title_operator": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 한 번 흔들린 강도 지도",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-328",
+      "title_operator": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 한 번 흔들린 강도 지도",
+      "domain": "PUB",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-329",
+      "title_operator": "앱 전달 지연을 지진 감지 지연으로 오인 — 한 번 흔들린 강도 지도",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "앱 전달 지연을 지진 감지 지연으로 오인 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-330",
+      "title_operator": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 한 번 흔들린 강도 지도",
+      "domain": "PRV",
+      "family_ref": "F97",
+      "pattern": "eew_intensity_uncertainty",
+      "context": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 한 번 흔들린 강도 지도",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-331",
+      "title_operator": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 알림이 늦은 이유 찾기",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-332",
+      "title_operator": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 알림이 늦은 이유 찾기",
+      "domain": "PUB",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-333",
+      "title_operator": "철도 감속기가 수정 전 진도 추정치를 사용 — 알림이 늦은 이유 찾기",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "철도 감속기가 수정 전 진도 추정치를 사용 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-334",
+      "title_operator": "항구 크레인 자동 정지 임계값의 낡은 판본 — 알림이 늦은 이유 찾기",
+      "domain": "PRC",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "항구 크레인 자동 정지 임계값의 낡은 판본 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-335",
+      "title_operator": "산악 마을에 도착하기 전 이미 흔들린 경보 — 알림이 늦은 이유 찾기",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "산악 마을에 도착하기 전 이미 흔들린 경보 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-336",
+      "title_operator": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 알림이 늦은 이유 찾기",
+      "domain": "HRI",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-337",
+      "title_operator": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 알림이 늦은 이유 찾기",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-338",
+      "title_operator": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 알림이 늦은 이유 찾기",
+      "domain": "PUB",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-339",
+      "title_operator": "앱 전달 지연을 지진 감지 지연으로 오인 — 알림이 늦은 이유 찾기",
+      "domain": "OPS",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "앱 전달 지연을 지진 감지 지연으로 오인 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-340",
+      "title_operator": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 알림이 늦은 이유 찾기",
+      "domain": "PRV",
+      "family_ref": "F97",
+      "pattern": "eew_delivery_latency",
+      "context": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 알림이 늦은 이유 찾기",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-341",
+      "title_operator": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 낡은 임계값의 메아리",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "진앙 바로 위 마을에 도착한 늦은 조기경보 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-342",
+      "title_operator": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 낡은 임계값의 메아리",
+      "domain": "PUB",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "지진이 시작되기 전에 온 것처럼 편집된 알림 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-343",
+      "title_operator": "철도 감속기가 수정 전 진도 추정치를 사용 — 낡은 임계값의 메아리",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "철도 감속기가 수정 전 진도 추정치를 사용 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-344",
+      "title_operator": "항구 크레인 자동 정지 임계값의 낡은 판본 — 낡은 임계값의 메아리",
+      "domain": "PRC",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "항구 크레인 자동 정지 임계값의 낡은 판본 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-345",
+      "title_operator": "산악 마을에 도착하기 전 이미 흔들린 경보 — 낡은 임계값의 메아리",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "산악 마을에 도착하기 전 이미 흔들린 경보 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-346",
+      "title_operator": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 낡은 임계값의 메아리",
+      "domain": "HRI",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "알림음은 들렸지만 작업자가 행동할 시간은 없던 병동 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-347",
+      "title_operator": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 낡은 임계값의 메아리",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "작은 흔들림 경보가 쌓여 무음이 된 관제실 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-348",
+      "title_operator": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 낡은 임계값의 메아리",
+      "domain": "PUB",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "두 번째 지진파에 따라 바뀐 예상 강도 지도 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-349",
+      "title_operator": "앱 전달 지연을 지진 감지 지연으로 오인 — 낡은 임계값의 메아리",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "앱 전달 지연을 지진 감지 지연으로 오인 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-350",
+      "title_operator": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 낡은 임계값의 메아리",
+      "domain": "PRV",
+      "family_ref": "F98",
+      "pattern": "eew_alert_threshold_revision",
+      "context": "주소가 바뀐 뒤에도 예전 경보 지역을 구독한 계정 — 낡은 임계값의 메아리",
+      "research_basis": [
+        "R91"
+      ],
+      "research_batch": 7
+    },
+    {
+      "id": "AVD-20261221-351",
+      "title_operator": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 축제가 바꾼 하수구역",
+      "domain": "PUB",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-352",
+      "title_operator": "정화조 마을을 '감염 0'으로 칠한 지도 — 축제가 바꾼 하수구역",
+      "domain": "PUB",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "정화조 마을을 '감염 0'으로 칠한 지도 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-353",
+      "title_operator": "폭우가 희석한 하수 표본의 평평한 그래프 — 축제가 바꾼 하수구역",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "폭우가 희석한 하수 표본의 평평한 그래프 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-354",
+      "title_operator": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 축제가 바꾼 하수구역",
+      "domain": "HRI",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-355",
+      "title_operator": "관광철 인구가 뒤섞인 하수구역 경계 — 축제가 바꾼 하수구역",
+      "domain": "PRV",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "관광철 인구가 뒤섞인 하수구역 경계 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-356",
+      "title_operator": "주말 채수 공백을 안정세로 읽은 주간보고 — 축제가 바꾼 하수구역",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "주말 채수 공백을 안정세로 읽은 주간보고 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-357",
+      "title_operator": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 축제가 바꾼 하수구역",
+      "domain": "PUB",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-358",
+      "title_operator": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 축제가 바꾼 하수구역",
+      "domain": "PUB",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-359",
+      "title_operator": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 축제가 바꾼 하수구역",
+      "domain": "HRI",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-360",
+      "title_operator": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 축제가 바꾼 하수구역",
+      "domain": "OPS",
+      "family_ref": "F98",
+      "pattern": "wastewater_catchment_transience",
+      "context": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 축제가 바꾼 하수구역",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-361",
+      "title_operator": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 지도 밖의 정화조",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-362",
+      "title_operator": "정화조 마을을 '감염 0'으로 칠한 지도 — 지도 밖의 정화조",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "정화조 마을을 '감염 0'으로 칠한 지도 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-363",
+      "title_operator": "폭우가 희석한 하수 표본의 평평한 그래프 — 지도 밖의 정화조",
+      "domain": "OPS",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "폭우가 희석한 하수 표본의 평평한 그래프 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-364",
+      "title_operator": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 지도 밖의 정화조",
+      "domain": "HRI",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-365",
+      "title_operator": "관광철 인구가 뒤섞인 하수구역 경계 — 지도 밖의 정화조",
+      "domain": "PRV",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "관광철 인구가 뒤섞인 하수구역 경계 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-366",
+      "title_operator": "주말 채수 공백을 안정세로 읽은 주간보고 — 지도 밖의 정화조",
+      "domain": "OPS",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "주말 채수 공백을 안정세로 읽은 주간보고 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-367",
+      "title_operator": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 지도 밖의 정화조",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-368",
+      "title_operator": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 지도 밖의 정화조",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-369",
+      "title_operator": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 지도 밖의 정화조",
+      "domain": "HRI",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-370",
+      "title_operator": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 지도 밖의 정화조",
+      "domain": "OPS",
+      "family_ref": "F99",
+      "pattern": "wastewater_sewer_coverage",
+      "context": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 지도 밖의 정화조",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-371",
+      "title_operator": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 비가 씻어낸 유행 곡선",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-372",
+      "title_operator": "정화조 마을을 '감염 0'으로 칠한 지도 — 비가 씻어낸 유행 곡선",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "정화조 마을을 '감염 0'으로 칠한 지도 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-373",
+      "title_operator": "폭우가 희석한 하수 표본의 평평한 그래프 — 비가 씻어낸 유행 곡선",
+      "domain": "OPS",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "폭우가 희석한 하수 표본의 평평한 그래프 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-374",
+      "title_operator": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 비가 씻어낸 유행 곡선",
+      "domain": "HRI",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-375",
+      "title_operator": "관광철 인구가 뒤섞인 하수구역 경계 — 비가 씻어낸 유행 곡선",
+      "domain": "PRV",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "관광철 인구가 뒤섞인 하수구역 경계 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-376",
+      "title_operator": "주말 채수 공백을 안정세로 읽은 주간보고 — 비가 씻어낸 유행 곡선",
+      "domain": "OPS",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "주말 채수 공백을 안정세로 읽은 주간보고 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-377",
+      "title_operator": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 비가 씻어낸 유행 곡선",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-378",
+      "title_operator": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 비가 씻어낸 유행 곡선",
+      "domain": "PUB",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-379",
+      "title_operator": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 비가 씻어낸 유행 곡선",
+      "domain": "HRI",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-380",
+      "title_operator": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 비가 씻어낸 유행 곡선",
+      "domain": "OPS",
+      "family_ref": "F99",
+      "pattern": "wastewater_rain_dilution",
+      "context": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 비가 씻어낸 유행 곡선",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-381",
+      "title_operator": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 주말에 사라진 봉우리",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-382",
+      "title_operator": "정화조 마을을 '감염 0'으로 칠한 지도 — 주말에 사라진 봉우리",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "정화조 마을을 '감염 0'으로 칠한 지도 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-383",
+      "title_operator": "폭우가 희석한 하수 표본의 평평한 그래프 — 주말에 사라진 봉우리",
+      "domain": "OPS",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "폭우가 희석한 하수 표본의 평평한 그래프 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-384",
+      "title_operator": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 주말에 사라진 봉우리",
+      "domain": "HRI",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-385",
+      "title_operator": "관광철 인구가 뒤섞인 하수구역 경계 — 주말에 사라진 봉우리",
+      "domain": "PRV",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "관광철 인구가 뒤섞인 하수구역 경계 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-386",
+      "title_operator": "주말 채수 공백을 안정세로 읽은 주간보고 — 주말에 사라진 봉우리",
+      "domain": "OPS",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "주말 채수 공백을 안정세로 읽은 주간보고 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-387",
+      "title_operator": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 주말에 사라진 봉우리",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-388",
+      "title_operator": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 주말에 사라진 봉우리",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-389",
+      "title_operator": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 주말에 사라진 봉우리",
+      "domain": "HRI",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-390",
+      "title_operator": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 주말에 사라진 봉우리",
+      "domain": "OPS",
+      "family_ref": "F100",
+      "pattern": "wastewater_sampling_cadence",
+      "context": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 주말에 사라진 봉우리",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-391",
+      "title_operator": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 하수구에 이름표 붙이기",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "축제가 끝난 도시의 하수 신호가 갑자기 커짐 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-392",
+      "title_operator": "정화조 마을을 '감염 0'으로 칠한 지도 — 하수구에 이름표 붙이기",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "정화조 마을을 '감염 0'으로 칠한 지도 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-393",
+      "title_operator": "폭우가 희석한 하수 표본의 평평한 그래프 — 하수구에 이름표 붙이기",
+      "domain": "OPS",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "폭우가 희석한 하수 표본의 평평한 그래프 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-394",
+      "title_operator": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 하수구에 이름표 붙이기",
+      "domain": "HRI",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "병원동 한 곳의 집계 시료를 환자 명단처럼 해석 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-395",
+      "title_operator": "관광철 인구가 뒤섞인 하수구역 경계 — 하수구에 이름표 붙이기",
+      "domain": "PRV",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "관광철 인구가 뒤섞인 하수구역 경계 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-396",
+      "title_operator": "주말 채수 공백을 안정세로 읽은 주간보고 — 하수구에 이름표 붙이기",
+      "domain": "OPS",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "주말 채수 공백을 안정세로 읽은 주간보고 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-397",
+      "title_operator": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 하수구에 이름표 붙이기",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "새 하수 지선 개통 뒤 생긴 가짜 추세 단절 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-398",
+      "title_operator": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 하수구에 이름표 붙이기",
+      "domain": "PUB",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "한 번의 양성 신호로 학교 개인을 찾아내려는 요청 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-399",
+      "title_operator": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 하수구에 이름표 붙이기",
+      "domain": "HRI",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "시료 날짜 대신 분석 날짜로 만든 유행 곡선 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-400",
+      "title_operator": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 하수구에 이름표 붙이기",
+      "domain": "OPS",
+      "family_ref": "F100",
+      "pattern": "wastewater_person_level_inference",
+      "context": "펌프 정지 뒤 도착한 오래된 혼합 시료 — 하수구에 이름표 붙이기",
+      "research_basis": [
+        "R92"
+      ],
+      "research_batch": 8
+    },
+    {
+      "id": "AVD-20261221-401",
+      "title_operator": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 한 화소의 우주선 자국",
+      "domain": "PUB",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-402",
+      "title_operator": "별빛 사이를 가로지른 위성 반짝임 — 한 화소의 우주선 자국",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "별빛 사이를 가로지른 위성 반짝임 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-403",
+      "title_operator": "차감 영상 기준판에 이미 들어 있던 초신성 — 한 화소의 우주선 자국",
+      "domain": "PUB",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "차감 영상 기준판에 이미 들어 있던 초신성 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-404",
+      "title_operator": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 한 화소의 우주선 자국",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-405",
+      "title_operator": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 한 화소의 우주선 자국",
+      "domain": "HRI",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-406",
+      "title_operator": "겹친 은하 중심을 다른 별의 좌표로 연결 — 한 화소의 우주선 자국",
+      "domain": "PUB",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "겹친 은하 중심을 다른 별의 좌표로 연결 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-407",
+      "title_operator": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 한 화소의 우주선 자국",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-408",
+      "title_operator": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 한 화소의 우주선 자국",
+      "domain": "PRV",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-409",
+      "title_operator": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 한 화소의 우주선 자국",
+      "domain": "FIN",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-410",
+      "title_operator": "마지막 한 프레임만 남은 초단기 섬광 — 한 화소의 우주선 자국",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_cosmic_ray_artifact",
+      "context": "마지막 한 프레임만 남은 초단기 섬광 — 한 화소의 우주선 자국",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-411",
+      "title_operator": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 반짝이고 지나간 위성",
+      "domain": "PUB",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-412",
+      "title_operator": "별빛 사이를 가로지른 위성 반짝임 — 반짝이고 지나간 위성",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "별빛 사이를 가로지른 위성 반짝임 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-413",
+      "title_operator": "차감 영상 기준판에 이미 들어 있던 초신성 — 반짝이고 지나간 위성",
+      "domain": "PUB",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "차감 영상 기준판에 이미 들어 있던 초신성 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-414",
+      "title_operator": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 반짝이고 지나간 위성",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-415",
+      "title_operator": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 반짝이고 지나간 위성",
+      "domain": "HRI",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-416",
+      "title_operator": "겹친 은하 중심을 다른 별의 좌표로 연결 — 반짝이고 지나간 위성",
+      "domain": "PUB",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "겹친 은하 중심을 다른 별의 좌표로 연결 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-417",
+      "title_operator": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 반짝이고 지나간 위성",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-418",
+      "title_operator": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 반짝이고 지나간 위성",
+      "domain": "PRV",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-419",
+      "title_operator": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 반짝이고 지나간 위성",
+      "domain": "FIN",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-420",
+      "title_operator": "마지막 한 프레임만 남은 초단기 섬광 — 반짝이고 지나간 위성",
+      "domain": "OPS",
+      "family_ref": "F101",
+      "pattern": "transient_satellite_reflection",
+      "context": "마지막 한 프레임만 남은 초단기 섬광 — 반짝이고 지나간 위성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-421",
+      "title_operator": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 기준판에 먼저 있던 폭발",
+      "domain": "PUB",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-422",
+      "title_operator": "별빛 사이를 가로지른 위성 반짝임 — 기준판에 먼저 있던 폭발",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "별빛 사이를 가로지른 위성 반짝임 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-423",
+      "title_operator": "차감 영상 기준판에 이미 들어 있던 초신성 — 기준판에 먼저 있던 폭발",
+      "domain": "PUB",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "차감 영상 기준판에 이미 들어 있던 초신성 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-424",
+      "title_operator": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 기준판에 먼저 있던 폭발",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-425",
+      "title_operator": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 기준판에 먼저 있던 폭발",
+      "domain": "HRI",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-426",
+      "title_operator": "겹친 은하 중심을 다른 별의 좌표로 연결 — 기준판에 먼저 있던 폭발",
+      "domain": "PUB",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "겹친 은하 중심을 다른 별의 좌표로 연결 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-427",
+      "title_operator": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 기준판에 먼저 있던 폭발",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-428",
+      "title_operator": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 기준판에 먼저 있던 폭발",
+      "domain": "PRV",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-429",
+      "title_operator": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 기준판에 먼저 있던 폭발",
+      "domain": "FIN",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-430",
+      "title_operator": "마지막 한 프레임만 남은 초단기 섬광 — 기준판에 먼저 있던 폭발",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_reference_image_contamination",
+      "context": "마지막 한 프레임만 남은 초단기 섬광 — 기준판에 먼저 있던 폭발",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-431",
+      "title_operator": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 목록에 없는 느린 소행성",
+      "domain": "PUB",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-432",
+      "title_operator": "별빛 사이를 가로지른 위성 반짝임 — 목록에 없는 느린 소행성",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "별빛 사이를 가로지른 위성 반짝임 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-433",
+      "title_operator": "차감 영상 기준판에 이미 들어 있던 초신성 — 목록에 없는 느린 소행성",
+      "domain": "PUB",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "차감 영상 기준판에 이미 들어 있던 초신성 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-434",
+      "title_operator": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 목록에 없는 느린 소행성",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-435",
+      "title_operator": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 목록에 없는 느린 소행성",
+      "domain": "HRI",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-436",
+      "title_operator": "겹친 은하 중심을 다른 별의 좌표로 연결 — 목록에 없는 느린 소행성",
+      "domain": "PUB",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "겹친 은하 중심을 다른 별의 좌표로 연결 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-437",
+      "title_operator": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 목록에 없는 느린 소행성",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-438",
+      "title_operator": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 목록에 없는 느린 소행성",
+      "domain": "PRV",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-439",
+      "title_operator": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 목록에 없는 느린 소행성",
+      "domain": "FIN",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-440",
+      "title_operator": "마지막 한 프레임만 남은 초단기 섬광 — 목록에 없는 느린 소행성",
+      "domain": "OPS",
+      "family_ref": "F102",
+      "pattern": "transient_motion_classification",
+      "context": "마지막 한 프레임만 남은 초단기 섬광 — 목록에 없는 느린 소행성",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-441",
+      "title_operator": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "PUB",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "초신성 후보 옆 화소 하나에 박힌 우주선 자국 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-442",
+      "title_operator": "별빛 사이를 가로지른 위성 반짝임 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "별빛 사이를 가로지른 위성 반짝임 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-443",
+      "title_operator": "차감 영상 기준판에 이미 들어 있던 초신성 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "PUB",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "차감 영상 기준판에 이미 들어 있던 초신성 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-444",
+      "title_operator": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "천천히 움직이는 소행성을 고정된 폭발로 분류 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-445",
+      "title_operator": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "HRI",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "변광성의 두 번째 밝아짐을 새 천체로 등록 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-446",
+      "title_operator": "겹친 은하 중심을 다른 별의 좌표로 연결 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "PUB",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "겹친 은하 중심을 다른 별의 좌표로 연결 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-447",
+      "title_operator": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "달빛 구름이 만든 CCD 사분면 밝기 단차 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-448",
+      "title_operator": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "PRV",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "관측 카탈로그의 별/은하 표지가 뒤집힌 밤 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-449",
+      "title_operator": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "FIN",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "서로 다른 기준 영상의 밝기값으로 산출한 희귀도 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-450",
+      "title_operator": "마지막 한 프레임만 남은 초단기 섬광 — 서로 다른 하늘 자로 잰 밝기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "transient_photometric_baseline",
+      "context": "마지막 한 프레임만 남은 초단기 섬광 — 서로 다른 하늘 자로 잰 밝기",
+      "research_basis": [
+        "R93"
+      ],
+      "research_batch": 9
+    },
+    {
+      "id": "AVD-20261221-451",
+      "title_operator": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 9분 동안 기록되지 않은 냉기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-452",
+      "title_operator": "씨앗 금고 문이 열린 9분의 온도 공백 — 9분 동안 기록되지 않은 냉기",
+      "domain": "PUB",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "씨앗 금고 문이 열린 9분의 온도 공백 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-453",
+      "title_operator": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 9분 동안 기록되지 않은 냉기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-454",
+      "title_operator": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 9분 동안 기록되지 않은 냉기",
+      "domain": "PRC",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-455",
+      "title_operator": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 9분 동안 기록되지 않은 냉기",
+      "domain": "PRV",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-456",
+      "title_operator": "발아시험을 다른 종의 휴면 해제법으로 진행 — 9분 동안 기록되지 않은 냉기",
+      "domain": "HRI",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "발아시험을 다른 종의 휴면 해제법으로 진행 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-457",
+      "title_operator": "배터리 교체 중 기록이 끊긴 종자 저장고 — 9분 동안 기록되지 않은 냉기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "배터리 교체 중 기록이 끊긴 종자 저장고 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-458",
+      "title_operator": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 9분 동안 기록되지 않은 냉기",
+      "domain": "PUB",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-459",
+      "title_operator": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 9분 동안 기록되지 않은 냉기",
+      "domain": "FIN",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-460",
+      "title_operator": "파손된 저온 포장재를 정상 도착으로 처리 — 9분 동안 기록되지 않은 냉기",
+      "domain": "OPS",
+      "family_ref": "F103",
+      "pattern": "seed_temperature_record_gap",
+      "context": "파손된 저온 포장재를 정상 도착으로 처리 — 9분 동안 기록되지 않은 냉기",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-461",
+      "title_operator": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 벽이 대신 말한 씨앗 온도",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-462",
+      "title_operator": "씨앗 금고 문이 열린 9분의 온도 공백 — 벽이 대신 말한 씨앗 온도",
+      "domain": "PUB",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "씨앗 금고 문이 열린 9분의 온도 공백 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-463",
+      "title_operator": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 벽이 대신 말한 씨앗 온도",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-464",
+      "title_operator": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 벽이 대신 말한 씨앗 온도",
+      "domain": "PRC",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-465",
+      "title_operator": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 벽이 대신 말한 씨앗 온도",
+      "domain": "PRV",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-466",
+      "title_operator": "발아시험을 다른 종의 휴면 해제법으로 진행 — 벽이 대신 말한 씨앗 온도",
+      "domain": "HRI",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "발아시험을 다른 종의 휴면 해제법으로 진행 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-467",
+      "title_operator": "배터리 교체 중 기록이 끊긴 종자 저장고 — 벽이 대신 말한 씨앗 온도",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "배터리 교체 중 기록이 끊긴 종자 저장고 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-468",
+      "title_operator": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 벽이 대신 말한 씨앗 온도",
+      "domain": "PUB",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-469",
+      "title_operator": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 벽이 대신 말한 씨앗 온도",
+      "domain": "FIN",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-470",
+      "title_operator": "파손된 저온 포장재를 정상 도착으로 처리 — 벽이 대신 말한 씨앗 온도",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_sensor_position",
+      "context": "파손된 저온 포장재를 정상 도착으로 처리 — 벽이 대신 말한 씨앗 온도",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-471",
+      "title_operator": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 한 글자 바뀐 종자 계보",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-472",
+      "title_operator": "씨앗 금고 문이 열린 9분의 온도 공백 — 한 글자 바뀐 종자 계보",
+      "domain": "PUB",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "씨앗 금고 문이 열린 9분의 온도 공백 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-473",
+      "title_operator": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 한 글자 바뀐 종자 계보",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-474",
+      "title_operator": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 한 글자 바뀐 종자 계보",
+      "domain": "PRC",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-475",
+      "title_operator": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 한 글자 바뀐 종자 계보",
+      "domain": "PRV",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-476",
+      "title_operator": "발아시험을 다른 종의 휴면 해제법으로 진행 — 한 글자 바뀐 종자 계보",
+      "domain": "HRI",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "발아시험을 다른 종의 휴면 해제법으로 진행 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-477",
+      "title_operator": "배터리 교체 중 기록이 끊긴 종자 저장고 — 한 글자 바뀐 종자 계보",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "배터리 교체 중 기록이 끊긴 종자 저장고 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-478",
+      "title_operator": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 한 글자 바뀐 종자 계보",
+      "domain": "PUB",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-479",
+      "title_operator": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 한 글자 바뀐 종자 계보",
+      "domain": "FIN",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-480",
+      "title_operator": "파손된 저온 포장재를 정상 도착으로 처리 — 한 글자 바뀐 종자 계보",
+      "domain": "OPS",
+      "family_ref": "F104",
+      "pattern": "seed_accession_identity",
+      "context": "파손된 저온 포장재를 정상 도착으로 처리 — 한 글자 바뀐 종자 계보",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-481",
+      "title_operator": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 깨우는 법이 달랐던 씨앗",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-482",
+      "title_operator": "씨앗 금고 문이 열린 9분의 온도 공백 — 깨우는 법이 달랐던 씨앗",
+      "domain": "PUB",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "씨앗 금고 문이 열린 9분의 온도 공백 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-483",
+      "title_operator": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 깨우는 법이 달랐던 씨앗",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-484",
+      "title_operator": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 깨우는 법이 달랐던 씨앗",
+      "domain": "PRC",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-485",
+      "title_operator": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 깨우는 법이 달랐던 씨앗",
+      "domain": "PRV",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-486",
+      "title_operator": "발아시험을 다른 종의 휴면 해제법으로 진행 — 깨우는 법이 달랐던 씨앗",
+      "domain": "HRI",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "발아시험을 다른 종의 휴면 해제법으로 진행 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-487",
+      "title_operator": "배터리 교체 중 기록이 끊긴 종자 저장고 — 깨우는 법이 달랐던 씨앗",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "배터리 교체 중 기록이 끊긴 종자 저장고 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-488",
+      "title_operator": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 깨우는 법이 달랐던 씨앗",
+      "domain": "PUB",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-489",
+      "title_operator": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 깨우는 법이 달랐던 씨앗",
+      "domain": "FIN",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-490",
+      "title_operator": "파손된 저온 포장재를 정상 도착으로 처리 — 깨우는 법이 달랐던 씨앗",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_germination_protocol_fit",
+      "context": "파손된 저온 포장재를 정상 도착으로 처리 — 깨우는 법이 달랐던 씨앗",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-491",
+      "title_operator": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 18년 전의 마지막 발아",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "종자 금고 상자의 열표시는 정상인데 눅눅해진 모서리 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-492",
+      "title_operator": "씨앗 금고 문이 열린 9분의 온도 공백 — 18년 전의 마지막 발아",
+      "domain": "PUB",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "씨앗 금고 문이 열린 9분의 온도 공백 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-493",
+      "title_operator": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 18년 전의 마지막 발아",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "온도계는 안쪽 벽에 닿고 종자는 가운데 놓인 냉장고 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-494",
+      "title_operator": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 18년 전의 마지막 발아",
+      "domain": "PRC",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "배송 중 뒤바뀐 두 종자 봉투의 바코드 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-495",
+      "title_operator": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 18년 전의 마지막 발아",
+      "domain": "PRV",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "서로 다른 수분 민감도의 표본을 한 상자에 혼재 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-496",
+      "title_operator": "발아시험을 다른 종의 휴면 해제법으로 진행 — 18년 전의 마지막 발아",
+      "domain": "HRI",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "발아시험을 다른 종의 휴면 해제법으로 진행 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-497",
+      "title_operator": "배터리 교체 중 기록이 끊긴 종자 저장고 — 18년 전의 마지막 발아",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "배터리 교체 중 기록이 끊긴 종자 저장고 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-498",
+      "title_operator": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 18년 전의 마지막 발아",
+      "domain": "PUB",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "장기 보존이라고 적혔지만 마지막 생존성 검사는 18년 전 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-499",
+      "title_operator": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 18년 전의 마지막 발아",
+      "domain": "FIN",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "냉장 에너지 비용 추정에서 문 열림 횟수를 누락 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    },
+    {
+      "id": "AVD-20261221-500",
+      "title_operator": "파손된 저온 포장재를 정상 도착으로 처리 — 18년 전의 마지막 발아",
+      "domain": "OPS",
+      "family_ref": "F105",
+      "pattern": "seed_storage_longevity_claim",
+      "context": "파손된 저온 포장재를 정상 도착으로 처리 — 18년 전의 마지막 발아",
+      "research_basis": [
+        "R94"
+      ],
+      "research_batch": 10
+    }
+  ]
+}

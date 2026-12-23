@@ -1,0 +1,22 @@
+# 조사 출처 — 시나리오 묶음 2026-12-21
+
+2026-12-21에 공개 자료를 여러 차례 검색해 열 개 주제 배치로 정리했다. 각 조사 배치는 5개 패턴, 50개 시나리오를 뒷받침한다. 인덱스의 `research_batch`는 아래 번호와 일치한다. 시나리오와 수치·기관·사건은 합성이다.
+
+| 배치 / 출처 ID | 주제 및 사례 범위 | 참고 자료와 활용한 관측 한계 |
+|---|---|---|
+| 1 / R85 | GNSS 이상, 항법 시각, 간섭 공지와 항적 검증 (001–050) | [FAA AIM: GPS 간섭·재밍·스푸핑 인식과 대응](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_2.html), [FAA GNSS 간섭 자료 가이드](https://www.faa.gov/about/office_org/headquarters_offices/avs/offices/afx/afs/afs400/afs410/GNSS/GPS_GNSS_Interference_Resource_Guide.pdf). 위치·시각 이상, ADS-B 영향, 공지 시간·공역 범위 및 대체 항법 고려점을 참고했다. |
+| 2 / R86 | 사면 센서, 강우 임계값, 빙하호 방출, 과거 지형 흔적 (051–100) | [USGS 실시간 산사태 위험 관측](https://www.usgs.gov/programs/landslide-hazards/science/real-time-monitoring-potential-landslides), [USGS 강우 유발 산사태 개요](https://www.usgs.gov/programs/landslide-hazards/science/overview-rainfall-induced-landslides), [USGS 알래스카 빙하호 홍수 연구](https://www.usgs.gov/programs/climate-adaptation-science-centers/news/increased-understanding-alaskas-glacial-lake). 강우 임계값의 제한, 지역별 계측 필요성과 빙하호 홍수 맥락을 참고했다. |
+| 3 / R87 | eDNA 오염, 반복 검출, 수계 이동, 억제, 참조 목록 (101–150) | [USGS eDNA 현장·실험실 모범 관행](https://www.usgs.gov/centers/upper-midwest-environmental-sciences-center/science/edna-best-practices-resource-managers), [USGS eDNA 용어집](https://www.usgs.gov/glossary/edna-environmental-dna-glossary-umesc), [USGS eDNA 오탐·미탐 설명](https://www.usgs.gov/centers/upper-midwest-environmental-sciences-center/science/communication-strategies-resource). 공시료·복제·억제 대조와 환경 이동으로 인해 검출을 지역 생물 존재로 곧장 귀속할 수 없는 한계를 참고했다. |
+| 4 / R88 | 수중 수동음향의 무발성, 주파수 대역, 소음, 호출률, 이동 플랫폼 (151–200) | [NOAA 수동음향 자료 아카이브와 메타데이터](https://www.ncei.noaa.gov/products/passive-acoustic-data), [NOAA 고래 충돌 저감 기술 개요](https://www.fisheries.noaa.gov/national/endangered-species-conservation/advanced-technologies-reduce-vessel-strikes), [NOAA 수동음향 추론 검토](https://repository.library.noaa.gov/view/noaa/63034/noaa_63034_DS1.pdf). 발성 중일 때만 탐지 가능하고, 종 식별·위치·집단 크기는 신호와 표본 설계에 좌우되는 점을 참고했다. |
+| 5 / R89 | 저가 대기 센서의 습도·보정·극단값·설치·결측 (201–250) | [EPA 대기 센서 품질 보증](https://www.epa.gov/air-sensor-toolbox/quality-assurance-air-sensors), [EPA 센서 설치 위치 안내](https://www.epa.gov/air-sensor-toolbox/guide-siting-and-installing-air-sensors), [EPA Air Sensor Guidebook](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1017AWL.TXT). 습도와 온도 영향, 보정 환경, 드리프트·결측, 자동 품질 필터가 극단 사건을 잘못 제외할 수 있는 점을 참고했다. |
+| 6 / R90 | 배터리 잔량·상태건강 추정, 셀 열점, 통신·경보 가시성 (251–300) | [미 에너지부 배터리 저장 공급망·시스템 보고서](https://www.energy.gov/sites/default/files/2025-01/BESSIE_supply-chain-battery-report_111124_OPENRELEASE_SJ_1.pdf), [미 에너지부 에너지 저장 안전 전략](https://www.energy.gov/sites/default/files/2024-05/EED_2827_FIG_SafetyStrategy%20240505v2.pdf). BMS가 SOC·온도·전류 등의 측정에 의존하고 센서 위치·통신 경로가 열 사건 탐지에 영향을 주는 점을 참고했다. |
+| 7 / R91 | 지진 조기경보의 사건 단계, 선행시간, 강도 불확실성, 전달 지연 (301–350) | [USGS 지진 조기경보 개요](https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview), [USGS 조기경보 한계와 경보 임계값](https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-fine-tuning-best-alerts). 조기경보는 지진이 시작된 뒤 오는 알림이며, 가까운 곳은 선행시간이 없을 수 있고 강도 예측에 불확실성이 있다는 점을 참고했다. |
+| 8 / R92 | 하수 기반 감시의 집계 범위, 유동 인구, 희석, 시간 해상도, 개인 귀속 (351–400) | [CDC 하수 감시 자료 방법론](https://www.cdc.gov/wastewater/about/data-methods.html), [CDC 하수 감시 자료의 해석과 사용](https://archive.cdc.gov/www_cdc_gov/nwss/interpretation.html), [CDC 감시 한계 연구](https://www.cdc.gov/mmwr/volumes/70/wr/mm7036a2.htm). 하수구역의 유동 인구·망 연결 범위가 다르고, 집계 자료가 개인 감염·신원을 나타내지 않는 점을 참고했다. |
+| 9 / R93 | 천문 과도현상, 화소 아티팩트, 이동 물체, 기준 영상·보정 (401–450) | [Vera C. Rubin Observatory 시스템 요구사항](https://docushare.lsst.org/docushare/dsweb/Get/LSE-29), [NASA TESS 후보 검증 도구 소개](https://emac.gsfc.nasa.gov/?cid=2207-100), [ZTF 자료 처리·경보 자료 설명](https://iopscience.iop.org/article/10.1088/1538-3873/aae8ac). 우주선 흔적·이동 물체·기준 영상 오염·사분면별 보정이 자동 경보에 만드는 혼동을 참고했다. |
+| 10 / R94 | 종자 유전자원 저장, 수분·온도 이력, 생존성 시험, 표본 계보 (451–500) | [USDA ARS 종자 보관 조건과 생존성 자료](https://www.ars.usda.gov/midwest-area/ames/plant-introduction-research/home/station-information/storage-conditions/), [USDA NRCS 종자 생산·보관 매뉴얼](https://www.nrcs.usda.gov/plantmaterials/orpmcpu12766.pdf). 종별·로트별 생존성 시험과 수분·온도·보관 이력의 의미를 참고했다. |
+
+## 적용 범위
+
+- 공개 자료는 관측·측정 한계에서 시나리오 아이디어를 얻는 데 사용했다. 사례의 조건, 수치, 기관, 결과와 판정 라벨은 합성이다.
+- 링크된 문헌은 작성일에 검색해 확인한 자료다. 각 사례는 해당 문헌의 실제 절차를 구현하거나 전문 판단을 대신하지 않는다.
+- 한 배치 안의 다섯 패턴은 같은 주제의 다른 판단 경계를 적용한다. 각 패턴에 맥락 열 개를 연결했으므로 500개가 500개의 독립적인 과학적 발견을 의미하지 않는다.
