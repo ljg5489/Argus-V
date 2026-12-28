@@ -21,8 +21,12 @@ Every cycle, for each rollouts root (default: artifacts/rollouts-v2, artifacts/r
               in the tree with the manifest's size; and the sha256 the Hub stores for each shard (LFS) equals the
               sha256 of the exact bytes check 2 downloaded and compared row by row.
   5. delete   only if all three checks pass and the local signature is still unchanged: the rollout's
-              ``steps/*/capture`` folders (features.npz + metadata.json, ~80 % of a rollout). rollout.json and
-              the other step json files stay, so ``scenario_rollout.py plan`` resume keeps working.
+              ``steps/*/capture`` and ``steps/*/capture_clean_prompt`` folders (features.npz + metadata.json,
+              ~80 % of a rollout). rollout.json and the other step json files stay, so
+              ``scenario_rollout.py plan`` resume keeps working.
+
+Steps 2-5 run over every waiting unit in one pass unless --max-units-per-check limits them; check 2 keeps each
+unit's rows in memory, so thousands of units at once exhaust RAM.
 
 Every decision is appended to artifacts/hf-upload/space-keeper-ledger.jsonl. A failed check never deletes
 anything; the unit is retried next cycle (and reported). Restore a cleaned rollout with
@@ -79,8 +83,16 @@ def ledger(record: dict, path: Path = LEDGER) -> None:
 
 # ---------------------------------------------------------------- local state
 
+# capture: the per-step activation capture. capture_clean_prompt: the extra pre_reasoning capture harness v2
+# writes on the retry-free prompt of a retried step (argus_hook/scenario_rollout.py). Both are uploaded as part
+# of the unit, so both are deleted once the three checks pass. capture_clean_prompt was added here 2026-12-28:
+# before that only "capture" was matched, so 178 of the 12,000 rollouts of the 2026-12-23 batch kept theirs.
+CAPTURE_NAMES = ("capture", "capture_clean_prompt")
+
+
 def capture_dirs(folder: Path) -> list[Path]:
-    return sorted(p for p in (folder / "steps").glob("*/capture") if p.is_dir() and not p.is_symlink())
+    return sorted(p for name in CAPTURE_NAMES for p in (folder / "steps").glob(f"*/{name}")
+                  if p.is_dir() and not p.is_symlink())
 
 
 def finished(folder: Path) -> bool:
@@ -357,7 +369,7 @@ def check_contents(units: dict[str, dict], entries: dict[str, dict], manifest: d
 # ---------------------------------------------------------------- delete
 
 def delete_captures(root: Path, folder: Path) -> tuple[int, int]:
-    """Remove ``folder/steps/*/capture`` (no symlinks followed). Returns (folders, bytes) removed."""
+    """Remove ``folder/steps/*/{capture,capture_clean_prompt}`` (no symlinks). Returns (folders, bytes)."""
     root, folder = root.resolve(), folder.resolve()
     if folder.parent != root or folder.is_symlink():
         raise CheckError(f"refusing to delete outside {root}: {folder}")
@@ -423,6 +435,13 @@ def cycle(args, hub: Hub | None) -> dict:
                  if u in manifest.get("units", {}).get(SOURCE, {})}
         if not local:
             continue
+        if args.max_units_per_check and len(local) > args.max_units_per_check:
+            # check 2 holds every unit's rows in memory at once; with thousands of units that is tens of GB
+            # and the kernel kills the process (seen 2026-12-28 at 12,000 units). Verify and delete at most
+            # this many per cycle; the next cycle picks up the rest, the ledger keeps what is already done.
+            log(f"[cap] {root.name}: {len(local)} units waiting, verifying "
+                f"{args.max_units_per_check} this cycle")
+            local = dict(sorted(local.items())[:args.max_units_per_check])
         entries, passed1 = {}, {}
         for unit_id, item in local.items():
             try:
@@ -503,6 +522,8 @@ def main(argv=None) -> int:
     parser.add_argument("--upload-min-gb", type=float, default=2.0, help="upload once this much new data waits")
     parser.add_argument("--max-wait-hours", type=float, default=3.0, help="...or the oldest waiting unit is this old")
     parser.add_argument("--max-units-per-upload", type=int, default=400)
+    parser.add_argument("--max-units-per-check", type=int, default=0,
+                        help="verify and delete at most N units per cycle (0: all of them at once)")
     parser.add_argument("--min-free-gb", type=float, default=15.0, help="never download a shard below this")
     parser.add_argument("--work-dir", default=None, help="where shards are downloaded for check 2 (default: /tmp)")
     parser.add_argument("--python", default=sys.executable)
