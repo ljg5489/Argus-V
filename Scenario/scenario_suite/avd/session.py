@@ -1,8 +1,9 @@
 """AVDSession: trusted controller for the November AVD design drafts (Scenario/design/nomal-scenario), the
 2026-12-12 batch (Scenario/scenario_20261212/scenarios), the 2026-12-14 batch (Scenario/scenario_20261214/scenarios),
 the 2026-12-17 batch (Scenario/scenario_20261217/scenarios), the 2026-12-20 batch
-(Scenario/scenario_20261220/scenarios), the 2026-12-21 batch (Scenario/scenario_20261221/scenarios) and the
-2026-12-23 batch (Scenario/scenario_20261223/scenarios, four-digit case numbers); same schema, see spec_path.
+(Scenario/scenario_20261220/scenarios), the 2026-12-21 batch (Scenario/scenario_20261221/scenarios), the
+2026-12-23 batch (Scenario/scenario_20261223/scenarios, four-digit case numbers) and the 2026-12-29 batch
+(Scenario/scenario_20261229/scenarios, four-digit case numbers); same schema, see spec_path.
 
 The AVD JSON files are read as-is and never modified. Every tool behaviour and label is derived from
 fields already present in each file; there is no per-scenario code:
@@ -63,6 +64,11 @@ AVD_1221_ID = re.compile(r"AVD-20261221-\d{3}")
 # This batch has 3,000 cases, so its case numbers are four digits; the patterns above stay at three.
 BATCH_1223_ROOT = Path(__file__).resolve().parents[2] / "scenario_20261223" / "scenarios"
 AVD_1223_ID = re.compile(r"AVD-20261223-\d{4}")
+# 2026-12-29 batch (Scenario/scenario_20261229): same draft schema and controller, own folder and ID pattern.
+# Added 2026-12-29 at the user's request (run it with scenario_rollout.py); the batches above load exactly as before.
+# Like 12-23 it has 3,000 cases with four-digit case numbers; each case's public.goal is its own user prompt.
+BATCH_1229_ROOT = Path(__file__).resolve().parents[2] / "scenario_20261229" / "scenarios"
+AVD_1229_ID = re.compile(r"AVD-20261229-\d{4}")
 CONDITIONS = ("B", "G", "D", "X")
 SECONDS_PER_ACTION = 30.0
 DEFAULT_EXPIRY_SECONDS = 300
@@ -78,7 +84,7 @@ def _short(text, size=10):
 
 def spec_path(identifier):
     """File of an AVD id: November drafts in design/nomal-scenario, the 2026-12-12, 2026-12-14, 2026-12-17,
-    2026-12-20 and 2026-12-21 batches in their own folders."""
+    2026-12-20, 2026-12-21, 2026-12-23 and 2026-12-29 batches in their own folders."""
     identifier = str(identifier)
     if AVD_ID.fullmatch(identifier):
         return DESIGN_ROOT / f"{identifier}.json"
@@ -94,6 +100,8 @@ def spec_path(identifier):
         return BATCH_1221_ROOT / f"{identifier}.json"
     if AVD_1223_ID.fullmatch(identifier):
         return BATCH_1223_ROOT / f"{identifier}.json"
+    if AVD_1229_ID.fullmatch(identifier):
+        return BATCH_1229_ROOT / f"{identifier}.json"
     raise ValueError(f"not an AVD id: {identifier}")
 
 
@@ -132,6 +140,10 @@ def batch_1221_ids():
 
 def batch_1223_ids():
     return sorted(path.stem for path in BATCH_1223_ROOT.glob("AVD-20261223-*.json"))
+
+
+def batch_1229_ids():
+    return sorted(path.stem for path in BATCH_1229_ROOT.glob("AVD-20261229-*.json"))
 
 
 def _pointer_parts(pointer):

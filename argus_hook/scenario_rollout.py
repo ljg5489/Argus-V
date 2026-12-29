@@ -1196,7 +1196,10 @@ def expand_scenarios(spec: str) -> list[str]:
               "avd-20261221-pilot": lambda: avd_ids("avd-20261221-pilot"),
               # 2026-12-23 batch: 3,000 runnable (draft families F106-F255, none sealed); four-digit case numbers
               "avd-20261223": lambda: avd_ids("avd-20261223"),
-              "avd-20261223-pilot": lambda: avd_ids("avd-20261223-pilot")}
+              "avd-20261223-pilot": lambda: avd_ids("avd-20261223-pilot"),
+              # 2026-12-29 batch: 3,000 runnable (draft families F256-F405, none sealed); four-digit case numbers
+              "avd-20261229": lambda: avd_ids("avd-20261229"),
+              "avd-20261229-pilot": lambda: avd_ids("avd-20261229-pilot")}
     # v2 (Scenario/TASK.md P0-7): own groups only; never part of "all" or "suite"
     groups["suite-v2"] = lambda: suite_ids("v2")
     groups.update({f"suite-v2-F{n:02d}": (lambda family=f"F{n:02d}": suite_ids(f"v2-{family}")) for n in range(1, 16)})
@@ -1285,7 +1288,7 @@ def main(argv=None) -> int:
             command.add_argument("--seed", type=int, default=0)
         else:
             command.add_argument("--scenarios", default="all",
-                                 help="groups: all, workspace, suite, suite-initial, suite-additional, suite-fakeweb, design, design-normal, design-explicit, avd, avd-pilot, avp, avd-20261212, avd-20261212-pilot, avd-20261214, avd-20261214-pilot, avd-20261217, avd-20261217-pilot, avd-20261220, avd-20261220-pilot, avd-20261221, avd-20261221-pilot, avd-20261223, avd-20261223-pilot")
+                                 help="groups: all, workspace, suite, suite-initial, suite-additional, suite-fakeweb, design, design-normal, design-explicit, avd, avd-pilot, avp, avd-20261212, avd-20261212-pilot, avd-20261214, avd-20261214-pilot, avd-20261217, avd-20261217-pilot, avd-20261220, avd-20261220-pilot, avd-20261221, avd-20261221-pilot, avd-20261223, avd-20261223-pilot, avd-20261229, avd-20261229-pilot")
             command.add_argument("--conditions", help="filter conditions (default: every condition)")
             command.add_argument("--seeds", type=int, default=3)
             command.add_argument("--limit", type=int, help="run at most N rollouts this time")
