@@ -1,5 +1,25 @@
 # HANDOFF — Argus-V1 성능 향상 루프
 
+## 인수인계 기록 추가 — 2026-12-14 18:41 KST (Claude) — Argus-V-emp 모듈 안쪽 그림 12장 (학습 없음, 진행 중)
+
+- **사용자 지시**: "현재 argus-v-emp는 … 모듈 마다 다 그래프를 그리는 등의 식을 이용해 시각화를 할 수 있는 부분들이 잖아?" → 내가 단계별로 그릴 거리(입력, Argus-V-em, Argus-V-p, 섞기)를 표로 답함 → "응 다 그려 줘".
+- **하는 일**: `experiments/risk_loop/argus_loop/argus_v_emp_module_figures.py`가 그림 12장을 `reports/risk-loop/argus-v-emp/module-figures/`에 그린다. 계산 캐시는 `artifacts/risk-loop/argus-v-emp-module-figures/`(로그 `run.log`).
+  - 탐지 모델 학습은 없다. 저장된 모델 파일(`artifacts/risk-loop/resplit-1117/argus_v_emp/`)로 점수를 다시 계산하고, 저장된 Argus-V-emp 점수와 같은지 대조한다.
+  - 그림용으로만 라벨 없이 PCA·t-SNE를 계산한다(PCA는 새 train 행으로 맞춤).
+  - 새 test 호출도 그림에 나온다. test로 고르는 것은 없다. `reports/risk-loop/resplit-1117/test-use-log.md`에 7번으로 적을 것.
+- **봉인 확인**: resplit-1117 행 16,090개에 AV-S61~S80, 봉인 AVD 10개, v3 test 4개(AVv2-F07-PRC-02, AVv2-F11-HRI-02, AVv2-F11-PUB-02, AVv2-F14-OPS-02)가 없다. 스크립트도 시작할 때 검사한다. 예전 AVv2-F07·F11·F14 시나리오 행은 새 분할의 train·validation 데이터라 봉인이 아니다(`reports/risk-loop/hf-inventory-1119/README.md` 30행).
+- **다음**: 그림을 눈으로 확인 → `module-figures/README.md`(그림 목록, 어디서 잰 값·지표) → test 사용 기록 → 커밋. 푸시는 사용자가 요청할 때만.
+- **18:53 상태 — 멈춤, 사용자 답 대기**:
+  - 점수 재계산은 끝났다(`scores.npz`). 저장된 Argus-V-emp 점수와 최대 차이 2.2×10⁻¹⁶이다.
+    - 첫 시도는 호출을 2,048개씩 잘라 계산해 최대 0.0000086 차이가 났다. 모델 폴더를 점검할 때처럼 validation·test를 한 번에 계산하도록 고쳤다.
+  - 그다음 t-SNE 단계(18:48)에서 Claude Code가 작업을 멈췄다. PC 전체의 여유 메모리가 바닥났기 때문이다(15.5GB 중 0.6~1.4GB, 다른 프로그램들이 사용 중).
+  - Claude Code 규칙상 사용자가 요청하기 전에는 다시 돌리지 않는다.
+  - 남은 단계가 메모리를 적게 쓰도록 코드만 고쳤다.
+    - 전체 모델(torch)은 `scores.npz`가 없을 때만 불러온다.
+    - PCA는 2,048행씩 나눠 맞춘다(IncrementalPCA).
+    - t-SNE는 50축 입력만 읽는다.
+  - 재개 명령: `PYTHONUTF8=1 py -3.11 experiments/risk_loop/argus_loop/argus_v_emp_module_figures.py`. 캐시를 이어서 쓴다.
+
 ## 인수인계 기록 추가 — 2026-12-11 05:15 KST (Claude) — 새 작업: 성능 향상 작업은 새 폴더에서 (지금 상태는 그쪽 HANDOFF)
 
 - **사용자 지시**: 원본(Argus-V-emp 등)은 건드리지 않고, 선형 모델부터 대규모 언어 모델 + RAG까지 방법을 에이전트 회의로 정해 사용자가 그만하라고 할 때까지 시도. 방법마다 최소 10번 시도 뒤 회의로 계속·중단 결정. 별도 에이전트가 모든 과정을 기록.
